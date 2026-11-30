@@ -1,7 +1,7 @@
 ---
 nome: Lume Piediripa
 citta: Piediripa (Macerata)
-stato: prevendita
+stato: aperto
 ordine: 3
 # Indirizzo non ancora comunicabile: il pin in mappa segna la zona, non un civico.
 # Il progetto interno lo riporta (via G.B. Velluti 31), ma finché non è
@@ -20,8 +20,7 @@ servizi:
   - "Running Club Lume"
   - "Calisthenics e functional"
   - "Allenamento ibrido e performance"
-  - "Prevendita in corso"
-immagine: ../../assets/centri/piediripa/piediripa-gym-panoramica.jpg
+immagine: ../../assets/centri/piediripa/foto-sala-cardio-macchine.jpg
 # Listino Val di Chienti: solo soluzione unica e 12 rate, niente mensile. Quota di attivazione non indicata (0 = non si mostra).
 listino:
   attivazione: 0
@@ -59,7 +58,7 @@ listino:
       pgm:
         annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=200
         rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=199
-      evidenza: false
+      evidenza: true
     - nome: Gold Val di Chienti
       per: Box CrossFit open, sala pesi e corsi
       attivita:
@@ -79,28 +78,16 @@ listino:
     annuale: 600
     rate: 660
 render:
-  - foto: ../../assets/centri/piediripa/piediripa-reception.jpg
-    didascalia: "Reception — l'ingresso del club ibrido"
-  - foto: ../../assets/centri/piediripa/piediripa-gym-panoramica.jpg
-    didascalia: "L'area allenamento, vista d'insieme"
-  - foto: ../../assets/centri/piediripa/piediripa-gym-isotonica.jpg
-    didascalia: "Isotonica e panche"
-  - foto: ../../assets/centri/piediripa/piediripa-gym-pesi-liberi.jpg
-    didascalia: "Pesi liberi e manubriera"
-  - foto: ../../assets/centri/piediripa/piediripa-hyrox.jpg
-    didascalia: "Il box Hyrox — corsie e sled"
-  - foto: ../../assets/centri/piediripa/piediripa-hyrox-2.jpg
-    didascalia: "Box Hyrox — la parete hybrid training"
-  - foto: ../../assets/centri/piediripa/piediripa-hyrox-3.jpg
-    didascalia: "Box Hyrox — rematori e rack"
-  - foto: ../../assets/centri/piediripa/piediripa-sala-corsi.jpg
-    didascalia: "Sala corsi — tappetini e attrezzatura a parete"
-  - foto: ../../assets/centri/piediripa/piediripa-social.jpg
-    didascalia: "Area social — gradonata e calcio balilla"
-  - foto: ../../assets/centri/piediripa/piediripa-spogliatoi.jpg
-    didascalia: "Spogliatoi — armadietti e specchi"
-  - foto: ../../assets/centri/piediripa/piediripa-spogliatoi-2.jpg
-    didascalia: "Spogliatoi — lavabi e cabine"
+  - foto: ../../assets/centri/piediripa/foto-sala-cardio-macchine.jpg
+    didascalia: "Sala pesi e cardio"
+  - foto: ../../assets/centri/piediripa/foto-sala-manubri-panche.jpg
+    didascalia: "Manubri e panche"
+  - foto: ../../assets/centri/piediripa/foto-sala-rack.jpg
+    didascalia: "Rack e pesi liberi"
+  - foto: ../../assets/centri/piediripa/foto-sala-cycling.jpg
+    didascalia: "Sala cycling"
+  - foto: ../../assets/centri/piediripa/foto-sala-corsi-proiezione.jpg
+    didascalia: "Sala corsi con proiezione"
 perfectgymUrl: "#"
 planning:
   - giorno: '1'
@@ -621,6 +608,3 @@ sport.
 
 Qui ha casa anche il **Running Club Lume**, che resta aperto agli iscritti di
 tutti i centri Lume.
-
-Iscriviti alla prevendita per bloccare la tariffa lancio ed essere tra i primi
-ad allenarti qui.
