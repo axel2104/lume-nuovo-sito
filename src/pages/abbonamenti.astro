@@ -94,7 +94,10 @@ const altriCentri = centri.filter(
   (c) => c.id !== 'macerata' && c.data.listino,
 );
 
-const boxMacerata = centri.find((c) => c.id === 'macerata')?.data.listino?.box;
+// Listino Box CrossFit tolto dallo switch: i blocchi `data-listino="box"` non si stampano piu'.
+const boxMacerata = undefined as
+  | NonNullable<CollectionEntry<'centri'>['data']['listino']>['box']
+  | undefined;
 
 /**
  * Le voci dello switch, Macerata compresa: la prima e' la scheda aperta.
@@ -105,9 +108,6 @@ const boxMacerata = centri.find((c) => c.id === 'macerata')?.data.listino?.box;
 const schede = [
   { id: 'macerata', label: 'Macerata' },
   ...altriCentri.map((c) => ({ id: c.id, label: c.data.nome.replace('Lume ', '') })),
-  ...(boxMacerata && boxMacerata.piani.length > 0
-    ? [{ id: 'box', label: boxMacerata.titolo }]
-    : []),
 ];
 
 /**
