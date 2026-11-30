@@ -7,6 +7,7 @@ import BandaCta from '../../components/BandaCta.astro';
 import TourVirtuale from '../../components/TourVirtuale.astro';
 import SchedePiani from '../../components/SchedePiani.astro';
 import SelettoreFormula from '../../components/SelettoreFormula.astro';
+import TabellaConfronto from '../../components/TabellaConfronto.astro';
 import { getCollection, render } from 'astro:content';
 import { SEDI } from '../../config/forms';
 import { alCentro, alMese } from '../../data/abbonamenti';
@@ -458,7 +459,7 @@ const pianiBox = box ? alCentro(box.piani, (p) => p.evidenza) : [];
             all'ordine del CSS quale dei due selettori comanda.
           */}
           <div class="pf-scope">
-            <SelettoreFormula />
+            <SelettoreFormula senzaMensile={piani.every((p) => !p.mensile)} />
 
             <SchedePiani
               piani={piani}
@@ -488,6 +489,21 @@ const pianiBox = box ? alCentro(box.piani, (p) => p.evidenza) : [];
               )}
             </p>
           )}
+          </div>
+
+          {/* La tabella dei prezzi: cosa cambia fra i piani, riga per riga (stessa di /abbonamenti). */}
+          <div style="margin-top:28px">
+            <TabellaConfronto
+              colonne={piani.map((p) => ({
+                nome: p.nome,
+                attivita: p.attivita,
+                consigliato: p.evidenza,
+                annuale: p.annuale,
+                rate: p.rate,
+                mensile: p.mensile,
+              }))}
+              titolo={c.nome}
+            />
           </div>
 
           {/*

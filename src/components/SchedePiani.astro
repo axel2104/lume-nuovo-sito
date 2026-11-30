@@ -103,7 +103,7 @@ const { piani, attivazione, centro, raccogliLead } = Astro.props;
           </p>
           <ul class="plan-cond">
             <li>Durata 12 mesi</li>
-            <li>Attivazione {attivazione} € una volta sola</li>
+            {attivazione > 0 && <li>Attivazione {attivazione} € una volta sola</li>}
           </ul>
         </div>
 
@@ -116,20 +116,22 @@ const { piani, attivazione, centro, raccogliLead } = Astro.props;
           </p>
           <ul class="plan-cond">
             <li>Durata 12 mesi, nessun interesse</li>
-            <li>Attivazione {attivazione} € una volta sola</li>
+            {attivazione > 0 && <li>Attivazione {attivazione} € una volta sola</li>}
           </ul>
         </div>
 
-        <div data-formula="mensile">
-          <div class="pr">
-            {piano.mensile}&nbsp;€<small>/mese</small>
+        {piano.mensile && (
+          <div data-formula="mensile">
+            <div class="pr">
+              {piano.mensile}&nbsp;€<small>/mese</small>
+            </div>
+            <p class="plan-nota">Rinnovo automatico, nessun vincolo di durata.</p>
+            <ul class="plan-cond">
+              <li>Disdici quando vuoi</li>
+              {attivazione > 0 && <li>Attivazione {attivazione} € una volta sola</li>}
+            </ul>
           </div>
-          <p class="plan-nota">Rinnovo automatico, nessun vincolo di durata.</p>
-          <ul class="plan-cond">
-            <li>Disdici quando vuoi</li>
-            <li>Attivazione {attivazione} € una volta sola</li>
-          </ul>
-        </div>
+        )}
       </div>
 
       {voci.length > 0 && (
@@ -156,7 +158,7 @@ const { piani, attivazione, centro, raccogliLead } = Astro.props;
       */}
       {raccogliLead && (
         <div class="plan-azioni">
-          {(['annuale', 'rate', 'mensile'] as const).map((f) => {
+          {(['annuale', 'rate', 'mensile'] as const).filter((f) => f !== 'mensile' || piano.mensile).map((f) => {
             const portale = piano.pgm?.[f];
             return (
               <div data-formula={f}>

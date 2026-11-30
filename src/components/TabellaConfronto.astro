@@ -69,14 +69,16 @@ const hot = (c: ColonnaConfronto) => (c.consigliato ? 'hot' : '');
           </td>
         ))}
       </tr>
-      <tr class="tab-prezzi">
-        <th scope="row">Mensile, senza vincolo</th>
-        {colonne.map((c) => (
-          <td class={hot(c)}>
-            {c.mensile ? `${euro(c.mensile)} €/mese` : <span class="no">—</span>}
-          </td>
-        ))}
-      </tr>
+      {colonne.some((c) => c.mensile) && (
+        <tr class="tab-prezzi">
+          <th scope="row">Mensile, senza vincolo</th>
+          {colonne.map((c) => (
+            <td class={hot(c)}>
+              {c.mensile ? `${euro(c.mensile)} €/mese` : <span class="no">—</span>}
+            </td>
+          ))}
+        </tr>
+      )}
     </tbody>
   </table>
 </div>

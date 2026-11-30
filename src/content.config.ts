@@ -35,8 +35,8 @@ const pianoListino = z.object({
   annuale: z.number(),
   /** Totale pagato in 12 rate con Pagodil/Pagolight. */
   rate: z.number(),
-  /** Mensile con rinnovo automatico. */
-  mensile: z.number(),
+  /** Mensile con rinnovo automatico. Vuoto = il piano esiste solo a 12 mesi (Val di Chienti). */
+  mensile: z.number().nullish(),
   /** Il piano da mettere in evidenza. Uno solo, o nessuno. */
   evidenza: z.boolean().default(false),
   /**

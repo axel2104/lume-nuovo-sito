@@ -21,15 +21,18 @@ import { FORMULE } from '../data/abbonamenti';
 type Props = {
   /** Prefisso degli `id` e nome del gruppo. Un valore diverso per selettore. */
   prefisso?: string;
+  /** Il listino non ha il mensile (Val di Chienti): la pillola non si stampa. */
+  senzaMensile?: boolean;
 };
 
-const { prefisso = 'f' } = Astro.props;
+const { prefisso = 'f', senzaMensile = false } = Astro.props;
+const formule = FORMULE.filter((f) => !(senzaMensile && f.id === 'mensile'));
 
 ---
 
 <fieldset class="pf">
   <legend class="sr-only">Come vuoi pagare</legend>
-  {FORMULE.map((f, i) => (
+  {formule.map((f, i) => (
     <>
       <input
         type="radio"

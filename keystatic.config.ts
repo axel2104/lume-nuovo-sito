@@ -616,7 +616,8 @@ export default config({
                 }),
                 mensile: fields.integer({
                   label: 'Mensile a rinnovo automatico (€)',
-                  validation: { isRequired: true },
+                  description: 'Vuoto se il piano esiste solo a 12 mesi: la scheda non mostra il mensile.',
+                  validation: { isRequired: false },
                 }),
                 evidenza: fields.checkbox({
                   label: 'Mettilo in evidenza',

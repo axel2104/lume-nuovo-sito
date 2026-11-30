@@ -22,6 +22,49 @@ servizi:
   - "Allenamento ibrido e performance"
   - "Prevendita in corso"
 immagine: ../../assets/centri/piediripa/piediripa-gym-panoramica.jpg
+# Listino Val di Chienti: solo soluzione unica e 12 rate, niente mensile. Quota di attivazione non indicata (0 = non si mostra).
+listino:
+  attivazione: 0
+  piani:
+    - nome: Sala pesi
+      per: Sala pesi e cardio
+      attivita:
+        - Sala pesi e cardio
+      annuale: 540
+      rate: 576
+      evidenza: false
+    - nome: All Inclusive
+      per: Sala pesi, corsi e 2 ingressi CrossFit
+      attivita:
+        - Sala pesi e cardio
+        - Corsi fitness
+        - 2 ingressi CrossFit
+      annuale: 600
+      rate: 660
+      evidenza: false
+    - nome: Box
+      per: Sala pesi, corsi e 3 ingressi CrossFit
+      attivita:
+        - Sala pesi e cardio
+        - Corsi fitness
+        - 3 ingressi CrossFit
+      annuale: 720
+      rate: 780
+      evidenza: false
+    - nome: Gold Val di Chienti
+      per: Box CrossFit open, sala pesi e corsi
+      attivita:
+        - Sala pesi e cardio
+        - Corsi fitness
+        - Box CrossFit senza limiti
+      annuale: 850
+      rate: 900
+      evidenza: false
+  over65:
+    titolo: Over 65
+    per: All Inclusive
+    annuale: 600
+    rate: 660
 render:
   - foto: ../../assets/centri/piediripa/piediripa-reception.jpg
     didascalia: "Reception — l'ingresso del club ibrido"
