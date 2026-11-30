@@ -91,7 +91,7 @@ const inArrivo = centri.filter((c) => c.data.stato !== 'aperto');
  * come listini attivi oggi.
  */
 const altriCentri = centri.filter(
-  (c) => c.id !== 'macerata' && c.data.stato === 'aperto' && c.data.listino,
+  (c) => c.id !== 'macerata' && c.data.listino,
 );
 
 const boxMacerata = centri.find((c) => c.id === 'macerata')?.data.listino?.box;
@@ -411,6 +411,11 @@ const mensilePiuEconomico = pianoPiuEconomicoCon(piani, 'mensile');
             if (pianiCentro.length === 0) return null;
             return (
               <div data-listino={c.id}>
+                {c.data.stato !== 'aperto' && (
+                  <p class="listino-avviso">
+                    Il centro è in prevendita: questi prezzi valgono dall'apertura.
+                  </p>
+                )}
                 {l.nota && <p class="listino-nota">{l.nota}</p>}
 
                 <SchedePiani
