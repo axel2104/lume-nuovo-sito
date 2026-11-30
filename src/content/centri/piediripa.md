@@ -32,6 +32,9 @@ listino:
         - Sala pesi e cardio
       annuale: 540
       rate: 576
+      pgm:
+        annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=195
+        rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=196
       evidenza: false
     - nome: All Inclusive
       per: Sala pesi, corsi e 2 ingressi CrossFit
@@ -41,6 +44,9 @@ listino:
         - 2 ingressi CrossFit
       annuale: 600
       rate: 660
+      pgm:
+        annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=198
+        rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=197
       evidenza: false
     - nome: Box
       per: Sala pesi, corsi e 3 ingressi CrossFit
@@ -50,6 +56,9 @@ listino:
         - 3 ingressi CrossFit
       annuale: 720
       rate: 780
+      pgm:
+        annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=200
+        rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=199
       evidenza: false
     - nome: Gold Val di Chienti
       per: Box CrossFit open, sala pesi e corsi
@@ -59,6 +68,9 @@ listino:
         - Box CrossFit senza limiti
       annuale: 850
       rate: 900
+      pgm:
+        annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=201
+        rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=202
       mensile: 90
       evidenza: false
   over65:

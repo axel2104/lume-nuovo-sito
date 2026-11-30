@@ -202,6 +202,30 @@ const { piani, attivazione, centro, raccogliLead } = Astro.props;
           })}
         </div>
       )}
+      {/*
+        Centro senza form lead (Piediripa: su Airtable la SEDE non esiste, un
+        lead finirebbe perso) ma con il piano sul portale: solo il checkout.
+      */}
+      {!raccogliLead && piano.pgm && (
+        <div class="plan-azioni">
+          {(['annuale', 'rate', 'mensile'] as const).map((f) => {
+            const portale = piano.pgm?.[f];
+            return (
+              portale && (
+                <div data-formula={f}>
+                  <a
+                    href={portale}
+                    class={`btn ${piano.evidenza ? 'btn-red' : 'btn-out'} btn-full`}
+                    rel="noopener"
+                  >
+                    Attiva ora ↗
+                  </a>
+                </div>
+              )
+            );
+          })}
+        </div>
+      )}
     </article>
   );
 })}
