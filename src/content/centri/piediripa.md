@@ -13,8 +13,8 @@ telefono: "0733 232905"
 email: piediripa@lumefitness.it
 orari:
   feriali: "06:00 – 23:00"
-  sabato: "06:00 – 23:00"
-  domenica: "06:00 – 23:00"
+  sabato: "07:00 – 21:00"
+  domenica: "07:00 – 21:00"
 servizi:
   - "Hyrox"
   - "Running Club Lume"
