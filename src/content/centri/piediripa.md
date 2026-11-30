@@ -59,6 +59,7 @@ listino:
         - Box CrossFit senza limiti
       annuale: 850
       rate: 900
+      mensile: 90
       evidenza: false
   over65:
     titolo: Over 65
