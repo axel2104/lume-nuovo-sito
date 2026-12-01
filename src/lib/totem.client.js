@@ -153,30 +153,11 @@ export function avviaTotem() {
     if (daInattivita) attesa();
     else riarma();
   }
-  function apriPortale(url, titolo) {
+  // Pagina intera e non iframe: il ClientPortal è un altro dominio e dentro un iframe il browser blocca i cookie
+  // di sessione ("sessione scaduta"). Link diretto alla formula, come sul sito; si torna con "indietro" del browser.
+  function apriPortale(url) {
     clearTimeout(timer);
-    chiudiPortale(false);
-    clearTimeout(timer);
-    portaleEl = el('div', 'tt-portale');
-    const barra = el('div', 'tt-portale-barra');
-    const indietro = el('button', 'tt-indietro', '← Torna al totem');
-    indietro.type = 'button';
-    indietro.onclick = () => chiudiPortale(false);
-    barra.append(indietro, el('span', 'tt-portale-titolo', titolo));
-    // Pagina intera e non iframe: il ClientPortal è un altro dominio e dentro un iframe il browser blocca i cookie
-    // di sessione ("sessione scaduta"). Si torna al totem con "indietro" del browser.
-    const avviso = el('div', 'tt-portale-avviso');
-    const vai = el('button', 'tt-indietro', 'Continua →');
-    vai.type = 'button';
-    vai.onclick = () => { location.href = url; };
-    avviso.append(
-      el('h1', 'tt-titolo', 'Attivazione online'),
-      el('p', 'tt-testo', 'Ti portiamo sulla pagina di iscrizione. Per tornare al totem usa «indietro».'),
-      vai,
-    );
-    portaleEl.append(barra, avviso);
-    document.body.append(portaleEl);
-    timerPortale = setTimeout(() => chiudiPortale(true), PORTALE_MS);
+    location.href = url;
   }
 
   function vistaAbbonamenti() {
