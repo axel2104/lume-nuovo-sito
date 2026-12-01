@@ -66,7 +66,8 @@ body.tt-fermo .tt-velo { background: var(--bg); }
 .tt-portale-barra { display: flex; align-items: center; gap: 2vw; padding: 2vh 3vw; background: var(--bg); }
 .tt-portale-barra .tt-indietro { margin-left: 0; }
 .tt-portale-titolo { color: var(--mut); font-size: .85em; }
-.tt-portale-frame { flex: 1; width: 100%; border: 0; background: #fff; }
+.tt-portale-avviso { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 3vh; padding: 0 6vw; background: var(--bg); color: var(--txt); }
+.tt-portale-avviso .tt-indietro { margin-left: 0; align-self: flex-start; }
 
 .tt-planning { display: grid; grid-template-columns: auto repeat(7, minmax(0, 1fr)); gap: .5vh .4vw; overflow-y: auto; flex: 1; align-content: start; grid-auto-rows: max-content; }
 .tt-pl-testa { position: sticky; top: 0; z-index: 1; padding: 1vh 0; text-align: center; font: 400 1.1em Anton, sans-serif; text-transform: uppercase; background: #1c1c1c; color: var(--cream); }

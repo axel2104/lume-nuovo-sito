@@ -163,10 +163,18 @@ export function avviaTotem() {
     indietro.type = 'button';
     indietro.onclick = () => chiudiPortale(false);
     barra.append(indietro, el('span', 'tt-portale-titolo', titolo));
-    const frame = el('iframe', 'tt-portale-frame');
-    frame.src = url;
-    frame.title = titolo;
-    portaleEl.append(barra, frame);
+    // Pagina intera e non iframe: il ClientPortal è un altro dominio e dentro un iframe il browser blocca i cookie
+    // di sessione ("sessione scaduta"). Si torna al totem con "indietro" del browser.
+    const avviso = el('div', 'tt-portale-avviso');
+    const vai = el('button', 'tt-indietro', 'Continua →');
+    vai.type = 'button';
+    vai.onclick = () => { location.href = url; };
+    avviso.append(
+      el('h1', 'tt-titolo', 'Attivazione online'),
+      el('p', 'tt-testo', 'Ti portiamo sulla pagina di iscrizione. Per tornare al totem usa «indietro».'),
+      vai,
+    );
+    portaleEl.append(barra, avviso);
     document.body.append(portaleEl);
     timerPortale = setTimeout(() => chiudiPortale(true), PORTALE_MS);
   }
