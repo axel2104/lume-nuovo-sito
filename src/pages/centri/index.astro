@@ -25,8 +25,6 @@ const centri = (await getCollection('centri')).sort((a, b) => a.data.ordine - b.
       <div class="grid4">
         {centri.map((c) => (
           <a class={`centro ${c.data.stato === 'aperto' ? '' : 'soon'}`} href={`/centri/${c.id}`}>
-            {/* Anche i centri in prevendita hanno un'immagine: la loro è un
-                render, ed è quello che c'è da far vedere. */}
             {c.data.immagine && (
               <Picture
                 src={c.data.immagine}
@@ -42,7 +40,7 @@ const centri = (await getCollection('centri')).sort((a, b) => a.data.ordine - b.
             <div class="centro-in">
               <h3>{c.data.nome.replace('Lume ', '')}</h3>
               <p>{c.data.citta}</p>
-              <div class="lnk">{c.data.stato === 'aperto' ? 'Scopri →' : 'Prevendita →'}</div>
+              <div class="lnk">Scopri →</div>
             </div>
           </a>
         ))}

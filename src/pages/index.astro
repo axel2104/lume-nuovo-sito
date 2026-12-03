@@ -336,9 +336,6 @@ function assaggio(p: (typeof piani)[number]) {
       <div class="grid4">
         {centri.map((c) => (
           <a class={`centro ${c.data.stato === 'aperto' ? '' : 'soon'}`} href={`/centri/${c.id}`}>
-            {/* Anche i centri in prevendita mostrano la loro immagine: quella
-                di Urban è il render del progetto, ed è quello che c'è da far
-                vedere finché il cantiere non diventa foto. Come in /centri. */}
             {c.data.immagine && (
               <Picture src={c.data.immagine} alt={c.data.nome} widths={[400, 800]} sizes="(min-width:1024px) 25vw, 100vw" formats={['avif', 'webp']}
             />
@@ -349,7 +346,7 @@ function assaggio(p: (typeof piani)[number]) {
             <div class="centro-in">
               <h3>{c.data.nome.replace('Lume ', '')}</h3>
               <p>{c.data.servizi.slice(0, 4).join(' · ')}</p>
-              <div class="lnk">{c.data.stato === 'aperto' ? 'Scopri →' : 'Iscriviti alla prevendita →'}</div>
+              <div class="lnk">Scopri →</div>
             </div>
           </a>
         ))}
@@ -458,32 +455,6 @@ function assaggio(p: (typeof piani)[number]) {
           {testi.abbonamenti.notaLink}
         </a>.
       </p>
-    </div>
-  </section>
-
-  <section class="sec" id="prevendita" style="padding-top:0">
-    <div class="wrap">
-      <div class="promo">
-        <div>
-          <span class="label" style="color:#fff">{testi.prevendita.label}</span>
-          <h2 class="d" style="margin-top:12px">{testi.prevendita.titolo}</h2>
-          <p>{testi.prevendita.testo}</p>
-        </div>
-        {/*
-          Porta alla landing della prevendita, che ha un funnel suo con
-          contratto e pagamento: i form di questo sito non c'entrano, e il
-          campo SEDE di RICHIESTE non conosce nemmeno Piediripa e Urban.
-        */}
-        <a
-          href={siteConfig.prevenditaUrl}
-          class="btn btn-cream btn-full"
-          style="max-width:340px"
-          target="_blank"
-          rel="noopener"
-        >
-          {testi.prevendita.cta} ↗
-        </a>
-      </div>
     </div>
   </section>
 

@@ -356,7 +356,7 @@ planning:
     fine: '19:30'
     corso: 'Functional Training Hyrox'
 listino:
-  nota: Un listino a fasce d'età. I prezzi valgono dall'apertura del centro.
+  nota: Un listino a fasce d'età.
   attivazione: 50
   piani:
     - nome: Under 30

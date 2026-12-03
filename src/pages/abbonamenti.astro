@@ -75,7 +75,6 @@ const colonneDiPiano = (p: PianoSede) => ({
 
 const centri = (await getCollection('centri')).sort((a, b) => a.data.ordine - b.data.ordine);
 const aperti = centri.filter((c) => c.data.stato === 'aperto');
-const inArrivo = centri.filter((c) => c.data.stato !== 'aperto');
 
 /**
  * I listini che lo switch mette uno accanto all'altro.
@@ -411,11 +410,6 @@ const mensilePiuEconomico = pianoPiuEconomicoCon(piani, 'mensile');
             if (pianiCentro.length === 0) return null;
             return (
               <div data-listino={c.id}>
-                {c.data.stato !== 'aperto' && (
-                  <p class="listino-avviso">
-                    Il centro è in prevendita: questi prezzi valgono dall'apertura.
-                  </p>
-                )}
                 {l.nota && <p class="listino-nota">{l.nota}</p>}
 
                 <SchedePiani
@@ -540,38 +534,6 @@ const mensilePiuEconomico = pianoPiuEconomicoCon(piani, 'mensile');
         </div>
       </div>
     </section>
-
-    {
-      inArrivo.length > 0 && (
-        <section class="sec" style="padding-top:0">
-          <div class="wrap">
-            <div class="promo">
-              <div>
-                <span class="label" style="color:#fff">
-                  Prevendita attiva
-                </span>
-                <h2 class="d" style="margin-top:12px">
-                  Tariffa lancio nei nuovi centri
-                </h2>
-                <p>
-                  {inArrivo.map((c) => c.data.nome).join(' e ')} aprono presto. Chi si iscrive
-                  adesso blocca la tariffa lancio e la tiene anche dopo l'apertura.
-                </p>
-              </div>
-              <a
-                href={siteConfig.prevenditaUrl}
-                class="btn btn-cream btn-full"
-                style="max-width:340px"
-                target="_blank"
-                rel="noopener"
-              >
-                Blocca la tariffa lancio ↗
-              </a>
-            </div>
-          </div>
-        </section>
-      )
-    }
 
     {
       faq.length > 0 && (

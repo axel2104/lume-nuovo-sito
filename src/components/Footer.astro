@@ -58,9 +58,9 @@ const social = [
               </span>
               <span class="foot-mappa-txt">
                 <b>{c.data.nome}</b>
-                <small>{c.data.indirizzo ?? `${c.data.citta} — indirizzo in arrivo`}</small>
+                <small>{c.data.indirizzo ?? c.data.citta}</small>
               </span>
-              {c.data.indirizzo ? (
+              {c.data.indirizzo && (
                 <a
                   class="foot-mappa-link"
                   href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(c.data.indirizzo)}`}
@@ -68,10 +68,6 @@ const social = [
                   rel="noopener"
                 >
                   Indicazioni
-                </a>
-              ) : (
-                <a class="foot-mappa-link" href={`/centri/${c.id}`}>
-                  Prevendita
                 </a>
               )}
             </li>

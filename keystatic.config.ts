@@ -1103,15 +1103,6 @@ export default config({
           },
           { label: 'Sezione abbonamenti' },
         ),
-        prevendita: fields.object(
-          {
-            label: fields.text({ label: 'Sopratitolo' }),
-            titolo: fields.text({ label: 'Titolo', multiline: true, validation: { isRequired: true } }),
-            testo: fields.text({ label: 'Testo', multiline: true }),
-            cta: fields.text({ label: 'Pulsante' }),
-          },
-          { label: 'Fascia prevendita' },
-        ),
         wiki: fields.object(
           {
             label: fields.text({ label: 'Sopratitolo' }),
