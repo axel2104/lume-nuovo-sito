@@ -122,6 +122,15 @@ const centri = (await getCollection('centri'))
 
     // Il lead parte a prescindere dall'esito, senza far aspettare chi guarda il
     // codice. La privacy è obbligatoria per poter inviare; il marketing è facoltativo.
+    // codice dell'invito: dall'URL o dall'attribuzione di sessione (tracking.js)
+    const riferimento = () => {
+      try {
+        return (new URLSearchParams(location.search).get('ref') || (window as any).lumeGetUtm?.().ref || '').trim();
+      } catch {
+        return '';
+      }
+    };
+
     const salvaLead = (verifica: string) => {
       const tel = val('cellulare');
       let utm: Record<string, string> = {};
@@ -166,7 +175,7 @@ const centri = (await getCollection('centri'))
         const r = await fetch('/api/verifica', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: email.value.trim(), codice: evento ? 'evento' : true }),
+          body: JSON.stringify({ email: email.value.trim(), codice: evento ? 'evento' : true, ref: riferimento() }),
         });
         const d = await r.json();
         salvaLead(d.stato);

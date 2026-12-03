@@ -16,6 +16,13 @@ export const POST: APIRoute = async ({ request }) => {
   const d = await leggiJson(request);
   if (!d || typeof d.email !== 'string') return new Response(null, { status: 400 });
 
+  // Invito di un socio: niente lead. Si accoda la richiesta e il CRM manda il link personale (mail);
+  // il codice non torna mai al browser. Risposta sempre uguale, esista o no la mail.
+  if (d.flusso === 'referral') {
+    await rpc('site_referral_richiedi', { p_email: d.email, p_sede: d.sede || null }).catch(() => {});
+    return Response.json({ ok: true });
+  }
+
   const supabase = rpc<number>('site_registra_lead', { p: d });
   const airtable = siteConfig.webhookLead
     ? fetch(siteConfig.webhookLead, {
@@ -31,7 +38,7 @@ export const POST: APIRoute = async ({ request }) => {
   // solo chi risulta davvero nuovo, che è la regola commerciale del pass.
   const codice =
     d.flusso === 'prova'
-      ? rpc<string>('site_verifica_email', { p_email: d.email }).then((s) => (s === 'nuovo' ? CODICE_PROVA : null))
+      ? rpc<string>('site_verifica_email', { p_email: d.email, p_ref: String(d.utm?.ref || '') }).then((s) => (s === 'nuovo' ? CODICE_PROVA : null))
       : Promise.resolve(null);
 
   const [sb, at, cod] = await Promise.allSettled([supabase, airtable, codice]);
