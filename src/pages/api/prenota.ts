@@ -18,7 +18,7 @@ const TITOLI: Record<string, string> = { chiamata: 'Appuntamento Telefonico', in
  * Un errore qui non deve far fallire la prenotazione, che è già stata salvata.
  */
 async function avvisaN8n(d: any, r: { token?: string; inizio?: string; fine?: string }) {
-  const sede = String(d.sede || '').toUpperCase();
+  const sede = String(d.sede || '').toUpperCase().replace('VALDICHIENTI', 'PIEDIRIPA'); // le chiavi dei tipi finiscono in `-piediripa`
   const tipo = String(d.tipo || '');
   // i vecchi tipi non hanno il centro nella chiave: n8n lo ricava dallo slug
   const slug = tipo === 'in_sede' ? `visita-${sede.toLowerCase()}` : tipo === 'chiamata' ? '' : tipo;

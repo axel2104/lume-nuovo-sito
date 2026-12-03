@@ -34,7 +34,7 @@ export const campagne: Record<string, Campagna[]> = {
       medium: 'foldingscreen',
       titolo: 'Lume Val di Chienti, a Piediripa',
       testo: 'Scopri il nuovo centro e prova Lume gratis per una settimana.',
-      cta: { label: 'Scopri Piediripa', href: '/centri/piediripa' },
+      cta: { label: 'Scopri Val di Chienti', href: '/centri/piediripa' },
       cta2: { label: 'Prova gratis', href: '/prova' },
     },
   ],

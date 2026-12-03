@@ -61,7 +61,8 @@ export const INTERESSI_JUNIOR: readonly Interesse[] = [
  * Mappa slug del centro → opzione del campo `SEDE`.
  *
  * Le chiavi sono gli id della collection `centri`. Il campo `SEDE` di Airtable
- * ha MACERATA, MONTECASSIANO e URBAN; Piediripa non c'è. Urban non ha ancora
+ * ha MACERATA, MONTECASSIANO, URBAN e VALDICHIENTI (= il centro `piediripa`, club 4
+ * sul CRM: le funzioni `site_*` accettano sia VALDICHIENTI che PIEDIRIPA). Urban non ha ancora
  * event type Cal.com (`calcom` assente): il form invia il lead e salta il
  * calendario. Un centro elencato qui che su Airtable non esiste produce lead
  * che si perdono in silenzio.
@@ -70,6 +71,7 @@ export const SEDI: Record<string, string> = {
   macerata: 'MACERATA',
   montecassiano: 'MONTECASSIANO',
   urban: 'URBAN',
+  piediripa: 'VALDICHIENTI',
 };
 
 /** Slug dei centri selezionabili nei form. */

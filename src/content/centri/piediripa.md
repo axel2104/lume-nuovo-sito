@@ -1,5 +1,5 @@
 ---
-nome: Lume Piediripa
+nome: Lume Val di Chienti
 citta: Piediripa (Macerata)
 stato: aperto
 ordine: 3
@@ -88,7 +88,7 @@ render:
     didascalia: "Sala cycling"
   - foto: ../../assets/centri/piediripa/foto-sala-corsi-proiezione.jpg
     didascalia: "Sala corsi con proiezione"
-perfectgymUrl: "#"
+perfectgymUrl: "https://lumefitness.perfectgym.com/ClientPortal2/#/Registration"
 planning:
   - giorno: '1'
     inizio: '07:00'
