@@ -79,8 +79,8 @@ un funnel suo. Non hanno video, non hanno portale, e non devono averli finché
 non aprono.
 
 Orari Piediripa pubblicati il 1/10/26: `orari` di `centri/piediripa.md` =
-06:00–23:00 tutti i giorni, come da funnel prevendita (`val-di-chienti.html`:
-«entri dalle 6:00 alle 23:00, tutti i giorni, con accesso automatizzato»).
+06:00–23:00 lun–ven, 07:00–19:00 sab e dom (aggiornato 5/12/26, come il funnel
+prevendita `val-di-chienti.html`).
 
 Planning Piediripa pubblicato il 1/10/26: 70 lezioni dalla settimana tipo del
 foglio staff «Ipotesi Sett Ott.ods» (foglio «Piediripa», nessuna cella gialla).
