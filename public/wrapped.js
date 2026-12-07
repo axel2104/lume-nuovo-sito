@@ -26,7 +26,6 @@
     var ch = q(c, 'h1 .c');
     G.set(q(c, '.chip, .txt, .week, .bar, .liv, #cond, .lk, .hint, .num'), { clearProps: 'all' });
     t.fromTo(c.querySelector('.art'), { opacity: 0, scale: 1.35 }, { opacity: 1, scale: 1, duration: 1.1, ease: 'power3.out', clearProps: 'opacity,scale' }, 0);
-    var bp = q(c, '.beat path'); if (bp.length) t.fromTo(bp, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.8, ease: 'power2.inOut' }, .2);
     t.from(q(c, '.chip'), { opacity: 0, y: -14, duration: .5, ease: 'power2.out' }, .1);
     t.from(ch, { y: 70, rotationX: -90, opacity: 0, transformPerspective: 600, transformOrigin: '50% 100%', duration: .7, ease: 'back.out(1.7)', stagger: .022, force3D: true }, .2);
     if (n) {
@@ -110,5 +109,5 @@
   // coriandoli e condivisione si scaricano a pagina gia' mostrata, non bloccano l'avvio
   function carica(src) { var s = document.createElement('script'); s.src = src; s.async = true; document.head.appendChild(s); }
   var idle = window.requestIdleCallback || function (f) { setTimeout(f, 800); };
-  idle(function () { carica('/vendor/confetti.min.js'); carica('/condividi.js?v=4'); });
+  idle(function () { carica('/vendor/confetti.min.js'); carica('/condividi.js?v=5'); });
 })();

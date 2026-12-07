@@ -31,9 +31,6 @@
       arco(x, W / 2, H / 2, W * 1.1, H * .85, [[0, '#c40054'], [.45, '#c40054'], [1, '#7a0a3e']]);
       arco(x, W / 2, H / 2, W * .5, H * .36, [[0, D], [.92, D], [.95, '#ffd6e3'], [.98, '#ff5a8a'], [1, Z]]);
     }
-    // battito
-    x.save(); x.globalAlpha = .55; x.strokeStyle = '#fff'; x.lineWidth = 6; x.lineJoin = 'round'; x.lineCap = 'round'; x.beginPath();
-    BEAT.forEach(function (p, i) { var px = p[0] / 400 * W, py = H - 330 + p[1] * (W / 400) - 30; if (i) x.lineTo(px, py); else x.moveTo(px, py); }); x.stroke(); x.restore();
     // logo in alto
     if (lg) { x.drawImage(lg, 70, 96, 84, 84); }
     x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = '900 44px "' + f + '", Inter, sans-serif'; x.fillText('LUME', 172, 154);
