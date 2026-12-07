@@ -38,24 +38,6 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# ─── PROMO (ex repo lume-prevendita) ─────────────────────────────────────
-# Le landing di promo.lumefitness.it vivono in public/promo/. Il dominio promo
-# punta a questo sito: ogni suo percorso si legge da /promo/, cosi' i link gia'
-# in giro (urban.html?canale=sede&k=<token>, val-di-chienti.html, ...) restano
-# identici. Il token del link Urban lo controlla il CRM, non questo sito.
-# /api/create-checkout (Stripe, Val di Chienti) viene prima della regola di dominio.
-[[redirects]]
-  from = "/api/create-checkout"
-  to = "/.netlify/functions/create-checkout"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "https://promo.lumefitness.it/*"
-  to = "/promo/:splat"
-  status = 200
-  force = true
-
 # Statistiche di visita: il browser scrive sullo stesso dominio e Netlify inoltra al database
 # aggiungendo la chiave pubblica. Nessuna funzione parte (costerebbe un'esecuzione a ogni accesso)
 # e il messaggio è same-origin, quindi sopravvive alla chiusura della pagina.
