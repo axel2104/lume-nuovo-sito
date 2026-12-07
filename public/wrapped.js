@@ -83,9 +83,22 @@
   document.addEventListener('visibilitychange', function () { if (document.hidden) { paused = true; if (prog) prog.pause(); } else rel(); });
   var b = document.getElementById('cond');
   if (b) b.addEventListener('click', function () {
+    var primo = cards.filter(function (c) { return c.querySelector('.num'); })[0]; if (primo && window.lumeStoria) { storia(primo); return; }
     boom(false); var d = { title: 'Il mio 2026 a Lume', text: 'Ho fatto due conti sul mio anno a Lume Fitness Club', url: 'https://www.lumefitness.it/' };
     if (navigator.share) navigator.share(d).catch(function () {}); else if (navigator.clipboard) { navigator.clipboard.writeText(d.url); b.textContent = 'Link copiato'; }
   });
+  var sh = document.getElementById('sh');
+  function datiCard(c) {
+    var h = c.querySelector('h1'), n = c.querySelector('.num'), t = c.querySelector('.txt'), ch = c.querySelector('.chip');
+    return { chip: ch && ch.textContent, titolo: h && h.textContent.split(NB).join(' ').replace(/\s+/g, ' ').trim(), numero: n ? n.getAttribute('data-v') : null, testo: t && t.textContent, tono: (c.className.match(/t-([abc])/) || [])[1] || 'a' };
+  }
+  async function storia(c) {
+    if (!window.lumeStoria) return;
+    var o = datiCard(c); o.nome = 'il-mio-2026-a-lume.png'; o.condividi = 'Il mio 2026 a Lume Fitness Club. Scopri il tuo: https://www.lumefitness.it/';
+    var r = await window.lumeStoria(o);
+    if (r === 'scaricato' && sh) { sh.textContent = 'Immagine salvata: caricala nelle storie'; setTimeout(function () { sh.textContent = 'Condividi ↗'; }, 3500); }
+  }
+  if (sh) sh.addEventListener('click', function () { storia(cards[cur]); });
   var rv = document.getElementById('riv'); if (rv) rv.addEventListener('click', function () { show(0, -1); });
   if (cards.length === 1) cards[0].classList.add('act'); else show(0, 1);
 })();

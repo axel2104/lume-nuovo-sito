@@ -1,0 +1,40 @@
+---
+interface Props { titolo: string; quando: string; }
+const { titolo, quando } = Astro.props;
+const url = Astro.url.href;
+---
+<div class="cond-ev" data-titolo={titolo} data-quando={quando} data-url={url}>
+  <span class="cond-ev-label">Ci sei anche tu?</span>
+  <div class="cond-ev-btn">
+    <button type="button" class="btn btn-red" data-azione="parto">Io partecipo</button>
+    <button type="button" class="btn btn-out" data-azione="invito">Invita un amico</button>
+    <button type="button" class="btn btn-out" data-azione="storia">Storia Instagram</button>
+  </div>
+  <small class="cond-ev-esito" aria-live="polite"></small>
+</div>
+<script is:inline src="/condividi.js" defer></script>
+<script is:inline>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.cond-ev').forEach(function (box) {
+      var d = box.dataset, esito = box.querySelector('.cond-ev-esito');
+      function msg(t) { esito.textContent = t; }
+      box.addEventListener('click', async function (e) {
+        var b = e.target.closest('button[data-azione]'); if (!b) return;
+        var az = b.dataset.azione;
+        var testo = az === 'invito' ? 'Partecipa anche tu: ' + d.titolo + ', ' + d.quando + ' a Lume.' : 'Io partecipo: ' + d.titolo + ', ' + d.quando + ' a Lume.';
+        if (az === 'storia') {
+          var r = await window.lumeStoria({ chip: 'Lume Life', titolo: d.titolo, testo: d.quando, tono: 'a', font: 'Anton', nome: 'lume-evento.png', condividi: testo + ' ' + d.url });
+          msg(r === 'scaricato' ? 'Immagine scaricata: caricala nelle tue storie.' : ''); return;
+        }
+        if (navigator.share) { try { await navigator.share({ title: d.titolo, text: testo, url: d.url }); } catch (err) {} return; }
+        try { await navigator.clipboard.writeText(testo + ' ' + d.url); msg('Link copiato: incollalo dove vuoi.'); } catch (err) { msg(d.url); }
+      });
+    });
+  });
+</script>
+<style>
+  .cond-ev { margin-top: 36px; padding: 20px 0 0; border-top: 1px solid currentColor; border-top-color: rgba(128, 128, 128, 0.3); display: grid; gap: 12px; }
+  .cond-ev-label { text-transform: uppercase; font-size: 0.78em; letter-spacing: 0.08em; opacity: 0.65; font-weight: 700; }
+  .cond-ev-btn { display: flex; flex-wrap: wrap; gap: 10px; }
+  .cond-ev-esito { opacity: 0.75; min-height: 1em; }
+</style>

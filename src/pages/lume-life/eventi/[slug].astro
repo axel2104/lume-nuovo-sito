@@ -4,6 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
+import CondividiEvento from '../../../components/CondividiEvento.astro';
 import { categorieEventi, etichetta } from '../../../data/tassonomie';
 import { dataEstesa } from '../../../lib/richtext';
 
@@ -79,6 +80,8 @@ const altri = (await getCollection('eventi', ({ data }) => data.pubblicato))
             )
           }
         </div>
+
+        <CondividiEvento titolo={d.titolo} quando={dataEstesa(d.data) + (d.ora ? ', ore ' + d.ora : '')} />
       </div>
     </article>
 
