@@ -82,15 +82,13 @@ const totale = slides.length + 1;
   .prog b { display: block; height: 100%; width: 100%; background: #fff; transform: scaleX(0); transform-origin: left; transition: transform .45s; }
   .prog i.f b { transform: scaleX(1); }
   .bg { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
-  .o { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .7; will-change: transform; }
-  .o1 { width: 70vmax; height: 70vmax; left: -25vmax; top: -20vmax; background: var(--rosa); animation: d1 14s ease-in-out infinite alternate; }
-  .o2 { width: 60vmax; height: 60vmax; right: -25vmax; bottom: -20vmax; background: #5b1a3a; animation: d2 17s ease-in-out infinite alternate; }
-  .o3 { width: 40vmax; height: 40vmax; left: 30vw; top: 40vh; background: #ff5a8a55; animation: d3 11s ease-in-out infinite alternate; }
-  @keyframes d1 { to { transform: translate(18vmax, 22vmax) scale(1.2); } }
-  @keyframes d2 { to { transform: translate(-20vmax, -14vmax) scale(.9); } }
-  @keyframes d3 { to { transform: translate(-20vw, -18vh) scale(1.4); } }
-  body[data-t="b"] .o1 { background: #ff5a8a; } body[data-t="c"] .o1 { background: #8a0040; }
-  .o { transition: background 1s; }
+  .o { position: absolute; border-radius: 50%; opacity: .75; will-change: transform; transform: translate3d(0,0,0); }
+  .o1 { width: 120vmax; height: 120vmax; left: -50vmax; top: -45vmax; background: radial-gradient(closest-side, #c40054cc, #c4005400); animation: d1 14s ease-in-out infinite alternate; }
+  .o2 { width: 110vmax; height: 110vmax; right: -50vmax; bottom: -45vmax; background: radial-gradient(closest-side, #7a2250cc, #7a225000); animation: d2 17s ease-in-out infinite alternate; }
+  .o3 { width: 80vmax; height: 80vmax; left: 10vw; top: 25vh; background: radial-gradient(closest-side, #ff5a8a77, #ff5a8a00); animation: d3 11s ease-in-out infinite alternate; }
+  @keyframes d1 { to { transform: translate3d(18vmax, 22vmax, 0) scale(1.15); } }
+  @keyframes d2 { to { transform: translate3d(-20vmax, -14vmax, 0) scale(.9); } }
+  @keyframes d3 { to { transform: translate3d(-20vw, -18vh, 0) scale(1.3); } }
   #fx { position: fixed; inset: 0; z-index: 30; pointer-events: none; width: 100%; height: 100%; }
   main { position: relative; z-index: 2; }
   .sl { min-height: 100vh; min-height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; display: grid; place-items: center; padding: 72px 24px calc(48px + env(safe-area-inset-bottom)); text-align: center; position: relative; }
@@ -125,7 +123,7 @@ const totale = slides.length + 1;
   #cond:active { transform: scale(.96); }
   .lk { color: #fff; opacity: .7; font-size: 15px; padding: 12px; }
   .mq { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%) rotate(-8deg); white-space: nowrap; overflow: hidden; pointer-events: none; z-index: -1; opacity: .09; }
-  .mq span { display: inline-block; font-family: 'Anton', 'Impact', sans-serif; font-size: 26vmin; text-transform: uppercase; will-change: transform; }
+  .mq span { backface-visibility: hidden; display: inline-block; font-family: 'Anton', 'Impact', sans-serif; font-size: 26vmin; text-transform: uppercase; will-change: transform; }
   html.g .r, html.g .sl.on .r { opacity: 0; transform: none; filter: none; transition: none; }
   html.g .sl.on .num, html.g .sl.on .chip { animation: none; }
   html.g .week span, html.g .liv i, html.g .bar b { transition: none; }
