@@ -51,7 +51,7 @@ const altri = (await getCollection('eventi', ({ data }) => data.pubblicato))
         {
           d.immagine && (
             <Picture
-              class="art-img"
+              class={d.immagine.height > d.immagine.width ? 'art-img art-img-loc' : 'art-img'}
               src={d.immagine}
               alt={d.titolo}
               widths={[800, 1200, 1800]}

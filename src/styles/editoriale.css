@@ -408,6 +408,13 @@
   aspect-ratio: 16 / 9;
   object-fit: cover;
 }
+.art-img-loc {
+  aspect-ratio: auto;
+  object-fit: contain;
+  max-width: 560px;
+  margin-inline: auto;
+  display: block;
+}
 .art-body {
   max-width: 720px;
   font-size: 16.5px;
