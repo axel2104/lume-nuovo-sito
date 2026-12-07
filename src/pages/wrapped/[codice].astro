@@ -91,14 +91,8 @@ const totale = slides.length + 1;
   .art { position: absolute; inset: -10%; will-change: transform; transform: translateZ(0); animation: respira 9s ease-in-out infinite alternate; }
   @keyframes respira { to { transform: scale(1.12) rotate(2.5deg); } }
   .t-a { --ink: #a8a2f5; } .t-b { --ink: #f59a96; } .t-c { --ink: #c9f26b; }
-  .t-a .art { background:
-    repeating-radial-gradient(ellipse 62% 30% at 50% -6%, #141414 0 3%, #5448e0 6%, #79b9f6 8.5%, #52751a 11%, #141414 15% 22%),
-    repeating-radial-gradient(ellipse 62% 30% at 50% 106%, #141414 0 3%, #5448e0 6%, #79b9f6 8.5%, #52751a 11%, #141414 15% 22%);
-    background-size: 100% 52%, 100% 52%; background-position: top, bottom; background-repeat: no-repeat; }
-  .t-b .art { background:
-    repeating-radial-gradient(circle at 105% -5%, #141414 0 12%, #8a2a1e 15%, #e5533a 17%, #1fb957 19.5%, #3b82f6 23%, #8fb5ff 26%, #141414 31% 40%),
-    repeating-radial-gradient(circle at -5% 108%, #141414 0 14%, #8a2a1e 17%, #e5533a 19%, #1fb957 21.5%, #3b82f6 25%, #141414 31% 45%);
-    background-size: 100% 55%, 100% 50%; background-position: top, bottom; background-repeat: no-repeat; }
+  .t-a .art { background: radial-gradient(ellipse 78% 100% at 50% 0%, #141414 0 5%, #5448e0 10%, #79b9f6 13%, #52751a 17%, #141414 21%, #5448e0 27%, #79b9f6 30%, #52751a 34%, #141414 39%, #5448e0 45%, #79b9f6 48%, #141414 55%, #14141400 57%), radial-gradient(ellipse 78% 100% at 50% 100%, #141414 0 5%, #5448e0 10%, #79b9f6 13%, #52751a 17%, #141414 21%, #5448e0 27%, #79b9f6 30%, #52751a 34%, #141414 39%, #5448e0 45%, #79b9f6 48%, #141414 55%, #14141400 57%); background-size: 100% 46%, 100% 46%; background-position: top, bottom; background-repeat: no-repeat; }
+  .t-b .art { background: radial-gradient(circle 125vmax at 100% 0%, #141414 0 12%, #8a2a1e 16%, #e5533a 19%, #1fb957 22%, #3b82f6 26%, #8fb5ff 29%, #141414 34%, #14141400 36%), radial-gradient(circle 125vmax at 0% 100%, #141414 0 12%, #8a2a1e 16%, #e5533a 19%, #1fb957 22%, #3b82f6 26%, #8fb5ff 29%, #141414 34%, #14141400 36%); background-repeat: no-repeat; }
   .t-c .art { background:
     radial-gradient(ellipse 46% 36% at 50% 50%, #141414 0 90%, #6d5cff 94%, #ff5a4a 97%, #ff5a4a00 100%),
     radial-gradient(ellipse 80% 70% at 50% 50%, #141414 0 40%, #3a7a1e 58%, #e5533a 72%, #c40054 86%, #141414 100%); }
