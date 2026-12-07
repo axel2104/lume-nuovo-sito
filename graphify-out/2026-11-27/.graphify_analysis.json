@@ -1,0 +1,353 @@
+{
+  "communities": {
+    "0": [
+      "astro_assets",
+      "astro_content",
+      "src_components_editoriale_iconaservizio",
+      "src_components_editoriale_sezioneeventi",
+      "src_components_editoriale_sezionehelpdesk",
+      "src_components_editoriale_sezionehelpdesk_articoli",
+      "src_components_editoriale_sezionehelpdesk_categorie",
+      "src_components_editoriale_sezionehelpdesk_usate",
+      "src_components_editoriale_sezionenews",
+      "src_components_editoriale_sezionenews_etichetta",
+      "src_components_editoriale_sezioneservizi",
+      "src_components_editoriale_sezioneservizi_servizi",
+      "src_components_footer",
+      "src_components_header",
+      "src_data_tassonomie",
+      "src_data_tassonomie_categorieeventi",
+      "src_data_tassonomie_categoriehelpdesk",
+      "src_data_tassonomie_categorienews",
+      "src_data_tassonomie_etichetta",
+      "src_data_tassonomie_voce",
+      "src_lib_richtext",
+      "src_lib_richtext_databreve",
+      "src_lib_richtext_dataestesa",
+      "src_pages_centri_index",
+      "src_pages_centri_index_centri",
+      "src_pages_centri_slug",
+      "src_pages_centri_slug_getstaticpaths",
+      "src_pages_contatti",
+      "src_pages_discipline_slug",
+      "src_pages_discipline_slug_disponibile",
+      "src_pages_discipline_slug_getstaticpaths",
+      "src_pages_discipline_slug_livelli",
+      "src_pages_discipline_slug_simili",
+      "src_pages_index",
+      "src_pages_index_centri",
+      "src_pages_index_discipline",
+      "src_pages_index_piani",
+      "src_pages_index_vetrina",
+      "src_pages_lume_life_help_slug",
+      "src_pages_lume_life_help_slug_getstaticpaths",
+      "src_pages_lume_life_help_slug_stessacategoria",
+      "src_pages_lume_life_index",
+      "src_pages_lume_life_news_slug",
+      "src_pages_lume_life_news_slug_correlate",
+      "src_pages_lume_life_news_slug_getstaticpaths"
+    ],
+    "1": [
+      "src_lib_leadform_client_cfg",
+      "src_lib_leadform_client_initleadform",
+      "src_lib_leadform_client_initleadform_aprimessaggio",
+      "src_lib_leadform_client_initleadform_caricamento",
+      "src_lib_leadform_client_initleadform_confermaappuntamento",
+      "src_lib_leadform_client_initleadform_errore",
+      "src_lib_leadform_client_initleadform_invialead",
+      "src_lib_leadform_client_initleadform_inviamessaggio",
+      "src_lib_leadform_client_initleadform_inviastep1",
+      "src_lib_leadform_client_initleadform_inviastep2",
+      "src_lib_leadform_client_initleadform_leggistep1",
+      "src_lib_leadform_client_initleadform_mostra",
+      "src_lib_leadform_client_initleadform_nuovostato",
+      "src_lib_leadform_client_initleadform_payloadbase",
+      "src_lib_leadform_client_initleadform_reimpostastato",
+      "src_lib_leadform_client_initleadform_reset",
+      "src_lib_leadform_client_initleadform_riepilogotesto",
+      "src_lib_leadform_client_initleadform_scegliazione",
+      "src_lib_leadform_client_postjson",
+      "src_lib_leadform_client_traccia",
+      "src_lib_leadform_client_utmcorrenti",
+      "src_lib_leadform_client_vidcorrente"
+    ],
+    "2": [
+      "src_lib_leadform_client",
+      "src_lib_leadform_client_addgiorni",
+      "src_lib_leadform_client_adessosede",
+      "src_lib_leadform_client_dataestesa",
+      "src_lib_leadform_client_fasce",
+      "src_lib_leadform_client_fascedelgiorno",
+      "src_lib_leadform_client_fasciaoraria",
+      "src_lib_leadform_client_giorni_corti",
+      "src_lib_leadform_client_giorni_lunghi",
+      "src_lib_leadform_client_initleadform_costruiscicalendario",
+      "src_lib_leadform_client_initleadform_disegnamese",
+      "src_lib_leadform_client_initleadform_disegnaslot",
+      "src_lib_leadform_client_isodatelocal",
+      "src_lib_leadform_client_mesi",
+      "src_lib_leadform_client_minutida",
+      "src_lib_leadform_client_pad2",
+      "src_lib_leadform_client_passo_min",
+      "src_lib_leadform_client_range_giorni",
+      "src_lib_leadform_client_slotspergiorno",
+      "src_lib_leadform_client_sologiorno",
+      "src_lib_leadform_client_stessogiorno"
+    ],
+    "3": [
+      "astrojs_check",
+      "package",
+      "package_devdependencies",
+      "package_devdependencies_astrojs_check",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_name",
+      "package_scripts",
+      "package_scripts_astro",
+      "package_scripts_build",
+      "package_scripts_build_fast",
+      "package_scripts_check",
+      "package_scripts_dev",
+      "package_scripts_preview",
+      "package_type",
+      "package_version",
+      "types_react",
+      "types_react_dom",
+      "typescript"
+    ],
+    "4": [
+      "astrojs_netlify",
+      "astrojs_react",
+      "fontsource_anton",
+      "fontsource_inter",
+      "keystatic_astro",
+      "keystatic_core",
+      "package_dependencies",
+      "package_dependencies_astro",
+      "package_dependencies_astrojs_netlify",
+      "package_dependencies_astrojs_react",
+      "package_dependencies_fontsource_anton",
+      "package_dependencies_fontsource_inter",
+      "package_dependencies_keystatic_astro",
+      "package_dependencies_keystatic_core",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_json_astro",
+      "react",
+      "react_dom"
+    ],
+    "5": [
+      "src_lib_anteprimavideo_client",
+      "src_lib_anteprimavideo_client_ambienteadatto",
+      "src_lib_anteprimavideo_client_avviavideohero",
+      "src_lib_anteprimavideo_client_initanteprimevideo",
+      "src_lib_anteprimavideo_client_initanteprimevideo_avvia",
+      "src_lib_anteprimavideo_client_initanteprimevideo_ferma",
+      "src_lib_anteprimavideo_client_un_solo_video",
+      "src_lib_pannelloespandibile_client",
+      "src_lib_pannelloespandibile_client_cache",
+      "src_pages_discipline_index",
+      "src_pages_discipline_index_categorie",
+      "src_pages_discipline_index_centri",
+      "src_pages_discipline_index_discipline",
+      "src_pages_discipline_index_nomecentro"
+    ],
+    "6": [
+      "400_css",
+      "500_css",
+      "600_css",
+      "700_css",
+      "800_css",
+      "src_config_site",
+      "src_config_site_consensogestito",
+      "src_config_site_env",
+      "src_config_site_siteconfig",
+      "src_layouts_layout",
+      "src_layouts_layout_canonical",
+      "src_layouts_layout_clientconfig",
+      "src_layouts_layout_ogimage"
+    ],
+    "7": [
+      "src_components_leadformbody",
+      "src_components_leadformbody_centri",
+      "src_components_leadformbody_interessi",
+      "src_components_leadformbody_prefissi",
+      "src_components_leadforminline",
+      "src_components_modalcontatti",
+      "src_lib_pannelloespandibile_client_initpannelli",
+      "src_lib_pannelloespandibile_client_initpannelli_apri",
+      "src_lib_pannelloespandibile_client_initpannelli_chiudi",
+      "src_lib_pannelloespandibile_client_initpannelli_creapannello",
+      "src_lib_pannelloespandibile_client_initpannelli_prefereridotto",
+      "src_lib_pannelloespandibile_client_initpannelli_scarica"
+    ],
+    "8": [
+      "src_content_config",
+      "src_content_config_centri",
+      "src_content_config_collections",
+      "src_content_config_discipline",
+      "src_content_config_eventi",
+      "src_content_config_helpdesk",
+      "src_content_config_news",
+      "src_content_config_servizi",
+      "src_data_tassonomie_iconeservizi",
+      "src_data_tassonomie_iddi"
+    ],
+    "9": [
+      "src_scripts_tracking",
+      "src_scripts_tracking_aggiornaconsenso",
+      "src_scripts_tracking_attivatracciamento",
+      "src_scripts_tracking_catturautm",
+      "src_scripts_tracking_generavid",
+      "src_scripts_tracking_inviabeacon",
+      "src_scripts_tracking_leggiiubenda",
+      "src_scripts_tracking_propagautm",
+      "src_scripts_tracking_utmdaurl",
+      "src_scripts_tracking_utmsalvati"
+    ],
+    "10": [
+      "ref_astro_tsconfigs_strict",
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_baseurl",
+      "tsconfig_compileroptions_paths",
+      "tsconfig_extends"
+    ],
+    "11": [
+      "keystatic_config",
+      "keystatic_config_categorie_discipline",
+      "keystatic_config_corpo",
+      "keystatic_config_livello",
+      "keystatic_config_su_github"
+    ],
+    "12": [
+      "astro_astro"
+    ],
+    "13": [
+      "astro_config"
+    ],
+    "14": [
+      "src_env_d"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08787878787878788,
+    "1": 0.22510822510822512,
+    "2": 0.1619047619047619,
+    "3": 0.1,
+    "4": 0.10526315789473684,
+    "5": 0.17582417582417584,
+    "6": 0.1794871794871795,
+    "7": 0.24242424242424243,
+    "8": 0.24444444444444444,
+    "9": 0.35555555555555557,
+    "10": 0.3333333333333333,
+    "11": 0.4,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_lib_leadform_client_initleadform",
+      "label": "initLeadForm()",
+      "degree": 20
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_inviastep1",
+      "label": "inviaStep1()",
+      "degree": 11
+    },
+    {
+      "id": "src_lib_leadform_client_slotspergiorno",
+      "label": "slotsPerGiorno()",
+      "degree": 8
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_mostra",
+      "label": "mostra()",
+      "degree": 8
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_invialead",
+      "label": "inviaLead()",
+      "degree": 8
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_confermaappuntamento",
+      "label": "confermaAppuntamento()",
+      "degree": 8
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 7
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_errore",
+      "label": "errore()",
+      "degree": 7
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_disegnamese",
+      "label": "disegnaMese()",
+      "degree": 7
+    },
+    {
+      "id": "src_lib_leadform_client_initleadform_inviamessaggio",
+      "label": "inviaMessaggio()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "inviaBeacon()",
+      "target": "vidCorrente()",
+      "source_files": [
+        "src/scripts/tracking.js",
+        "src/lib/leadForm.client.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "etichetta()",
+      "target": "dataEstesa()",
+      "source_files": [
+        "src/components/editoriale/SezioneNews.astro",
+        "src/lib/richtext.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `etichetta()` unexpectedly reaches hub `dataEstesa()`"
+    },
+    {
+      "source": "news",
+      "target": "idDi()",
+      "source_files": [
+        "src/content.config.ts",
+        "src/data/tassonomie.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "eventi",
+      "target": "idDi()",
+      "source_files": [
+        "src/content.config.ts",
+        "src/data/tassonomie.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

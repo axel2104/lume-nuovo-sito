@@ -1,0 +1,1064 @@
+{
+  "astro.config.mjs": {
+    "mtime": 1787399772.5676913,
+    "seen": 1787400198.267761,
+    "ast_hash": "4599d5d47ee41abf122a8850bcd40bc4",
+    "semantic_hash": "4599d5d47ee41abf122a8850bcd40bc4"
+  },
+  "keystatic.config.ts": {
+    "mtime": 1788532106.7331195,
+    "seen": 1788536044.5265875,
+    "ast_hash": "573f9ec8b471bc619c609c2fcfdc549f",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1788532106.735906,
+    "seen": 1788536044.5265875,
+    "ast_hash": "5c25a76cfa772067ad8dda628b4b3ad6",
+    "semantic_hash": ""
+  },
+  "src/components/Footer.astro": {
+    "mtime": 1788536254.5785093,
+    "seen": 1788536535.7908683,
+    "ast_hash": "746aafab486aa6c4f64ed09cce830098",
+    "semantic_hash": ""
+  },
+  "src/components/Header.astro": {
+    "mtime": 1788532106.7624376,
+    "seen": 1788536044.5265875,
+    "ast_hash": "9bf077a6078873eabca6035a637c4633",
+    "semantic_hash": ""
+  },
+  "src/components/editoriale/IconaServizio.astro": {
+    "mtime": 1787399772.6102738,
+    "seen": 1787400198.267761,
+    "ast_hash": "365d8356f97ba9c2b359b284cfcddcb2",
+    "semantic_hash": "365d8356f97ba9c2b359b284cfcddcb2"
+  },
+  "src/components/editoriale/SezioneEventi.astro": {
+    "mtime": 1788532106.7634375,
+    "seen": 1788536044.527086,
+    "ast_hash": "c3e64855bb46e826ff486bd33e27ca3a",
+    "semantic_hash": ""
+  },
+  "src/components/editoriale/SezioneHelpdesk.astro": {
+    "mtime": 1788532106.7634375,
+    "seen": 1788536044.527086,
+    "ast_hash": "a3051c4f656689e368eff2e456de1bf2",
+    "semantic_hash": ""
+  },
+  "src/components/editoriale/SezioneNews.astro": {
+    "mtime": 1787399772.6107335,
+    "seen": 1787400198.267761,
+    "ast_hash": "e6b68d65a78abf6e43ea9bfbb83ba168",
+    "semantic_hash": "e6b68d65a78abf6e43ea9bfbb83ba168"
+  },
+  "src/components/editoriale/SezioneServizi.astro": {
+    "mtime": 1788532106.7634375,
+    "seen": 1788536044.527086,
+    "ast_hash": "6c4ed0cd7b2f4050edbda2887ffc56e4",
+    "semantic_hash": ""
+  },
+  "src/config/site.ts": {
+    "mtime": 1788532106.7664473,
+    "seen": 1788536044.527086,
+    "ast_hash": "3a5ac413b226fca74727fe8a135b750d",
+    "semantic_hash": ""
+  },
+  "src/content.config.ts": {
+    "mtime": 1788532106.7669525,
+    "seen": 1788536044.527086,
+    "ast_hash": "384e8a2b7fd9fbbe4645c68607c80317",
+    "semantic_hash": ""
+  },
+  "src/data/tassonomie.ts": {
+    "mtime": 1788532106.7734613,
+    "seen": 1788536044.527086,
+    "ast_hash": "b7bf33a541f404bb3bf54e1b4c190389",
+    "semantic_hash": ""
+  },
+  "src/env.d.ts": {
+    "mtime": 1788532106.774465,
+    "seen": 1788536044.527086,
+    "ast_hash": "b1d9aa71ee848de24e84dbd704442fe6",
+    "semantic_hash": ""
+  },
+  "src/layouts/Layout.astro": {
+    "mtime": 1788532106.7749703,
+    "seen": 1788536044.527086,
+    "ast_hash": "4ff0931c28ef743178eceb32203f47f2",
+    "semantic_hash": ""
+  },
+  "src/lib/anteprimaVideo.client.js": {
+    "mtime": 1787399772.626848,
+    "seen": 1787400198.267761,
+    "ast_hash": "3c6f4e8cf66374843979b5623856f82b",
+    "semantic_hash": "3c6f4e8cf66374843979b5623856f82b"
+  },
+  "src/lib/leadForm.client.js": {
+    "mtime": 1788532106.77597,
+    "seen": 1788536044.527086,
+    "ast_hash": "e0da17d0000aea46641bb5bb01f7ab24",
+    "semantic_hash": ""
+  },
+  "src/lib/pannelloEspandibile.client.js": {
+    "mtime": 1787399772.627348,
+    "seen": 1787400198.267761,
+    "ast_hash": "ca1a1524945722816a9648aebc9cb74d",
+    "semantic_hash": "ca1a1524945722816a9648aebc9cb74d"
+  },
+  "src/lib/richtext.ts": {
+    "mtime": 1787399772.6278505,
+    "seen": 1787400198.267761,
+    "ast_hash": "c5096ea580bbf6121dbfd0d9a6867854",
+    "semantic_hash": "c5096ea580bbf6121dbfd0d9a6867854"
+  },
+  "src/pages/centri/[slug].astro": {
+    "mtime": 1788532106.7779758,
+    "seen": 1788536044.527586,
+    "ast_hash": "c5f49a9a9d4efd35762040c84f209d0a",
+    "semantic_hash": ""
+  },
+  "src/pages/centri/index.astro": {
+    "mtime": 1788532106.7785761,
+    "seen": 1788536044.527586,
+    "ast_hash": "e5176b5249c3dc3135988732981e3fbe",
+    "semantic_hash": ""
+  },
+  "src/pages/contatti.astro": {
+    "mtime": 1788532106.7789745,
+    "seen": 1788536044.527586,
+    "ast_hash": "cad109a8058d082125bf0bdd69d9df3a",
+    "semantic_hash": ""
+  },
+  "src/pages/discipline/[slug].astro": {
+    "mtime": 1788532106.7794743,
+    "seen": 1788536044.527586,
+    "ast_hash": "cee7cc7d4610b1aecd3fe0baddffb4ec",
+    "semantic_hash": ""
+  },
+  "src/pages/discipline/index.astro": {
+    "mtime": 1788532106.7799754,
+    "seen": 1788536044.527586,
+    "ast_hash": "4aa6ed7f27324cc930066dfeed841a7d",
+    "semantic_hash": ""
+  },
+  "src/pages/index.astro": {
+    "mtime": 1788534001.8478956,
+    "seen": 1788536044.527586,
+    "ast_hash": "8783f80523aec6650663250c936cfc95",
+    "semantic_hash": ""
+  },
+  "src/pages/lume-life/help/[slug].astro": {
+    "mtime": 1788532106.7809758,
+    "seen": 1788536044.527586,
+    "ast_hash": "7fa0e0ed78330a0f8d60b1d4b70e8e6c",
+    "semantic_hash": ""
+  },
+  "src/pages/lume-life/index.astro": {
+    "mtime": 1788532106.7809758,
+    "seen": 1788536044.527586,
+    "ast_hash": "446ec84ed589bc55c199c1791cf9cb31",
+    "semantic_hash": ""
+  },
+  "src/pages/lume-life/news/[slug].astro": {
+    "mtime": 1788532106.7809758,
+    "seen": 1788536044.527586,
+    "ast_hash": "5cda8c71e9f737a91ac40ef5a70007e5",
+    "semantic_hash": ""
+  },
+  "src/scripts/tracking.js": {
+    "mtime": 1788536254.580515,
+    "seen": 1788536535.7978897,
+    "ast_hash": "ebee1c1a353b930c9ad1c79fa5d9f133",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1787399772.6328726,
+    "seen": 1787400198.267761,
+    "ast_hash": "47c2bc3aecc420d4ee77538015b0ab5a",
+    "semantic_hash": "47c2bc3aecc420d4ee77538015b0ab5a"
+  },
+  "public/media/lume-hero.mp4": {
+    "mtime": 1787399772.5937905,
+    "seen": 1787400198.267761,
+    "ast_hash": "d15da2c41ea2bf8dd5e29d408cd149bf",
+    "semantic_hash": "d15da2c41ea2bf8dd5e29d408cd149bf"
+  },
+  ".github/workflows/check.yml": {
+    "mtime": 1787399772.5661812,
+    "seen": 1787409564.6747482,
+    "ast_hash": "7c4b4592f1fd0a8ce83de40cfb38369e",
+    "semantic_hash": ""
+  },
+  "ARCHITETTURA.md": {
+    "mtime": 1788532106.7301116,
+    "seen": 1788536044.527586,
+    "ast_hash": "30d45f532170152f616e764413f8f38d",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1788532106.7306128,
+    "seen": 1788536044.527586,
+    "ast_hash": "469613cb558b358e57cf07826ab948fb",
+    "semantic_hash": ""
+  },
+  "src/content/centri/macerata.md": {
+    "mtime": 1788532106.7684524,
+    "seen": 1788536044.527586,
+    "ast_hash": "478cd0e6b5010d2098aaeec4511508af",
+    "semantic_hash": ""
+  },
+  "src/content/centri/montecassiano.md": {
+    "mtime": 1788532106.768952,
+    "seen": 1788536044.527586,
+    "ast_hash": "1008d1fc3fd9d0040aca8b127005cf36",
+    "semantic_hash": ""
+  },
+  "src/content/centri/piediripa.md": {
+    "mtime": 1788532106.768952,
+    "seen": 1788536044.527586,
+    "ast_hash": "b41b2f18ca774bb3bcce25fc77dbbd0a",
+    "semantic_hash": ""
+  },
+  "src/content/centri/urban.md": {
+    "mtime": 1788532106.7694516,
+    "seen": 1788536044.527586,
+    "ast_hash": "fbb81aa769ff749193c5e611099e86a8",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/acquabike.md": {
+    "mtime": 1788533994.1077936,
+    "seen": 1788536044.527586,
+    "ast_hash": "6a7583875abbc4bd5a7d1c12c86eb837",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/acquacross.md": {
+    "mtime": 1788533994.108794,
+    "seen": 1788536044.527586,
+    "ast_hash": "8e38ad367cf8b35b462b3a6066426e77",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/acquafit.md": {
+    "mtime": 1788533994.109295,
+    "seen": 1788536044.527586,
+    "ast_hash": "5767237d45b0c42f3ef051d093c6d41a",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/acquagym.md": {
+    "mtime": 1788533994.1102927,
+    "seen": 1788536044.527586,
+    "ast_hash": "132333c8fccac49157e716c50b22bd05",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/acquawalking.md": {
+    "mtime": 1788533994.1107926,
+    "seen": 1788536044.527586,
+    "ast_hash": "aa395467104dcf08a44171badd70214a",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/boxing-hero.md": {
+    "mtime": 1788533994.111792,
+    "seen": 1788536044.527586,
+    "ast_hash": "4e742e299e5aa2c51b8334cbc5b4aed7",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/calisthenics.md": {
+    "mtime": 1788533994.1122925,
+    "seen": 1788536044.527586,
+    "ast_hash": "9244cfad5f82056c21c8dd8537eb7268",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/corpo-libero.md": {
+    "mtime": 1788533994.1127925,
+    "seen": 1788536044.527586,
+    "ast_hash": "372c13b0745ede438d508179e4a0d9ab",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/crossfit.md": {
+    "mtime": 1788533994.113366,
+    "seen": 1788536044.527586,
+    "ast_hash": "7808992fa6d7dbcc0a88cf4c2bc14edc",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/flying-body-training.md": {
+    "mtime": 1788533994.1147585,
+    "seen": 1788536044.527586,
+    "ast_hash": "16df3664f2aeadec6666f6d03344c27a",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/gym-floor.md": {
+    "mtime": 1788533994.115759,
+    "seen": 1788536044.527586,
+    "ast_hash": "fb2e14e08df2d5f1bc32612789e1d194",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/intensityou.md": {
+    "mtime": 1788533994.1162596,
+    "seen": 1788536044.527586,
+    "ast_hash": "68bd422b325fd908d6c91966bdec38fc",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-aqua.md": {
+    "mtime": 1788533994.1167583,
+    "seen": 1788536044.527586,
+    "ast_hash": "79f0e61a4516478a434517ec1fd9a575",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-bodyattack.md": {
+    "mtime": 1788533994.1177619,
+    "seen": 1788536044.527586,
+    "ast_hash": "690f5303885cc3f81fbb11c616b82c33",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-bodybalance.md": {
+    "mtime": 1788533994.1187663,
+    "seen": 1788536044.527586,
+    "ast_hash": "edc2589f3d53201e9cd9aad8f2d247cf",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-bodycombat.md": {
+    "mtime": 1788533994.1190937,
+    "seen": 1788536044.527586,
+    "ast_hash": "360ba4d55449713a96130458e2e3971b",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-bodypump.md": {
+    "mtime": 1788533994.1202736,
+    "seen": 1788536044.527586,
+    "ast_hash": "bc179e97a3e5de62b65839833743b031",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-core.md": {
+    "mtime": 1788533994.1207747,
+    "seen": 1788536044.527586,
+    "ast_hash": "2d9076bd917d88a158e7456c1332b458",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-dance.md": {
+    "mtime": 1788533994.1217742,
+    "seen": 1788536044.527586,
+    "ast_hash": "5edfdf2095371d9dc64cf5f942cd2a61",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-rpm.md": {
+    "mtime": 1788533994.1223097,
+    "seen": 1788536044.527586,
+    "ast_hash": "8adadbc70bca4790ac6dcd2946b6f69f",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/lesmills-shapes.md": {
+    "mtime": 1788533994.123277,
+    "seen": 1788536044.527586,
+    "ast_hash": "5e9717b21e72bc12eadb5bd22df0ce47",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/mobility.md": {
+    "mtime": 1788533994.1242812,
+    "seen": 1788536044.527586,
+    "ast_hash": "a81f844449c0d29627e37308dd6c3206",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/pilates-lesmills.md": {
+    "mtime": 1788533994.1257813,
+    "seen": 1788536044.527586,
+    "ast_hash": "50b5428fae6115425bd6ea1f47b4897d",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/pilates.md": {
+    "mtime": 1788533994.1262808,
+    "seen": 1788536044.527586,
+    "ast_hash": "5b40e9e300a27a4ffb67b05c8702dbc8",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/reformer.md": {
+    "mtime": 1788533994.1272812,
+    "seen": 1788536044.527586,
+    "ast_hash": "49d9db587372856372d3746037cb7393",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/reggaeton.md": {
+    "mtime": 1788533994.127781,
+    "seen": 1788536044.527586,
+    "ast_hash": "842e70ffcaff03b0554d9aab2e223420",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/spartan-system.md": {
+    "mtime": 1788533994.129281,
+    "seen": 1788536044.527586,
+    "ast_hash": "a6e35799706487a7e8444659faf1adb0",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/trx-pilates.md": {
+    "mtime": 1788533994.130281,
+    "seen": 1788536044.527586,
+    "ast_hash": "b16eff4800080f08a28f436ce02971ce",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/walk-and-tone.md": {
+    "mtime": 1788533994.1307814,
+    "seen": 1788536044.527586,
+    "ast_hash": "44c167f244eedf85a7933bf181ec46a6",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/walking.md": {
+    "mtime": 1788533994.1312811,
+    "seen": 1788536044.527586,
+    "ast_hash": "0aa0ecf6ae635c674372e38ed654304e",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/wbs.md": {
+    "mtime": 1788533994.1322813,
+    "seen": 1788536044.527586,
+    "ast_hash": "33ff662cecc5f0975e59209e565e6970",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/yoga-in-volo.md": {
+    "mtime": 1788533994.1332848,
+    "seen": 1788536044.527586,
+    "ast_hash": "7bbc24ce85fe6cdc7bc812f92e6ece8c",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/yoga.md": {
+    "mtime": 1788533994.1332848,
+    "seen": 1788536044.527586,
+    "ast_hash": "8452448d2c4fbb93f34cfa5436f8c279",
+    "semantic_hash": ""
+  },
+  "src/content/eventi/lume-challenge-autunno.md": {
+    "mtime": 1788532106.7704535,
+    "seen": 1788536044.527586,
+    "ast_hash": "27a04d60eef42a111f0f74edf65875e2",
+    "semantic_hash": ""
+  },
+  "src/content/eventi/masterclass-reformer-ottobre.md": {
+    "mtime": 1788532106.7704535,
+    "seen": 1788536044.527586,
+    "ast_hash": "73eb039646aeac82dcbd3ad4fa430ba1",
+    "semantic_hash": ""
+  },
+  "src/content/eventi/open-day-settembre-macerata.md": {
+    "mtime": 1788532106.7709534,
+    "seen": 1788536044.527586,
+    "ast_hash": "cd626aac91b2b6a0fc6a1fd684ba5dbb",
+    "semantic_hash": ""
+  },
+  "src/content/helpdesk/disdire-prenotazione-corso.md": {
+    "mtime": 1787399772.6228387,
+    "seen": 1787409564.6747482,
+    "ast_hash": "0df275db5c2c8368758ef7752d3453ad",
+    "semantic_hash": ""
+  },
+  "src/content/helpdesk/scaricare-fattura.md": {
+    "mtime": 1787399772.623338,
+    "seen": 1787409564.6747482,
+    "ast_hash": "55cf06bb8b2115496045c408a29776d2",
+    "semantic_hash": ""
+  },
+  "src/content/helpdesk/sospendere-abbonamento.md": {
+    "mtime": 1787399772.623338,
+    "seen": 1787409564.6747482,
+    "ast_hash": "97eff60ab816ee16929bee85037e817d",
+    "semantic_hash": ""
+  },
+  "src/content/news/come-scegliere-abbonamento.md": {
+    "mtime": 1787399772.6238427,
+    "seen": 1787409564.6747482,
+    "ast_hash": "8ad2a8d16a12c266cc09ba7b04d84c28",
+    "semantic_hash": ""
+  },
+  "src/content/news/nuova-sala-reformer-montecassiano.md": {
+    "mtime": 1788532106.7714522,
+    "seen": 1788536044.5280862,
+    "ast_hash": "afe7acd66caae90f0379293cfa50f7b8",
+    "semantic_hash": ""
+  },
+  "src/content/servizi/convenzioni.md": {
+    "mtime": 1787399772.6248446,
+    "seen": 1787409564.6747482,
+    "ast_hash": "f891b2c7dee8100c0c8deba695d36a4c",
+    "semantic_hash": ""
+  },
+  "src/content/servizi/fisioterapia.md": {
+    "mtime": 1787399772.6248446,
+    "seen": 1787409564.6747482,
+    "ast_hash": "a36e06d23689823e220134eff699b539",
+    "semantic_hash": ""
+  },
+  "src/content/servizi/nutrizione.md": {
+    "mtime": 1788532106.7729611,
+    "seen": 1788536044.5285854,
+    "ast_hash": "c4e9c006b447f7fbb3336ef4ee46d307",
+    "semantic_hash": ""
+  },
+  "src/content/servizi/personal-training.md": {
+    "mtime": 1787399772.625349,
+    "seen": 1787409564.6747482,
+    "ast_hash": "d9a264398f331b004c107461625a984f",
+    "semantic_hash": ""
+  },
+  "public/media/boxing.jpg": {
+    "mtime": 1787399772.5712001,
+    "seen": 1787409564.6747482,
+    "ast_hash": "6f9df202a479f469e7a18ce142184f7d",
+    "semantic_hash": ""
+  },
+  "public/media/cardio.jpg": {
+    "mtime": 1787399772.5722053,
+    "seen": 1787409564.6747482,
+    "ast_hash": "e2f493849ff1aa81f9f92701b4490a9b",
+    "semantic_hash": ""
+  },
+  "public/media/crossfit.jpg": {
+    "mtime": 1787399772.5722053,
+    "seen": 1787409564.6747482,
+    "ast_hash": "7269a042d22b669d72ff733bfe1ec026",
+    "semantic_hash": ""
+  },
+  "public/media/discipline/acquacross/immagine.png": {
+    "mtime": 1787399772.5862625,
+    "seen": 1787409564.6747482,
+    "ast_hash": "24237b74fc29236f5900fb872f6bdee2",
+    "semantic_hash": ""
+  },
+  "public/media/gym1.jpg": {
+    "mtime": 1787399772.586768,
+    "seen": 1787409564.6747482,
+    "ast_hash": "a24ac836e3031c60ca171908cf229b51",
+    "semantic_hash": ""
+  },
+  "public/media/gym2.jpg": {
+    "mtime": 1787399772.5877726,
+    "seen": 1787409564.6747482,
+    "ast_hash": "844956c00082e7c5917ad4fe930049f1",
+    "semantic_hash": ""
+  },
+  "public/media/hero-poster.jpg": {
+    "mtime": 1787399772.588276,
+    "seen": 1787409564.6747482,
+    "ast_hash": "fa78611667bcd316a0cb8130035bb4f7",
+    "semantic_hash": ""
+  },
+  "public/media/pt.jpg": {
+    "mtime": 1787399772.59429,
+    "seen": 1787409564.6747482,
+    "ast_hash": "f607d13cf4cbc69f1f0c6bcd1f82ae0d",
+    "semantic_hash": ""
+  },
+  "public/media/reformer.jpg": {
+    "mtime": 1787399772.5952947,
+    "seen": 1787409564.6747482,
+    "ast_hash": "095e471de4d287848286294d864643f6",
+    "semantic_hash": ""
+  },
+  "public/media/weights.jpg": {
+    "mtime": 1787399772.5958,
+    "seen": 1787409564.6747482,
+    "ast_hash": "30a17e5c3c85962b069ecdef7e36f1ef",
+    "semantic_hash": ""
+  },
+  "src/assets/centri/macerata.jpg": {
+    "mtime": 1787399772.5967999,
+    "seen": 1787409564.6747482,
+    "ast_hash": "844956c00082e7c5917ad4fe930049f1",
+    "semantic_hash": ""
+  },
+  "src/assets/centri/montecassiano.jpg": {
+    "mtime": 1787399772.5973008,
+    "seen": 1787409564.6747482,
+    "ast_hash": "a24ac836e3031c60ca171908cf229b51",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/boxing-hero.jpg": {
+    "mtime": 1787399772.5973008,
+    "seen": 1787409564.6747482,
+    "ast_hash": "6f9df202a479f469e7a18ce142184f7d",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/crossfit.jpg": {
+    "mtime": 1787399772.5988102,
+    "seen": 1787409564.6747482,
+    "ast_hash": "7269a042d22b669d72ff733bfe1ec026",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/gym-floor.jpg": {
+    "mtime": 1787399772.5993114,
+    "seen": 1787409564.6747482,
+    "ast_hash": "a24ac836e3031c60ca171908cf229b51",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/intensityou.jpg": {
+    "mtime": 1787399772.599811,
+    "seen": 1787409564.6747482,
+    "ast_hash": "844956c00082e7c5917ad4fe930049f1",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/lesmills-bodypump.jpg": {
+    "mtime": 1787399772.6003113,
+    "seen": 1787409564.6747482,
+    "ast_hash": "30a17e5c3c85962b069ecdef7e36f1ef",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/pilates.jpg": {
+    "mtime": 1787399772.6013103,
+    "seen": 1787409564.6747482,
+    "ast_hash": "f607d13cf4cbc69f1f0c6bcd1f82ae0d",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/reformer.jpg": {
+    "mtime": 1787399772.60181,
+    "seen": 1787409564.6747482,
+    "ast_hash": "095e471de4d287848286294d864643f6",
+    "semantic_hash": ""
+  },
+  "src/assets/discipline/walking.jpg": {
+    "mtime": 1787399772.60181,
+    "seen": 1787409564.6747482,
+    "ast_hash": "e2f493849ff1aa81f9f92701b4490a9b",
+    "semantic_hash": ""
+  },
+  "src/assets/eventi/challenge.jpg": {
+    "mtime": 1787399772.602815,
+    "seen": 1787409564.6747482,
+    "ast_hash": "7269a042d22b669d72ff733bfe1ec026",
+    "semantic_hash": ""
+  },
+  "src/assets/eventi/masterclass-reformer.jpg": {
+    "mtime": 1787399772.6038263,
+    "seen": 1787409564.6747482,
+    "ast_hash": "095e471de4d287848286294d864643f6",
+    "semantic_hash": ""
+  },
+  "src/assets/eventi/open-day.jpg": {
+    "mtime": 1787399772.6043313,
+    "seen": 1787409564.6747482,
+    "ast_hash": "844956c00082e7c5917ad4fe930049f1",
+    "semantic_hash": ""
+  },
+  "src/assets/news/nuova-sala-reformer.jpg": {
+    "mtime": 1787399772.6052542,
+    "seen": 1787409564.6747482,
+    "ast_hash": "095e471de4d287848286294d864643f6",
+    "semantic_hash": ""
+  },
+  "src/assets/news/scegliere-abbonamento.jpg": {
+    "mtime": 1787399772.6052542,
+    "seen": 1787409564.6747482,
+    "ast_hash": "a24ac836e3031c60ca171908cf229b51",
+    "semantic_hash": ""
+  },
+  "src/assets/pagine/functional.jpg": {
+    "mtime": 1787399772.6062608,
+    "seen": 1787409564.6747482,
+    "ast_hash": "844956c00082e7c5917ad4fe930049f1",
+    "semantic_hash": ""
+  },
+  "src/assets/pagine/og-default.jpg": {
+    "mtime": 1787399772.6067665,
+    "seen": 1787409564.6747482,
+    "ast_hash": "844956c00082e7c5917ad4fe930049f1",
+    "semantic_hash": ""
+  },
+  "src/assets/pagine/reformer.jpg": {
+    "mtime": 1787399772.6077654,
+    "seen": 1787409564.6747482,
+    "ast_hash": "095e471de4d287848286294d864643f6",
+    "semantic_hash": ""
+  },
+  "src/assets/pagine/sala-pesi.jpg": {
+    "mtime": 1787399772.6077654,
+    "seen": 1787409564.6747482,
+    "ast_hash": "a24ac836e3031c60ca171908cf229b51",
+    "semantic_hash": ""
+  },
+  "scripts/genera_mappa_centri.py": {
+    "mtime": 1788532106.7539372,
+    "seen": 1788536044.5265875,
+    "ast_hash": "990d9b7f483df658b8e14493405e89f5",
+    "semantic_hash": ""
+  },
+  "src/components/BandaCta.astro": {
+    "mtime": 1788532106.7614377,
+    "seen": 1788536044.5265875,
+    "ast_hash": "f60ce0221fc2729f661e0a782959b97d",
+    "semantic_hash": ""
+  },
+  "src/components/InformativaIubenda.astro": {
+    "mtime": 1788532106.762938,
+    "seen": 1788536044.5265875,
+    "ast_hash": "b9c48a859f4fcccdf5ac874d18ab046c",
+    "semantic_hash": ""
+  },
+  "src/components/forms/FormInline.astro": {
+    "mtime": 1788532106.7644403,
+    "seen": 1788536044.527086,
+    "ast_hash": "4201df6481cbc624b47b40bcce8c52e7",
+    "semantic_hash": ""
+  },
+  "src/components/forms/LeadFormBody.astro": {
+    "mtime": 1788532106.7649443,
+    "seen": 1788536044.527086,
+    "ast_hash": "483d0324deee6ecb21abc707891d2091",
+    "semantic_hash": ""
+  },
+  "src/components/forms/ModalForm.astro": {
+    "mtime": 1788532106.7649443,
+    "seen": 1788536044.527086,
+    "ast_hash": "a567f5aab5ad3733141432a70f292ba9",
+    "semantic_hash": ""
+  },
+  "src/components/forms/Newsletter.astro": {
+    "mtime": 1788532106.765444,
+    "seen": 1788536044.527086,
+    "ast_hash": "2da5ed8bf8aaf274f4fab6577962df81",
+    "semantic_hash": ""
+  },
+  "src/components/planning/PlanningSettimana.astro": {
+    "mtime": 1788532106.765444,
+    "seen": 1788536044.527086,
+    "ast_hash": "d9e72c2c5807455a28474314e8ab7950",
+    "semantic_hash": ""
+  },
+  "src/config/forms.ts": {
+    "mtime": 1788536536.2015095,
+    "seen": 1788768483.9355125,
+    "ast_hash": "56a396985084646315d82f56c1326b66",
+    "semantic_hash": ""
+  },
+  "src/config/planning.ts": {
+    "mtime": 1788532106.765444,
+    "seen": 1788536044.527086,
+    "ast_hash": "909b21dbc219fbfe1f92f64aa42c2c23",
+    "semantic_hash": ""
+  },
+  "src/content/pagine/home.json": {
+    "mtime": 1788533685.7669005,
+    "seen": 1788536044.527086,
+    "ast_hash": "78cb49bb65c7b58b80636d7e54d7f91c",
+    "semantic_hash": ""
+  },
+  "src/content/pagine/scuola-nuoto.json": {
+    "mtime": 1788532106.7724557,
+    "seen": 1788536044.527086,
+    "ast_hash": "d0801f199c72ff1ca419cc4649e2a8b0",
+    "semantic_hash": ""
+  },
+  "src/data/abbonamenti.ts": {
+    "mtime": 1788536536.2020092,
+    "seen": 1788768483.9365163,
+    "ast_hash": "66a2bef9ded0d38f6f5722b522d402bb",
+    "semantic_hash": ""
+  },
+  "src/data/categorie.ts": {
+    "mtime": 1788532106.7734613,
+    "seen": 1788536044.527086,
+    "ast_hash": "9d69f9037d1a657230c9181ce4ecb75d",
+    "semantic_hash": ""
+  },
+  "src/data/planning-esempio.ts": {
+    "mtime": 1788532106.7734613,
+    "seen": 1788536044.527086,
+    "ast_hash": "2f96731dd6b853ad884e396fc7b01627",
+    "semantic_hash": ""
+  },
+  "src/data/testi.ts": {
+    "mtime": 1788532106.774465,
+    "seen": 1788536044.527086,
+    "ast_hash": "5b8acc994fa6391b1dced5f579e058d8",
+    "semantic_hash": ""
+  },
+  "src/lib/calcom.client.js": {
+    "mtime": 1788532106.7754688,
+    "seen": 1788536044.527086,
+    "ast_hash": "63631a6172e007976afdd5ceccf25ffa",
+    "semantic_hash": ""
+  },
+  "src/lib/copy.ts": {
+    "mtime": 1788532106.7754688,
+    "seen": 1788536044.527086,
+    "ast_hash": "f76f54444a74b718e958872e5093e8aa",
+    "semantic_hash": ""
+  },
+  "src/lib/planning.client.js": {
+    "mtime": 1788532106.7764733,
+    "seen": 1788536044.527086,
+    "ast_hash": "ce69620c93d7eb64e816fd5efce833b6",
+    "semantic_hash": ""
+  },
+  "src/lib/planningVista.ts": {
+    "mtime": 1788532106.7764733,
+    "seen": 1788536044.527086,
+    "ast_hash": "83b56f071b94df0f8125c77e472d5845",
+    "semantic_hash": ""
+  },
+  "src/lib/videoCentro.client.js": {
+    "mtime": 1788532106.7769756,
+    "seen": 1788536044.527586,
+    "ast_hash": "6ac378d6ce93c7f25613fe273e222231",
+    "semantic_hash": ""
+  },
+  "src/pages/abbonamenti.astro": {
+    "mtime": 1788536254.579512,
+    "seen": 1788536535.7948794,
+    "ast_hash": "21204a23052b748998af58b68be6c1c0",
+    "semantic_hash": ""
+  },
+  "src/pages/cookie-policy.astro": {
+    "mtime": 1788532106.7789745,
+    "seen": 1788536044.527586,
+    "ast_hash": "d838fab93ef40f3aa964060f841e4f34",
+    "semantic_hash": ""
+  },
+  "src/pages/invita.astro": {
+    "mtime": 1788536536.2025092,
+    "seen": 1788768483.9395208,
+    "ast_hash": "1565278cbe7467d0f1594d0963f1e00b",
+    "semantic_hash": ""
+  },
+  "src/pages/iscriviti.astro": {
+    "mtime": 1788532106.7804759,
+    "seen": 1788536044.527586,
+    "ast_hash": "843e54404972f6d0c8cc3eb36a19f35f",
+    "semantic_hash": ""
+  },
+  "src/pages/planning/[centro].astro": {
+    "mtime": 1788532106.7819812,
+    "seen": 1788536044.527586,
+    "ast_hash": "664d3a1934660248e5676cfc5946f3ae",
+    "semantic_hash": ""
+  },
+  "src/pages/planning/[centro].pdf.ts": {
+    "mtime": 1788532106.7819812,
+    "seen": 1788536044.527586,
+    "ast_hash": "442ddb6f7c81f365c62049b091e1d1b9",
+    "semantic_hash": ""
+  },
+  "src/pages/prenota.astro": {
+    "mtime": 1788532106.7824874,
+    "seen": 1788536044.527586,
+    "ast_hash": "4bb9389a0dce24fc6cb08b7c67eb8329",
+    "semantic_hash": ""
+  },
+  "src/pages/privacy.astro": {
+    "mtime": 1788532106.7824874,
+    "seen": 1788536044.527586,
+    "ast_hash": "ffe22b044141cb18054bd2a22d47bc0f",
+    "semantic_hash": ""
+  },
+  "src/pages/prova.astro": {
+    "mtime": 1788536254.580015,
+    "seen": 1788536535.7978897,
+    "ast_hash": "eb94d015367c02d9f5ac4269651dd5bd",
+    "semantic_hash": ""
+  },
+  "src/pages/scuola-nuoto.astro": {
+    "mtime": 1788532106.7824874,
+    "seen": 1788536044.527586,
+    "ast_hash": "e75ab80af773f214abcbce9e3b2db92d",
+    "semantic_hash": ""
+  },
+  "supabase/test/esegui.sh": {
+    "mtime": 1788532106.7865222,
+    "seen": 1788536044.527586,
+    "ast_hash": "0f5681edac7a359fa8f01b1ba6b1f0b1",
+    "semantic_hash": ""
+  },
+  "test/abbonamenti.test.mjs": {
+    "mtime": 1788532106.787022,
+    "seen": 1788536044.527586,
+    "ast_hash": "dad86589f4c81cf53904926e4b901308",
+    "semantic_hash": ""
+  },
+  "test/planning.test.mjs": {
+    "mtime": 1788532106.787524,
+    "seen": 1788536044.527586,
+    "ast_hash": "e012d63bda546c1a48e95895618c4e30",
+    "semantic_hash": ""
+  },
+  "test/referral.test.mjs": {
+    "mtime": 1788536536.2025092,
+    "seen": 1788768483.9415221,
+    "ast_hash": "7090a070733f17a8a58e68c16b180e40",
+    "semantic_hash": ""
+  },
+  "verifica/ambiente.mjs": {
+    "mtime": 1788532106.7880242,
+    "seen": 1788536044.527586,
+    "ast_hash": "577807148d582a3dfadea7ee98d52d98",
+    "semantic_hash": ""
+  },
+  "verifica/contenuti.mjs": {
+    "mtime": 1788532106.7880242,
+    "seen": 1788536044.527586,
+    "ast_hash": "8147f813624230303a84a9410d1c8f6c",
+    "semantic_hash": ""
+  },
+  "verifica/form-completo.mjs": {
+    "mtime": 1788536254.581015,
+    "seen": 1788536535.7988896,
+    "ast_hash": "5c9adc105f8065afee1ab4995f9d21ce",
+    "semantic_hash": ""
+  },
+  "verifica/form.mjs": {
+    "mtime": 1788532106.7885242,
+    "seen": 1788536044.527586,
+    "ast_hash": "db96fe8a25457140b58181b1b80b5dc1",
+    "semantic_hash": ""
+  },
+  "verifica/pagine.mjs": {
+    "mtime": 1788536254.5815144,
+    "seen": 1788536535.7988896,
+    "ast_hash": "296d1095427f57c15ab7da2fa81a964b",
+    "semantic_hash": ""
+  },
+  "verifica/video.mjs": {
+    "mtime": 1788532106.7890248,
+    "seen": 1788536044.527586,
+    "ast_hash": "d38ec16d8df5cbc58ec1de2be48c81e1",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1788532106.7296124,
+    "seen": 1788536044.527586,
+    "ast_hash": "6043f9cfffadce2c1a322f2ae946c1b1",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1788532106.7301116,
+    "seen": 1788536044.527586,
+    "ast_hash": "a4698077076ee57237dc918c7d330ac3",
+    "semantic_hash": ""
+  },
+  "docs/FORM.md": {
+    "mtime": 1788536536.2005093,
+    "seen": 1788768483.9420218,
+    "ast_hash": "a2a186204b5bcc3b8e741e86b360b5ed",
+    "semantic_hash": ""
+  },
+  "docs/N8N.md": {
+    "mtime": 1788536536.2010098,
+    "seen": 1788768483.9420218,
+    "ast_hash": "b0ab49e69fd621c4e0a83eafd4b8ffde",
+    "semantic_hash": ""
+  },
+  "docs/PLANNING-PISCINA.md": {
+    "mtime": 1788532106.7316115,
+    "seen": 1788536044.527586,
+    "ast_hash": "54f7cc3781937241d35ae6eedecf1144",
+    "semantic_hash": ""
+  },
+  "docs/PLANNING.md": {
+    "mtime": 1788532106.7316115,
+    "seen": 1788536044.527586,
+    "ast_hash": "0d7104f98a7525ac303240d32802f96d",
+    "semantic_hash": ""
+  },
+  "docs/STATO.md": {
+    "mtime": 1788534102.7657468,
+    "seen": 1788536044.527586,
+    "ast_hash": "f7186d568ca7ab4c0896c2f12b30a963",
+    "semantic_hash": ""
+  },
+  "docs/SUPABASE.md": {
+    "mtime": 1788532106.7316115,
+    "seen": 1788536044.527586,
+    "ast_hash": "320e45fed9e99675390af0e459ed6da4",
+    "semantic_hash": ""
+  },
+  "src/content/abbonamenti/all-lume.md": {
+    "mtime": 1788532106.7674513,
+    "seen": 1788536044.527586,
+    "ast_hash": "67aac53a33b95492809e2000c3f123a5",
+    "semantic_hash": ""
+  },
+  "src/content/abbonamenti/gold.md": {
+    "mtime": 1788532106.7679517,
+    "seen": 1788536044.527586,
+    "ast_hash": "757a065cd2b69bb49fc417dc828b1020",
+    "semantic_hash": ""
+  },
+  "src/content/abbonamenti/sala-pesi.md": {
+    "mtime": 1788532106.7679517,
+    "seen": 1788536044.527586,
+    "ast_hash": "209395d49510cb8d4532ca4f2403164c",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/nuoto-libero.md": {
+    "mtime": 1788533994.124781,
+    "seen": 1788536044.527586,
+    "ast_hash": "702d8aa842c0862448cf634f430289c0",
+    "semantic_hash": ""
+  },
+  "src/content/discipline/scuola-nuoto-adulti.md": {
+    "mtime": 1788533994.1287808,
+    "seen": 1788536044.527586,
+    "ast_hash": "c30c7b2afee25dcd016eebfc23ecbb9d",
+    "semantic_hash": ""
+  },
+  "src/content/helpdesk/accesso-senza-braccialetto.md": {
+    "mtime": 1788532106.7709534,
+    "seen": 1788536044.527586,
+    "ast_hash": "8604b08317998cdd9f7e1fb96fbe92d1",
+    "semantic_hash": ""
+  },
+  "src/content/helpdesk/allenarsi-senza-personale.md": {
+    "mtime": 1788532106.7714522,
+    "seen": 1788536044.527586,
+    "ast_hash": "29333056a4fc02a3572102e5040231e5",
+    "semantic_hash": ""
+  },
+  "src/content/helpdesk/certificato-medico-scuola-nuoto.md": {
+    "mtime": 1788532106.7714522,
+    "seen": 1788536044.527586,
+    "ast_hash": "9b8b3eecdd83abfd5c22ce9003543bc8",
+    "semantic_hash": ""
+  },
+  "public/apple-touch-icon.png": {
+    "mtime": 1788532106.7364097,
+    "seen": 1788536044.5285854,
+    "ast_hash": "8406c9255fa7629f9334f212c560059d",
+    "semantic_hash": ""
+  },
+  "public/favicon-32.png": {
+    "mtime": 1788532106.7364097,
+    "seen": 1788536044.5285854,
+    "ast_hash": "0ca4ca640939f7f41129f1959b675588",
+    "semantic_hash": ""
+  },
+  "public/logo-lume.png": {
+    "mtime": 1788532106.7369096,
+    "seen": 1788536044.5285854,
+    "ast_hash": "c4db76a0fb7298b3dc270fff36d587ab",
+    "semantic_hash": ""
+  },
+  "public/media/mappa-centri.png": {
+    "mtime": 1788532106.746432,
+    "seen": 1788536044.5290852,
+    "ast_hash": "785bae3d4b04d54e8a0c22c83d1f92cc",
+    "semantic_hash": ""
+  },
+  "public/media/mappa-centri.webp": {
+    "mtime": 1788532106.7469318,
+    "seen": 1788536044.5290852,
+    "ast_hash": "b3f9c5d6cc791119c00c87b3cd25beb1",
+    "semantic_hash": ""
+  },
+  "src/assets/centri/macerata-sala-pesi.jpg": {
+    "mtime": 1788532106.7609384,
+    "seen": 1788536044.5295873,
+    "ast_hash": "3c7db5868c17aa3e13f6ee40ad4f9171",
+    "semantic_hash": ""
+  },
+  "public/media/macerata-drone.mp4": {
+    "mtime": 1788532106.7409103,
+    "seen": 1788536044.5320857,
+    "ast_hash": "01214acc0eaf34daf39cd8b143fa7951",
+    "semantic_hash": ""
+  },
+  "public/media/montecassiano-drone.mp4": {
+    "mtime": 1788532106.7534385,
+    "seen": 1788536044.5320857,
+    "ast_hash": "0c47f0b961a85ae8d8c7623b3174b89b",
+    "semantic_hash": ""
+  }
+}

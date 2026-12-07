@@ -36,6 +36,7 @@ const totale = slides.length + 1;
       <main id="m">
         {slides.map((s, i) => (
           <section class={'sl t-' + s.tono} data-i={i}>
+            <div class="mq" aria-hidden="true"><span>{Array.from({ length: 8 }).map(() => s.chip + ' ✦ ').join('')}</span></div>
             <div class="in">
               <span class="chip r" style="--d:0">{s.chip}</span>
               <h1 class={s.numero ? 'h-sm' : ''}>{parole(s.titolo).map((w, k) => <span class="w r" style={'--d:' + (1 + k)}>{w}&nbsp;</span>)}</h1>
@@ -66,6 +67,8 @@ const totale = slides.length + 1;
       <p class="txt">Controlla di aver aperto l’indirizzo completo ricevuto via mail, oppure scrivici: ti aiutiamo noi.</p>
     </div></section></main>
   )}
+  <script is:inline src="/vendor/gsap.min.js" defer></script>
+  <script is:inline src="/vendor/confetti.min.js" defer></script>
   <script is:inline src="/wrapped.js" defer></script>
 </body>
 </html>
@@ -121,5 +124,13 @@ const totale = slides.length + 1;
   #cond { background: #fff; color: #0b0b0d; border: 0; min-height: 56px; padding: 0 34px; border-radius: 99px; font-weight: 700; font-size: 17px; cursor: pointer; width: min(100%, 340px); }
   #cond:active { transform: scale(.96); }
   .lk { color: #fff; opacity: .7; font-size: 15px; padding: 12px; }
-  @media (prefers-reduced-motion: reduce) { .r { opacity: 1; transform: none; filter: none; transition: none; } .o, .chip, .num, .hint::after { animation: none !important; } html { scroll-snap-type: none; } .bar b { width: var(--p); transition: none; } }
+  .mq { position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%) rotate(-8deg); white-space: nowrap; overflow: hidden; pointer-events: none; z-index: -1; opacity: .09; }
+  .mq span { display: inline-block; font-family: 'Anton', 'Impact', sans-serif; font-size: 26vmin; text-transform: uppercase; will-change: transform; }
+  html.g .r, html.g .sl.on .r { opacity: 0; transform: none; filter: none; transition: none; }
+  html.g .sl.on .num, html.g .sl.on .chip { animation: none; }
+  html.g .week span, html.g .liv i, html.g .bar b { transition: none; }
+  html.g .sl.on .week span.on2, html.g .sl.on .liv span.on2 i, html.g .sl.on .bar b { transition: none; }
+  .w .c { display: inline-block; will-change: transform; }
+  @media (prefers-reduced-motion: reduce) {
+    .mq { display: none; } .r { opacity: 1; transform: none; filter: none; transition: none; } .o, .chip, .num, .hint::after { animation: none !important; } html { scroll-snap-type: none; } .bar b { width: var(--p); transition: none; } }
 </style>
