@@ -1,6 +1,6 @@
 (function () {
   var cards = [].slice.call(document.querySelectorAll('.card')), bars = [].slice.call(document.querySelectorAll('.prog i'));
-  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reduce = false; // animazioni sempre attive: e' il cuore dell'esperienza (se il sistema ha 'riduci movimento' le avremmo spente per errore)
   var G = window.gsap && !reduce ? window.gsap : null;
   var NB = String.fromCharCode(160);
   if (!cards.length) return;
