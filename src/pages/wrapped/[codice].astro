@@ -1,7 +1,5 @@
 ---
-import '@fontsource/unbounded/700.css';
 import '@fontsource/unbounded/900.css';
-import '@fontsource/inter/500.css';
 import '@fontsource/inter/700.css';
 import { rpc } from '../../lib/supabaseRpc';
 import { slide, type DatiWrapped } from '../../data/wrapped';
@@ -11,6 +9,7 @@ const { codice } = Astro.params;
 let dati: DatiWrapped | null = null;
 try { dati = await rpc<DatiWrapped | null>('site_wrapped', { p_codice: codice }); } catch { dati = null; }
 Astro.response.headers.set('Cache-Control', 'no-store');
+if (dati) Astro.response.headers.set('Netlify-CDN-Cache-Control', 'public, s-maxage=900, stale-while-revalidate=3600');
 Astro.response.headers.set('Referrer-Policy', 'no-referrer');
 const slides = dati ? slide(dati) : [];
 const parole = (t: string) => t.split(' ');
@@ -71,9 +70,7 @@ const totale = slides.length + 1;
     </div></section></main>
   )}
   <script is:inline src="/vendor/gsap.min.js" defer></script>
-  <script is:inline src="/vendor/confetti.min.js" defer></script>
-  <script is:inline src="/condividi.js" defer></script>
-  <script is:inline src="/wrapped.js" defer></script>
+  <script is:inline src="/wrapped.js?v=4" defer></script>
 </body>
 </html>
 <style is:global>
@@ -92,7 +89,8 @@ const totale = slides.length + 1;
   .card { position: absolute; inset: 0; display: grid; place-items: center; padding: 72px 28px calc(56px + env(safe-area-inset-bottom)); text-align: center; visibility: hidden; opacity: 0; overflow: hidden; }
   .card.act { visibility: visible; opacity: 1; }
   .card::after { content: ''; position: absolute; inset: 0; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); opacity: .22; pointer-events: none; }
-  .art { position: absolute; inset: -10%; will-change: transform; transform: translateZ(0); animation: respira 9s ease-in-out infinite alternate; }
+  .art { position: absolute; inset: -10%; }
+  .card.act .art { will-change: transform; animation: respira 9s ease-in-out infinite alternate; }
   @keyframes respira { to { transform: scale(1.12) rotate(2.5deg); } }
   .t-a { --ink: #a8a2f5; } .t-b { --ink: #f59a96; } .t-c { --ink: #c9f26b; }
   .t-a .art { background: radial-gradient(ellipse 78% 100% at 50% 0%, #141414 0 5%, #5448e0 10%, #79b9f6 13%, #52751a 17%, #141414 21%, #5448e0 27%, #79b9f6 30%, #52751a 34%, #141414 39%, #5448e0 45%, #79b9f6 48%, #141414 55%, #14141400 57%), radial-gradient(ellipse 78% 100% at 50% 100%, #141414 0 5%, #5448e0 10%, #79b9f6 13%, #52751a 17%, #141414 21%, #5448e0 27%, #79b9f6 30%, #52751a 34%, #141414 39%, #5448e0 45%, #79b9f6 48%, #141414 55%, #14141400 57%); background-size: 100% 46%, 100% 46%; background-position: top, bottom; background-repeat: no-repeat; }

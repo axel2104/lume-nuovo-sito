@@ -101,4 +101,8 @@
   if (sh) sh.addEventListener('click', function () { storia(cards[cur]); });
   var rv = document.getElementById('riv'); if (rv) rv.addEventListener('click', function () { show(0, -1); });
   if (cards.length === 1) cards[0].classList.add('act'); else show(0, 1);
+  // coriandoli e condivisione si scaricano a pagina gia' mostrata, non bloccano l'avvio
+  function carica(src) { var s = document.createElement('script'); s.src = src; s.async = true; document.head.appendChild(s); }
+  var idle = window.requestIdleCallback || function (f) { setTimeout(f, 800); };
+  idle(function () { carica('/vendor/confetti.min.js'); carica('/condividi.js?v=2'); });
 })();
