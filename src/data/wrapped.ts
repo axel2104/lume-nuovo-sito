@@ -5,7 +5,7 @@ export interface DatiWrapped {
   dow?: number; dow_n?: number; fascia?: 'mattina' | 'pranzo' | 'pomeriggio' | 'sera';
   sede?: number; nsedi?: number; corsi?: number; corso?: string; corso_n?: number;
 }
-export interface Slide { chip: string; titolo: string; numero?: string; testo?: string; tono: 'a' | 'b' | 'c' }
+export interface Slide { chip: string; titolo: string; numero?: string; testo?: string; tono: 'a' | 'b' | 'c'; viz?: { t: 'week'; v: number } | { t: 'liv'; v: number } | { t: 'bar'; v: number } }
 
 export const MESI = ['', 'gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 export const GIORNI = ['', 'lunedì', 'martedì', 'mercoledì', 'giovedì', 'venerdì', 'sabato', 'domenica'];
@@ -35,15 +35,15 @@ export function slide(d: DatiWrapped): Slide[] {
   const s: Slide[] = [];
   s.push({ chip: 'Il tuo 2026 a Lume', titolo: 'Allaccia le cinture, ' + (d.nome || 'campione'), testo: 'Abbiamo fatto due conti sul tuo anno.', tono: 'a' });
   s.push({ chip: 'Quante volte', titolo: 'Hai varcato la porta di Lume', numero: String(d.giorni), testo: 'giorni diversi nel 2026. ' + SOTTO_GIORNI(d.giorni), tono: 'b' });
-  if (d.top && d.top <= 50) s.push({ chip: 'Tra i soci', titolo: 'Sei nel top ' + d.top + '%', testo: 'Degli iscritti Lume che si sono allenati più spesso quest’anno. Complimenti vero.', tono: 'c' });
+  if (d.top && d.top <= 50) s.push({ chip: 'Tra i soci', titolo: 'Sei nel top ' + d.top + '%', testo: 'Degli iscritti Lume che si sono allenati più spesso quest’anno. Complimenti vero.', tono: 'c', viz: { t: 'bar', v: 100 - d.top } });
   if (d.mese) s.push({ chip: 'Il tuo momento', titolo: 'Il tuo mese migliore: ' + MESI[d.mese], numero: String(d.mese_giorni), testo: 'giorni passati da noi. Quando ingrani, non ti ferma nessuno.', tono: 'a' });
   if (d.striscia && d.striscia >= 3) s.push({ chip: 'Costanza', titolo: 'Settimane di fila', numero: String(d.striscia), testo: 'La striscia più lunga senza saltare una settimana. La parte difficile è questa, e tu l’hai fatta.', tono: 'b' });
-  if (d.dow) s.push({ chip: 'Il tuo rito', titolo: 'Il tuo giorno fisso: il ' + GIORNI[d.dow], testo: d.fascia ? FASCIA[d.fascia] : 'Un appuntamento che ormai nessuno ti toglie.', tono: 'c' });
+  if (d.dow) s.push({ chip: 'Il tuo rito', titolo: 'Il tuo giorno fisso: il ' + GIORNI[d.dow], testo: d.fascia ? FASCIA[d.fascia] : 'Un appuntamento che ormai nessuno ti toglie.', tono: 'c', viz: { t: 'week', v: d.dow } });
   if (d.corso) s.push({ chip: 'I tuoi corsi', titolo: d.corso, numero: String(d.corsi), testo: 'corsi frequentati nel 2026. Il tuo preferito è stato ' + d.corso + ', ' + d.corso_n + ' volte.', tono: 'a' });
   if (d.sede) s.push(d.nsedi && d.nsedi > 1
     ? { chip: 'Le tue sedi', titolo: 'Hai girato ' + d.nsedi + ' sedi', testo: 'La tua preferita: ' + SEDI[d.sede] + '. Hai capito che Lume è più di un posto solo.', tono: 'b' }
     : { chip: 'La tua sede', titolo: SEDI[d.sede] || 'Lume', testo: 'La tua casa per tutto l’anno. Nel 2027 prova anche le altre: l’accesso Open ti aspetta.', tono: 'b' });
   const L = livello(d.giorni);
-  s.push({ chip: 'Il tuo livello', titolo: L.nome, testo: L.testo, tono: 'c' });
+  s.push({ chip: 'Il tuo livello', titolo: L.nome, testo: L.testo, tono: 'c', viz: { t: 'liv', v: LIVELLI.length - 1 - LIVELLI.indexOf(L) } });
   return s;
 }
