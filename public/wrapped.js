@@ -110,5 +110,5 @@
   // coriandoli e condivisione si scaricano a pagina gia' mostrata, non bloccano l'avvio
   function carica(src) { var s = document.createElement('script'); s.src = src; s.async = true; document.head.appendChild(s); }
   var idle = window.requestIdleCallback || function (f) { setTimeout(f, 800); };
-  idle(function () { carica('/vendor/confetti.min.js'); carica('/condividi.js?v=3'); });
+  idle(function () { carica('/vendor/confetti.min.js'); carica('/condividi.js?v=4'); });
 })();

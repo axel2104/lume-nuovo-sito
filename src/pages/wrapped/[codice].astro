@@ -37,7 +37,7 @@ const totale = slides.length + 1;
       <main id="m">
         {slides.map((s, i) => (
           <section class={'card t-' + s.tono} data-i={i}>
-            <div class="art" aria-hidden="true"></div><svg class="beat" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 62 H70 L82 42 L94 70 L108 6 L122 94 L140 28 L158 72 L176 20 L194 80 L206 46 L218 62 H400"></path></svg>
+            <div class="art" aria-hidden="true"></div><svg class="beat" viewBox="0 0 400 60" aria-hidden="true"><path pathLength="1" d="M0 36 H118 L128 26 L138 42 L148 4 L158 56 L168 18 L178 40 L186 30 L194 36 H400"></path></svg>
             <div class="in">
               <span class="chip">{s.chip}</span>
               <h1 class={s.numero ? 'h-sm' : ''}>{parole(s.titolo).map((w) => <span class="w">{w}&nbsp;</span>)}</h1>
@@ -51,7 +51,7 @@ const totale = slides.length + 1;
           </section>
         ))}
         <section class="card t-c fine" data-i={slides.length}>
-          <div class="art" aria-hidden="true"></div><svg class="beat" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 62 H70 L82 42 L94 70 L108 6 L122 94 L140 28 L158 72 L176 20 L194 80 L206 46 L218 62 H400"></path></svg>
+          <div class="art" aria-hidden="true"></div><svg class="beat" viewBox="0 0 400 60" aria-hidden="true"><path pathLength="1" d="M0 36 H118 L128 26 L138 42 L148 4 L158 56 L168 18 L178 40 L186 30 L194 36 H400"></path></svg>
           <div class="in">
             <span class="chip">Il 2027 inizia adesso</span>
             <h1>{['Il', 'prossimo', 'anno', 'lo', 'scriviamo', 'insieme'].map((w) => <span class="w">{w}&nbsp;</span>)}</h1>
@@ -71,7 +71,7 @@ const totale = slides.length + 1;
     </div></section></main>
   )}
   <script is:inline src="/vendor/gsap.min.js" defer></script>
-  <script is:inline src="/wrapped.js?v=5" defer></script>
+  <script is:inline src="/wrapped.js?v=6" defer></script>
 </body>
 </html>
 <style is:global>
@@ -97,7 +97,8 @@ const totale = slides.length + 1;
   .t-a .art { background: radial-gradient(ellipse 78% 100% at 50% 0%, #0b0b0d 0 5%, #7a0a3e 10%, #ff5a8a 13%, #c40054 17%, #0b0b0d 21%, #7a0a3e 27%, #ff5a8a 30%, #c40054 34%, #0b0b0d 39%, #7a0a3e 45%, #ff5a8a 48%, #0b0b0d 55%, #0b0b0d00 57%), radial-gradient(ellipse 78% 100% at 50% 100%, #0b0b0d 0 5%, #7a0a3e 10%, #ff5a8a 13%, #c40054 17%, #0b0b0d 21%, #7a0a3e 27%, #ff5a8a 30%, #c40054 34%, #0b0b0d 39%, #7a0a3e 45%, #ff5a8a 48%, #0b0b0d 55%, #0b0b0d00 57%); background-size: 100% 46%, 100% 46%; background-position: top, bottom; background-repeat: no-repeat; }
   .t-b .art { background: radial-gradient(circle 125vmax at 100% 0%, #0b0b0d 0 12%, #5b1a3a 16%, #c40054 19%, #ff5a8a 22%, #ffa0be 26%, #ffd6e3 29%, #0b0b0d 34%, #0b0b0d00 36%), radial-gradient(circle 125vmax at 0% 100%, #0b0b0d 0 12%, #5b1a3a 16%, #c40054 19%, #ff5a8a 22%, #ffa0be 26%, #ffd6e3 29%, #0b0b0d 34%, #0b0b0d00 36%); background-repeat: no-repeat; }
   .t-c .art { background: radial-gradient(ellipse 46% 36% at 50% 50%, #0b0b0d 0 92%, #ffd6e3 95%, #ff5a8a 98%, #ff5a8a00 100%), radial-gradient(ellipse 90% 80% at 50% 50%, #c40054 0 45%, #7a0a3e 100%); }
-  .beat { position: absolute; left: 0; right: 0; top: 50%; width: 100%; height: 150px; transform: translateY(-50%); opacity: .32; z-index: 1; pointer-events: none; overflow: visible; }
+  .beat { position: absolute; left: 0; right: 0; bottom: calc(64px + env(safe-area-inset-bottom)); width: 100%; height: auto; opacity: .55; z-index: 1; pointer-events: none; }
+  .fine .beat { display: none; }
   .beat path { fill: none; stroke: #fff; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; }
   .brand { position: fixed; z-index: 25; top: max(26px, calc(env(safe-area-inset-top) + 16px)); left: 14px; display: flex; align-items: center; gap: 8px; color: #fff; font: 900 15px Unbounded, sans-serif; letter-spacing: .08em; pointer-events: none; }
   .brand img { width: 28px; height: 28px; display: block; border-radius: 50%; box-shadow: 0 0 0 2px #fff; }

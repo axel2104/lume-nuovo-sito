@@ -11,7 +11,7 @@
     x.fillStyle = g; x.fillRect(-rx * 2, -rx * 2, rx * 4, rx * 4); x.restore();
   }
   var D = '#0b0b0d', Z = 'rgba(11,11,13,0)';
-  var BEAT = [[0, 62], [70, 62], [82, 42], [94, 70], [108, 6], [122, 94], [140, 28], [158, 72], [176, 20], [194, 80], [206, 46], [218, 62], [400, 62]];
+  var BEAT = [[0, 36], [118, 36], [128, 26], [138, 42], [148, 4], [158, 56], [168, 18], [178, 40], [186, 30], [194, 36], [400, 36]];
   function logo() { return new Promise(function (r) { var i = new Image(); i.onload = function () { r(i); }; i.onerror = function () { r(null); }; i.src = '/logo-lume.png'; }); }
   // 1) prepara il file (lento: font, logo, canvas)  2) invia (immediato, dentro il gesto dell'utente)
   window.lumeStoriaPrepara = async function (o) {
@@ -32,8 +32,8 @@
       arco(x, W / 2, H / 2, W * .5, H * .36, [[0, D], [.92, D], [.95, '#ffd6e3'], [.98, '#ff5a8a'], [1, Z]]);
     }
     // battito
-    x.save(); x.globalAlpha = .22; x.strokeStyle = '#fff'; x.lineWidth = 7; x.lineJoin = 'round'; x.lineCap = 'round'; x.beginPath();
-    BEAT.forEach(function (p, i) { var px = p[0] / 400 * W, py = H * .5 + (p[1] - 50) * 3.2; if (i) x.lineTo(px, py); else x.moveTo(px, py); }); x.stroke(); x.restore();
+    x.save(); x.globalAlpha = .55; x.strokeStyle = '#fff'; x.lineWidth = 6; x.lineJoin = 'round'; x.lineCap = 'round'; x.beginPath();
+    BEAT.forEach(function (p, i) { var px = p[0] / 400 * W, py = H - 330 + p[1] * (W / 400) - 30; if (i) x.lineTo(px, py); else x.moveTo(px, py); }); x.stroke(); x.restore();
     // logo in alto
     if (lg) { x.drawImage(lg, 70, 96, 84, 84); }
     x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = '900 44px "' + f + '", Inter, sans-serif'; x.fillText('LUME', 172, 154);
