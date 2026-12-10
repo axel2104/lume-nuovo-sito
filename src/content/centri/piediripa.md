@@ -21,7 +21,7 @@ servizi:
   - "Calisthenics e functional"
   - "Allenamento ibrido e performance"
 immagine: ../../assets/centri/piediripa/foto-sala-cardio-macchine.jpg
-# Listino Val di Chienti: soluzione unica e 12 rate; il Mensile Flex (90 euro) e quello unico di Macerata, su Sala pesi e All Inclusive. Quota di attivazione non indicata (0 = non si mostra).
+# Listino Val di Chienti: soluzione unica e 12 rate; il Mensile Flex (90 euro) e quello unico di Macerata, su tutti i piani. Quota di attivazione non indicata (0 = non si mostra).
 listino:
   attivazione: 0
   piani:
@@ -59,9 +59,11 @@ listino:
         - 3 ingressi CrossFit
       annuale: 720
       rate: 780
+      mensile: 90
       pgm:
         annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=200
         rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=199
+        mensile: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=24
       evidenza: true
     - nome: Gold Val di Chienti
       per: Box CrossFit open, sala pesi e corsi
@@ -74,6 +76,8 @@ listino:
       pgm:
         annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=201
         rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=202
+        mensile: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=24
+      mensile: 90
       evidenza: false
   over65:
     titolo: Over 65
