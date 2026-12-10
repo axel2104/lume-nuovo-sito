@@ -34,6 +34,7 @@ formule:
   - id: mensile
     prezzo: 90
     periodo: mese
+    pgmUrl: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=24
     pagamento: Addebito mensile su carta di credito, debito o conto corrente
     durataMinima: un mese
     badge: Disdici quando vuoi
