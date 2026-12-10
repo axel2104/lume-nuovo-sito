@@ -87,7 +87,7 @@ listino:
         - Nuoto libero
         - Box CrossFit senza limiti
       annuale: 900
-      rate: 960
+      rate: 1020
       mensile: 105
       evidenza: true
       pgm:

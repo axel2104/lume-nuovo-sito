@@ -275,7 +275,7 @@ Lume Macerata:
 | --- | --- | --- | --- |
 | Sala Pesi | Sala cardio e pesi, programma di allenamento, Technogym App | 660 euro | 60 euro/mese |
 | All Lume | Sala cardio e pesi, corsi fitness, Technogym App | 720 euro | 65 euro/mese |
-| All Lume GOLD | Tutte le attività della sede, box CrossFit senza limiti, Technogym App | 900 euro | 80 euro/mese |
+| All Lume GOLD | Tutte le attività della sede, box CrossFit senza limiti, Technogym App | 900 euro | 85 euro/mese |
 
 All Lume GOLD è disponibile anche in formula Mensile (Flex) a 105 euro al mese.
 

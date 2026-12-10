@@ -30,7 +30,7 @@ listino:
       attivita:
         - Sala pesi e cardio
       annuale: 540
-      rate: 576
+      rate: 600
       pgm:
         annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=195
         rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=196
@@ -66,7 +66,7 @@ listino:
         - Corsi fitness
         - Box CrossFit senza limiti
       annuale: 850
-      rate: 900
+      rate: 960
       pgm:
         annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=201
         rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=4&PaymentPlanId=202

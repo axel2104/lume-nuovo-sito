@@ -26,7 +26,7 @@ formule:
       - Una sospensione di 30 giorni gratuita
       - Sospensioni aggiuntive 21 € al mese
   - id: rate
-    prezzo: 80
+    prezzo: 85
     periodo: mese
     pgmUrl: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=184
     pagamento: Pagamento in 12 rate con Pagodil® o Pagolight®
