@@ -1,21 +1,14 @@
 ---
 /**
- * Landing dell'invito: un socio chiede il link da girare a un amico.
- *
- * Il pezzo che manca al pass prova. `/prova` sa accogliere chi arriva invitato
- * (`?ref=…`), ma finora nessuna pagina permetteva di *diventare* invitante:
- * l'unico modo era chiederlo in reception, quindi il referral esisteva solo per
- * chi ci passava davanti.
- *
- * Sul vecchio sito non c'era: il censimento dei form ha trovato quattro
- * Typeform — i due informativi per sede, il Guest Pass e la scuola nuoto — e
- * nessuno di questi raccoglieva inviti.
+ * Landing del referral: il socio può mandare direttamente un invito oppure
+ * chiedere il proprio link personale e girarlo da sé. Entrambi portano a
+ * `/prova?ref=…`, dove la persona invitata richiede il pass.
  *
  * Due numeri, due trattamenti opposti. Il **premio per chi invita** sta nel
  * titolo: è l'incentivo, e una pagina che non lo dice non serve a niente. Il
  * **prezzo ridotto del pass** non è scritto qui: la pagina è pubblica, e
  * metterlo in vetrina accanto ai 15 € di listino significa che nessuno paga più
- * il pieno. Lo mostra il form, dopo che il check ha riconosciuto un socio.
+ * il pieno. Lo mostra il form del link, dopo che il check ha riconosciuto un socio.
  * Vedi `PASS` e `PREMIO_INVITO` in `src/data/abbonamenti.ts`.
  */
 import Layout from '../layouts/Layout.astro';
@@ -26,16 +19,16 @@ import { PREMIO_INVITO } from '../data/abbonamenti';
 
 const passi = [
   {
-    titolo: 'Ti riconosciamo',
-    testo: 'Metti l’email con cui sei iscritto e il centro dove ti alleni. Nient’altro.',
+    titolo: 'Ci dici chi invitare',
+    testo: 'Inserisci la tua email da socio, il tuo centro e i recapiti della persona a cui vuoi far provare Lume.',
   },
   {
-    titolo: 'Ti mandiamo il link',
-    testo: 'Arriva sulla stessa email. È personale: chi lo usa risulta arrivato da te.',
+    titolo: 'Le mandiamo le istruzioni',
+    testo: 'Riceve un’email e un messaggio WhatsApp con il tuo link personale e i passaggi da seguire.',
   },
   {
-    titolo: 'Lo giri a chi vuoi',
-    testo: 'WhatsApp, di persona, come preferisci. Il pass lo richiede lui, non tu.',
+    titolo: 'Richiede il pass',
+    testo: 'Apre il link, conferma la sua email e ottiene il codice per la settimana di prova.',
   },
   {
     titolo: 'Il tuo prossimo abbonamento costa meno',
@@ -46,7 +39,7 @@ const passi = [
 
 <Layout
   title="Invita un amico — Lume Fitness Club"
-  description="Sei iscritto a Lume? Chiedi il tuo link personale e fai provare il club a chi vuoi: una settimana intera di accesso completo, a prezzo ridotto."
+  description="Sei iscritto a Lume? Invita una persona a provare il club per una settimana: le mandiamo noi le istruzioni e, se si iscrive, ricevi un voucher."
 >
   <Header />
 
@@ -86,7 +79,7 @@ const passi = [
               <h4>Le regole, senza asterischi</h4>
               <ul>
                 <li>Il pass è per chi non ha mai avuto un abbonamento o un pass Lume.</li>
-                <li>Puoi invitare quante persone vuoi, ma ognuna può usarlo una volta sola.</li>
+                <li>Ogni persona può usare il pass una volta sola. Puoi registrare fino a 5 inviti ogni 24 ore.</li>
                 <li>
                   I {PREMIO_INVITO} € arrivano quando la persona che hai invitato si iscrive,
                   non quando fa la settimana di prova, e si usano sul tuo prossimo
@@ -95,8 +88,8 @@ const passi = [
                 <li>Il codice va attivato entro 30 giorni dalla richiesta.</li>
                 <li>Il primo ingresso si fa in reception con un documento.</li>
                 <li>
-                  Non ci serve l'email del tuo amico: il link lo giri tu, la richiesta la fa
-                  lui.
+                  Prima di compilare l’invito, chiedi alla persona se accetta di ricevere
+                  le istruzioni da Lume via email e WhatsApp.
                 </li>
               </ul>
             </div>
@@ -109,8 +102,146 @@ const passi = [
           </div>
 
           <div class="inv-form">
-            <FormInline flusso="referral" medium="PaginaInvita" />
+            <div class="lf-inline lf" data-invita-amico>
+              <h2 class="lf-title d">Invita un amico</h2>
+              <p class="lf-sub">
+                Lasciaci i recapiti della persona che vuoi portare: riceverà il tuo link
+                e le istruzioni per richiedere il pass.
+              </p>
+
+              <form data-invito-form>
+                <input
+                  type="text"
+                  name="azienda"
+                  class="lf-hp"
+                  tabindex="-1"
+                  autocomplete="off"
+                  aria-hidden="true"
+                  data-invito-hp
+                />
+
+                <fieldset class="inv-campi">
+                  <legend>I tuoi dati da socio</legend>
+                  <label class="lf-lab" for="invita-email">La tua email</label>
+                  <input
+                    class="lf-in"
+                    type="email"
+                    id="invita-email"
+                    name="email"
+                    placeholder="nome@esempio.it"
+                    autocomplete="email"
+                    inputmode="email"
+                    maxlength="254"
+                    required
+                  />
+
+                  <label class="lf-lab" for="invita-sede">Il tuo centro</label>
+                  <select class="lf-in" id="invita-sede" name="sede" required>
+                    <option value="">Scegli il centro</option>
+                    <option value="MACERATA">Macerata</option>
+                    <option value="MONTECASSIANO">Montecassiano</option>
+                    <option value="URBAN">Urban</option>
+                    <option value="VALDICHIENTI">Val di Chienti (Piediripa)</option>
+                  </select>
+                </fieldset>
+
+                <fieldset class="inv-campi">
+                  <legend>La persona che inviti</legend>
+                  <div class="lf-row2">
+                    <div>
+                      <label class="lf-lab" for="invita-nome">Nome</label>
+                      <input
+                        class="lf-in"
+                        type="text"
+                        id="invita-nome"
+                        name="nome"
+                        autocomplete="off"
+                        maxlength="100"
+                        required
+                      />
+                    </div>
+                    <div>
+                      <label class="lf-lab" for="invita-cognome">Cognome</label>
+                      <input
+                        class="lf-in"
+                        type="text"
+                        id="invita-cognome"
+                        name="cognome"
+                        autocomplete="off"
+                        maxlength="100"
+                      />
+                    </div>
+                  </div>
+
+                  <label class="lf-lab" for="invita-amico-email">La sua email</label>
+                  <input
+                    class="lf-in"
+                    type="email"
+                    id="invita-amico-email"
+                    name="amico_email"
+                    placeholder="nome@esempio.it"
+                    autocomplete="off"
+                    inputmode="email"
+                    maxlength="254"
+                    required
+                  />
+
+                  <label class="lf-lab" for="invita-telefono">Il suo telefono</label>
+                  <input
+                    class="lf-in"
+                    type="tel"
+                    id="invita-telefono"
+                    name="amico_phone"
+                    placeholder="Es. 333 123 4567"
+                    autocomplete="off"
+                    inputmode="tel"
+                    maxlength="30"
+                    required
+                  />
+                </fieldset>
+
+                <label class="lf-check inv-consenso" for="invita-consenso">
+                  <input type="checkbox" id="invita-consenso" name="consenso" required />
+                  <span>
+                    La persona che sto invitando acconsente a essere contattata da Lume via
+                    email e WhatsApp per ricevere informazioni sul pass prova. Consulta l’<a
+                      href="/privacy"
+                      target="_blank"
+                      rel="noopener">informativa privacy</a
+                    >. <b aria-hidden="true">*</b>
+                  </span>
+                </label>
+
+                <p class="lf-err" data-invito-errore role="alert" hidden></p>
+                <button type="submit" class="btn btn-red btn-full lf-next" data-invito-invia>
+                  <span>Invia l’invito</span>
+                  <span class="loader" aria-hidden="true"></span>
+                </button>
+              </form>
+
+              <div data-invito-ok role="status" tabindex="-1" hidden>
+                <div class="lf-ok" aria-hidden="true">✓</div>
+                <h3 class="lf-title d">Invito registrato</h3>
+                <p class="lf-sub">
+                  Ci siamo: la persona che hai invitato riceverà presto le istruzioni per
+                  richiedere il pass con il tuo link.
+                </p>
+              </div>
+            </div>
           </div>
+        </div>
+
+        <div class="inv-link">
+          <div class="inv-link-copy">
+            <span class="label">In alternativa</span>
+            <h2>Ricevi il tuo link personale</h2>
+            <p>
+              Preferisci girare tu l’invito? Ti mandiamo il link via email e lo condividi
+              come vuoi. In questo caso non devi lasciarci i recapiti della persona:
+              sarà lei a richiedere il pass.
+            </p>
+          </div>
+          <FormInline flusso="referral" medium="PaginaInvita" />
         </div>
       </div>
     </section>
@@ -118,6 +249,107 @@ const passi = [
 
   <Footer />
 </Layout>
+
+<script>
+  const messaggiInvito: Record<string, string> = {
+    non_socio: 'Non ti troviamo tra i soci con questa email. Controlla l’indirizzo o contatta la reception.',
+    gia_cliente: 'Questa persona è già in contatto con noi. Puoi invitare qualcun altro.',
+    limite: 'Hai già registrato 5 inviti nelle ultime 24 ore. Riprova più tardi.',
+    consenso: 'Per mandare l’invito serve il consenso della persona che stai invitando.',
+    errore: 'Non siamo riusciti a registrare l’invito. Riprova fra qualche istante.',
+  };
+
+  document.querySelectorAll('[data-invita-amico]').forEach((root) => {
+    if (!(root instanceof HTMLElement)) return;
+
+    const form = root.querySelector('[data-invito-form]');
+    const hp = root.querySelector('[data-invito-hp]');
+    const bottone = root.querySelector('[data-invito-invia]');
+    const erroreEl = root.querySelector('[data-invito-errore]');
+    const successo = root.querySelector('[data-invito-ok]');
+
+    if (
+      !(form instanceof HTMLFormElement) ||
+      !(hp instanceof HTMLInputElement) ||
+      !(bottone instanceof HTMLButtonElement) ||
+      !(erroreEl instanceof HTMLElement) ||
+      !(successo instanceof HTMLElement)
+    ) {
+      return;
+    }
+
+    const mostraErrore = (msg: string) => {
+      erroreEl.textContent = msg;
+      erroreEl.hidden = !msg;
+    };
+
+    const mostraSuccesso = () => {
+      mostraErrore('');
+      form.hidden = true;
+      successo.hidden = false;
+      successo.focus();
+    };
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (bottone.disabled) return;
+      mostraErrore('');
+
+      if (hp.value !== '') {
+        mostraSuccesso();
+        return;
+      }
+
+      const dati = new FormData(form);
+      const corpo = {
+        email: String(dati.get('email') || '').trim().toLowerCase(),
+        sede: String(dati.get('sede') || ''),
+        nome: String(dati.get('nome') || '').trim(),
+        cognome: String(dati.get('cognome') || '').trim(),
+        amico_email: String(dati.get('amico_email') || '').trim().toLowerCase(),
+        amico_phone: String(dati.get('amico_phone') || '').trim(),
+        consenso: dati.get('consenso') === 'on',
+        azienda: '',
+      };
+
+      if (corpo.email === corpo.amico_email) {
+        mostraErrore('L’email della persona che inviti deve essere diversa dalla tua.');
+        document.getElementById('invita-amico-email')?.focus();
+        return;
+      }
+
+      bottone.disabled = true;
+      bottone.classList.add('is-loading');
+      form.setAttribute('aria-busy', 'true');
+
+      try {
+        const res = await fetch('/api/invita', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(corpo),
+        });
+        const risposta = (await res.json().catch(() => ({}))) as {
+          ok?: boolean;
+          stato?: string;
+        };
+
+        if (res.ok && risposta.ok === true && risposta.stato === 'ok') {
+          mostraSuccesso();
+        } else {
+          mostraErrore(messaggiInvito[risposta.stato || ''] || messaggiInvito.errore);
+          if (risposta.stato === 'non_socio') document.getElementById('invita-email')?.focus();
+          if (risposta.stato === 'consenso') document.getElementById('invita-consenso')?.focus();
+        }
+      } catch {
+        mostraErrore(messaggiInvito.errore);
+      } finally {
+        bottone.disabled = false;
+        bottone.classList.remove('is-loading');
+        form.removeAttribute('aria-busy');
+      }
+    });
+  });
+</script>
 
 <style>
   .inv-grid {
@@ -217,6 +449,61 @@ const passi = [
     font-size: 13px;
     color: var(--mut);
   }
+  .inv-form,
+  .inv-link > * {
+    min-width: 0;
+  }
+  .inv-form .lf-in {
+    min-height: 52px;
+    font-size: 16px;
+  }
+  .inv-consenso {
+    min-height: 44px;
+  }
+  .inv-campi {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+  .inv-campi + .inv-campi {
+    margin-top: 26px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .inv-campi legend {
+    width: 100%;
+    padding: 0;
+    font-family: 'Anton', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--txt);
+  }
+  .inv-link {
+    display: grid;
+    gap: 28px;
+    align-items: start;
+    margin-top: 56px;
+    padding-top: 48px;
+    border-top: 1px solid var(--line);
+  }
+  .inv-link-copy h2 {
+    margin: 14px 0 12px;
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(30px, 5vw, 46px);
+    font-weight: 400;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+  .inv-link-copy p {
+    max-width: 52ch;
+    margin: 0;
+    color: var(--mut);
+    font-size: 14px;
+  }
 
   @media (min-width: 640px) {
     .inv-passi {
@@ -225,12 +512,12 @@ const passi = [
   }
   @media (min-width: 1024px) {
     .inv-grid {
-      grid-template-columns: 1fr 0.85fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
       gap: 48px;
     }
-    .inv-form {
-      position: sticky;
-      top: 96px;
+    .inv-link {
+      grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr);
+      gap: 48px;
     }
   }
 </style>
