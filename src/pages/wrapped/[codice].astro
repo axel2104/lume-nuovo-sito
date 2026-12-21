@@ -7,14 +7,14 @@ import { slide, type DatiWrapped } from '../../data/wrapped';
 export const prerender = false;
 const { codice } = Astro.params;
 let dati: DatiWrapped | null = null;
-try { dati = await rpc<DatiWrapped | null>('site_wrapped', { p_codice: codice }); } catch { dati = null; }
+try { dati = await rpc<DatiWrapped | null>('site_wrapped_leggi', { p_codice: codice }); } catch { dati = null; }
 Astro.response.headers.set('Cache-Control', 'no-store');
-if (dati) Astro.response.headers.set('Netlify-CDN-Cache-Control', 'public, s-maxage=900, stale-while-revalidate=3600');
+if (dati) Astro.response.headers.set('Netlify-CDN-Cache-Control', 'public, s-maxage=604800, stale-while-revalidate=86400, durable');
 Astro.response.headers.set('Referrer-Policy', 'no-referrer');
 const slides = dati ? slide(dati) : [];
 const parole = (t: string) => t.split(' ');
 const GG = ['L', 'M', 'M', 'G', 'V', 'S', 'D'];
-const NIV = ['Ripartenza', 'Costante', 'Instancabile', 'Colonna'];
+const NIV = ['Crescita', 'Costante', 'Instancabile', 'Colonna'];
 const totale = slides.length + 1;
 ---
 <!doctype html>
@@ -26,6 +26,9 @@ const totale = slides.length + 1;
   <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#0b0b0d" />
   <title>Il tuo 2026 a Lume</title>
+  <link rel="preload" href="/vendor/gsap.min.js" as="script" />
+  <link rel="preload" href="/wrapped.js?v=7" as="script" />
+  <link rel="preload" href="/logo-lume.png" as="image" />
 </head>
 <body>
   {dati ? (
@@ -70,6 +73,7 @@ const totale = slides.length + 1;
       <p class="txt">Controlla di aver aperto l’indirizzo completo ricevuto via mail, oppure scrivici: ti aiutiamo noi.</p>
     </div></section></main>
   )}
+  {dati && <script is:inline define:vars={{ codice }}>navigator.sendBeacon('/api/wrapped-visto', codice);</script>}
   <script is:inline src="/vendor/gsap.min.js" defer></script>
   <script is:inline src="/wrapped.js?v=7" defer></script>
 </body>
