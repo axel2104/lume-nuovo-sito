@@ -27,7 +27,7 @@ const totale = slides.length + 1;
   <meta name="theme-color" content="#0b0b0d" />
   <title>Il tuo 2026 a Lume</title>
   <link rel="preload" href="/vendor/gsap.min.js" as="script" />
-  <link rel="preload" href="/wrapped.js?v=7" as="script" />
+  <link rel="preload" href="/wrapped.js?v=8" as="script" />
   <link rel="preload" href="/logo-lume.png" as="image" />
 </head>
 <body>
@@ -73,9 +73,11 @@ const totale = slides.length + 1;
       <p class="txt">Controlla di aver aperto l’indirizzo completo ricevuto via mail, oppure scrivici: ti aiutiamo noi.</p>
     </div></section></main>
   )}
+  <noscript><style>.card{visibility:visible;opacity:1}.card + .card{display:none}</style></noscript>
+  <script is:inline>setTimeout(function () { if (!document.querySelector('.card.act')) { var c = document.querySelector('.card'); if (c) c.classList.add('act'); } }, 2500);</script>
   {dati && <script is:inline define:vars={{ codice }}>navigator.sendBeacon('/api/wrapped-visto', codice);</script>}
   <script is:inline src="/vendor/gsap.min.js" defer></script>
-  <script is:inline src="/wrapped.js?v=7" defer></script>
+  <script is:inline src="/wrapped.js?v=8" defer></script>
 </body>
 </html>
 <style is:global>
@@ -123,6 +125,8 @@ const totale = slides.length + 1;
   .liv i { width: clamp(52px, 16vw, 72px); height: 28px; border-radius: 10px; background: #ffffff22; }
   .liv span:nth-child(1) i { --h: 36px; } .liv span:nth-child(2) i { --h: 50px; } .liv span:nth-child(3) i { --h: 72px; } .liv span:nth-child(4) i { --h: 96px; }
   .liv span.on2 { opacity: 1; } .liv span.on2 i { height: var(--h); background: var(--rosa); box-shadow: 0 0 20px #ff5a8a99; }
+  .nx { position: fixed; z-index: 25; left: 50%; bottom: max(18px, calc(env(safe-area-inset-bottom) + 10px)); transform: translateX(-50%); background: #ffffff26; color: #fff; border: 0; border-radius: 99px; min-height: 44px; padding: 0 26px; font: 700 14px Inter, sans-serif; cursor: pointer; }
+  .nx[hidden] { display: none; }
   #cond { background: #fff; color: #c40054; border: 0; min-height: 56px; padding: 0 34px; border-radius: 99px; font-weight: 800; font-size: 17px; cursor: pointer; width: min(100%, 340px); font-family: inherit; }
   .lk { background: none; border: 0; color: var(--ink); opacity: .8; font-size: 15px; font-weight: 700; padding: 10px; font-family: inherit; text-decoration: none; cursor: pointer; }
 </style>

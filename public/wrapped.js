@@ -50,6 +50,7 @@
     bars.forEach(function (b, k) { b.classList.toggle('f', k < i); b.firstChild.style.transform = k < i ? '' : (k === i ? '' : 'scaleX(0)'); });
     if (prev) { prev.classList.remove('act'); }
     c.classList.add('act');
+    nx.hidden = i >= cards.length - 1;
     play(c);
     startProg(i);
     setTimeout(function () { if (cur === i) prepara(i); }, 1200);
@@ -68,6 +69,10 @@
     if (paused) prog.pause();
   }
   var go = function (d) { show(cur + d, d); };
+  // pulsante «Avanti»: non dipende dai gesti (su alcuni telefoni il tocco sullo schermo non basta)
+  var nx = document.createElement('button'); nx.type = 'button'; nx.className = 'nx'; nx.textContent = 'Avanti'; nx.setAttribute('aria-label', 'Schermata successiva');
+  nx.addEventListener('click', function () { go(1); });
+  if (cards.length > 1) document.body.appendChild(nx);
   document.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === ' ') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); go(-1); } });
   var t0 = 0, x0 = 0, y0 = 0;
   document.addEventListener('pointerdown', function (e) { t0 = Date.now(); x0 = e.clientX; y0 = e.clientY; paused = true; if (prog) prog.pause(); });
