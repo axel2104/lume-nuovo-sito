@@ -55,14 +55,6 @@ const AGENDE = [
     interno: true,
     testo: 'Un colloquio con lo staff per fare il punto sul tuo allenamento e controllare come stai andando.',
   },
-  // Solo Val di Chienti, solo domenica 29/11 (finestre per data in crm_disponibilita_tipo): chiave CRM `tour-piediripa`.
-  {
-    id: 'tour',
-    etichetta: 'Tour della struttura',
-    interno: true,
-    solo: 'piediripa',
-    testo: 'Domenica 29 novembre, prima dell’inaugurazione: scegli l’ora e ti facciamo vedere la nuova struttura. Mezz’ora.',
-  },
 ] as { id: string; etichetta: string; testo: string; interno?: boolean; solo?: string }[];
 
 const centri = (await getCollection('centri'))
@@ -85,7 +77,7 @@ const origine = siteConfig.calcomOrigin.replace(/\/$/, '');
 
 <Layout
   title="Prenota una visita — Lume Fitness Club"
-  description="Fissa una visita guidata a Lume Macerata o Montecassiano, oppure scegli quando farti richiamare. Calendario in tempo reale della segreteria, nessun form da compilare."
+  description="Prenota una visita, una richiamata o un appuntamento a Lume: scegli sede, giorno e ora e ricevi la conferma via email."
 >
   <Header />
 
@@ -101,8 +93,8 @@ const origine = siteConfig.calcomOrigin.replace(/\/$/, '');
           <span class="label">Prenota</span>
           <h1 class="d">Scegli tu<br />quando <em>venire</em></h1>
           <p>
-            Il calendario qui sotto è quello della segreteria: gli orari che vedi sono
-            liberi adesso. Scegli la sede, l’ora, e ti aspettiamo — senza compilare nulla.
+            Gli orari che vedi sono liberi adesso. Scegli sede, giorno e ora, poi lasci
+            nome ed email per ricevere la conferma.
           </p>
         </div>
 
@@ -277,12 +269,20 @@ const origine = siteConfig.calcomOrigin.replace(/\/$/, '');
     border-color: var(--red);
     color: #fff;
   }
+  .pren-chip { border-color: #666; }
+  /* Telefono: il calendario deve vedersi senza scorrere tre schermi di presentazione */
+  @media (max-width: 639px) {
+    .sec-head p { font-size: 15px; }
+    .pren-scelte { gap: 14px; margin-bottom: 12px; }
+    .pren-nota { margin-bottom: 14px; }
+  }
   .pren-nota {
     font-size: 14px;
     color: var(--mut);
     max-width: 60ch;
     margin: 0 0 22px;
   }
+  .pren-cal:has(.pi) { min-height: 0; } /* il riquadro alto 620px serve solo all'iframe di Cal.com */
   .pren-cal {
     min-height: 620px;
     border: 1px solid var(--line);
@@ -443,7 +443,7 @@ const origine = siteConfig.calcomOrigin.replace(/\/$/, '');
             (window as any).lumeTrack?.('appuntamento_prenotato', { lead_flusso: 'prenota', lead_sede: centro.toUpperCase(), lead_agenda: tipo, booking_uid: dati?.uid || '' });
           },
         });
-        if (!interno) contenitore.textContent = 'Per questa sede non ci sono orari liberi: chiamaci e fissiamo insieme.';
+        if (!interno) contenitore.innerHTML = '<p class="pren-attesa">Per questa sede non ci sono orari liberi in questo periodo: chiamaci allo <a href="tel:+390733232905">0733 232905</a> e fissiamo insieme.</p>';
         return;
       }
 

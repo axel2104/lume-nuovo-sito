@@ -45,12 +45,22 @@ export async function montaPrenotazioneInterna(elemento, o) {
   try { elemento.__rootPrenota?.unmount(); } catch (e) { /* già smontato */ }
   elemento.__rootPrenota = null;
 
+  // Un tocco veloce su un altro chip avvia una seconda richiesta: la vecchia, se arriva dopo, non deve ridisegnare sede e tipo sbagliati.
+  const richiesta = (elemento.__richiestaPrenota || 0) + 1;
+  elemento.__richiestaPrenota = richiesta;
+  const obsoleta = () => elemento.__richiestaPrenota !== richiesta;
+
   let slot;
   try {
     slot = await leggiSlot(tipo, sede);
   } catch {
-    return false;
+    if (obsoleta()) return true;
+    // Errore di rete o del server: non è "nessun orario libero", e va offerta una via d'uscita.
+    elemento.innerHTML = '<div class="pi"><p class="pi-avviso" role="alert">Non riusciamo a caricare gli orari. Riprova oppure chiamaci allo <a href="tel:+390733232905">0733 232905</a>.</p><button type="button" class="pi-invia" data-pi-riprova>Riprova</button></div>';
+    elemento.querySelector('[data-pi-riprova]')?.addEventListener('click', () => { montaPrenotazioneInterna(elemento, o); });
+    return true;
   }
+  if (obsoleta()) return true;
   if (!slot.length) return false;
 
   const [{ createRoot }, { createElement }, { default: PrenotaInterna }] = await Promise.all([
@@ -58,6 +68,7 @@ export async function montaPrenotazioneInterna(elemento, o) {
     import('react'),
     import('../components/prenota/PrenotaInterna.jsx'),
   ]);
+  if (obsoleta()) return true;
   elemento.innerHTML = '';
   elemento.setAttribute('data-cal-montato', '1');
   const root = createRoot(elemento);
@@ -68,6 +79,7 @@ export async function montaPrenotazioneInterna(elemento, o) {
 
 export function smontaPrenotazioneInterna(elemento) {
   if (!elemento) return;
+  elemento.__richiestaPrenota = (elemento.__richiestaPrenota || 0) + 1; // invalida le richieste ancora in volo
   try { elemento.__rootPrenota?.unmount(); } catch (e) { /* già smontato */ }
   elemento.__rootPrenota = null;
   elemento.removeAttribute('data-cal-montato');
