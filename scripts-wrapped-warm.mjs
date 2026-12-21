@@ -20,8 +20,9 @@ async function lavora() {
   while (i < codici.length) {
     const c = codici[i++];
     if (!(await una(c))) falliti.push(c);
+    await new Promise((s) => setTimeout(s, 150));
     if (++fatti % 500 === 0) console.log(fatti, '/', codici.length);
   }
 }
-await Promise.all(Array.from({ length: 6 }, lavora));
+await Promise.all(Array.from({ length: 2 }, lavora));
 console.log(JSON.stringify({ totale: codici.length, falliti: falliti.length, esempi: falliti.slice(0, 5) }));
