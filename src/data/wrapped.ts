@@ -26,14 +26,16 @@ export const LIVELLI = [
 const livello = (g: number) => LIVELLI.find((l) => g >= l.da)!;
 
 const SOTTO_GIORNI = (g: number) =>
-  g >= 100 ? 'Quasi due volte a settimana: Lume è ormai un’abitudine.'
+  g >= 156 ? 'Più di tre volte a settimana: Lume è ormai un’abitudine.'
+  : g >= 104 ? 'Più di due volte a settimana: Lume è ormai un’abitudine.'
+  : g >= 100 ? 'Quasi due volte a settimana: Lume è ormai un’abitudine.'
   : g >= 50 ? 'Circa una volta a settimana.'
   : g >= 25 ? 'Circa una volta ogni due settimane.'
-  : 'Ogni volta che sei venuto conta.';
+  : 'Ogni allenamento conta.';
 
 export function slide(d: DatiWrapped): Slide[] {
   const s: Slide[] = [];
-  s.push({ chip: 'Il tuo 2026 a Lume', titolo: 'Ciao ' + (d.nome || 'a te') + ', ecco il tuo anno', testo: 'Abbiamo contato i tuoi giorni di allenamento nel 2026.', tono: 'a' });
+  s.push({ chip: 'Il tuo 2026 a Lume', titolo: (d.nome ? 'Ciao ' + d.nome + ', ecco il tuo anno' : 'Ecco il tuo anno'), testo: 'Abbiamo contato i tuoi giorni di allenamento nel 2026.', tono: 'a' });
   s.push({ chip: 'Quante volte', titolo: 'I tuoi giorni di allenamento a Lume', numero: String(d.giorni), testo: 'nel 2026. ' + SOTTO_GIORNI(d.giorni), tono: 'b' });
   if (d.top && d.top <= 50) s.push({ chip: 'Tra i soci', titolo: 'Sei nel top ' + d.top + '%', testo: 'Tra i soci che si sono allenati almeno 10 giorni nel 2026.', tono: 'c', viz: { t: 'bar', v: 100 - d.top } });
   if (d.mese) s.push({ chip: 'Il tuo momento', titolo: 'Il tuo mese migliore è stato ' + MESI[d.mese], numero: String(d.mese_giorni), testo: 'giorni di allenamento in quel mese.', tono: 'a' });
