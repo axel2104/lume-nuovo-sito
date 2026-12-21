@@ -24,19 +24,19 @@ const centri = (await getCollection('centri'))
 ---
 
 <div class="pc">
-  <h2>{evento ? `Settimana di prova a ${prezzo} €` : 'Il tuo pass da 7 giorni'}</h2>
-  <p>Lasciaci i tuoi dati: controlliamo che tu sia idoneo e ti diamo subito il codice.</p>
+  <h2>{evento ? `Settimana di prova a ${prezzo} €` : 'Il tuo pass di 7 giorni'}</h2>
+  <p>Scegli il centro e inserisci i tuoi dati. Controlliamo se puoi avere il pass e ti mostriamo subito il codice.</p>
   <button type="button" class="btn btn-red pc-btn" data-prova-codice>Ottieni il codice</button>
 </div>
 
 <dialog class="pc-dialog" data-pc-dialog data-evento={evento ? '1' : undefined} aria-labelledby="pc-titolo">
   <button type="button" class="pc-x" data-pc-close aria-label="Chiudi">×</button>
-  <span class="pc-eye">Il tuo guest pass</span>
+  <span class="pc-eye">Il tuo pass di prova</span>
   <h2 id="pc-titolo" data-pc-titolo>I tuoi dati</h2>
 
   <form data-pc-form>
     <fieldset>
-      <legend>Dove vuoi attivarlo?</legend>
+      <legend>In quale centro vuoi iniziare?</legend>
       {centri.map((c, i) => (
         <label class="pc-centro">
           <input
@@ -64,24 +64,24 @@ const centri = (await getCollection('centri'))
     </label>
     <label class="pc-consenso">
       <input type="checkbox" name="marketing" />
-      <span>Voglio ricevere novità e offerte di Lume (facoltativo).</span>
+      <span>Sì, voglio ricevere novità e offerte di Lume (facoltativo).</span>
     </label>
-    <button type="submit" class="btn btn-red">Controlla</button>
+    <button type="submit" class="btn btn-red">Verifica e ottieni il codice</button>
   </form>
 
   <div data-pc-ok hidden>
-    <p>Copialo, poi aprilo sul portale: si incolla in fase di iscrizione e sblocca la settimana di prova a {prezzo} €.</p>
-    <button type="button" class="pc-box" data-pc-copia>Codice: <b data-pc-codice></b> · <span data-pc-copia-txt>copia</span></button>
+    <p>Copia il codice e vai sul portale: lo incolli durante l’iscrizione per attivare la settimana di prova a {prezzo} €.</p>
+    <button type="button" class="pc-box" data-pc-copia>Codice: <b data-pc-codice></b> · <span data-pc-copia-txt>Copia</span></button>
     <ol class="pc-passi">
-      <li>Clicca su <b>Abbonamenti</b></li>
-      <li>Scegli una categoria e clicca su <b>Ho un codice promozionale</b></li>
-      <li>Clicca su <b>Avanti</b> e scegli il giorno di inizio del Pass</li>
-      <li>Nel riepilogo trovi il pagamento di <b>{prezzo} €</b></li>
-      <li>Accetta il regolamento, firma e clicca su <b>Attiva Abbonamento</b></li>
-      <li>Inserisci il metodo di pagamento: carta o conto corrente</li>
+      <li>Vai alla sezione <b>Abbonamenti</b></li>
+      <li>Scegli una categoria e seleziona <b>Ho un codice promozionale</b></li>
+      <li>Clicca su <b>Avanti</b> e scegli il giorno in cui vuoi iniziare</li>
+      <li>Nel riepilogo controlla che il prezzo sia di <b>{prezzo} €</b></li>
+      <li>Accetta il regolamento, firma e seleziona <b>Attiva Abbonamento</b></li>
+      <li>Scegli come pagare: carta o conto corrente</li>
     </ol>
     <a class="btn btn-red pc-link" data-pc-link href={PORTALE} target="_blank" rel="noopener">Vai all’iscrizione →</a>
-    <small>Il Pass si attiva entro 30 giorni. Se ti blocchi, chiamaci allo 0733 232905.</small>
+    <small>Hai 30 giorni per attivare il pass. Se qualcosa non funziona, chiamaci allo 0733 232905.</small>
   </div>
 
   <p data-pc-msg role="status" hidden></p>
@@ -116,7 +116,7 @@ const centri = (await getCollection('centri'))
       form.hidden = false;
       ok.hidden = true;
       q('[data-pc-titolo]').textContent = 'I tuoi dati';
-      q('[data-pc-copia-txt]').textContent = 'copia';
+      q('[data-pc-copia-txt]').textContent = 'Copia';
       mostra('');
     });
 
@@ -170,7 +170,7 @@ const centri = (await getCollection('centri'))
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       if (!form.checkValidity()) return form.reportValidity();
-      mostra('Controllo in corso…');
+      mostra('Un momento: stiamo controllando i tuoi dati…');
       try {
         const r = await fetch('/api/verifica', {
           method: 'POST',
@@ -184,21 +184,21 @@ const centri = (await getCollection('centri'))
           q<HTMLAnchorElement>('[data-pc-link]').href = centro().dataset.pg!;
           form.hidden = true;
           ok.hidden = false;
-          q('[data-pc-titolo]').textContent = 'Ecco il codice.';
+          q('[data-pc-titolo]').textContent = 'Ecco il tuo codice';
           mostra('');
         } else {
           mostra(
-            'Questa email risulta già in anagrafica: il pass è riservato a chi non ha avuto abbonamenti o pass nell’ultimo anno. Chiamaci allo 0733 232905 e ti aiutiamo.',
+            'Con questa email risulta già un abbonamento o un pass Lume nell’ultimo anno. Il pass di prova è riservato a chi non li ha avuti. Chiamaci allo 0733 232905 e ti aiutiamo.',
           );
         }
       } catch {
-        mostra('Non riusciamo a controllare ora. Riprova, o chiamaci allo 0733 232905.');
+        mostra('Non riusciamo a fare il controllo in questo momento. Riprova o chiamaci allo 0733 232905.');
       }
     });
 
     copia.addEventListener('click', () => {
       const c = q('[data-pc-codice]').textContent || '';
-      const fatto = () => (q('[data-pc-copia-txt]').textContent = 'copiato ✓');
+      const fatto = () => (q('[data-pc-copia-txt]').textContent = 'Copiato ✓');
       if (navigator.clipboard?.writeText) navigator.clipboard.writeText(c).then(fatto, () => {});
       else fatto();
     });

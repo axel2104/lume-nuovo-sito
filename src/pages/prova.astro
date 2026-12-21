@@ -98,17 +98,17 @@ const oreCorsi = Math.round(
 const mosaico = [
   { foto: bodycombat, tag: 'Corsi Les Mills', nota: 'BodyPump, BodyCombat, RPM' },
   { foto: piscina, tag: 'Piscina', nota: '6 corsie a Montecassiano' },
-  { foto: salaCorsi, tag: 'Sala corsi', nota: 'Neon, specchi, impianto' },
+  { foto: salaCorsi, tag: 'Sala corsi', nota: 'Le lezioni di gruppo' },
   { foto: reformer, tag: 'Sala Reformer', nota: 'Peak Pilates e Wellback' },
-  { foto: boxing, tag: 'Boxing Hero', nota: 'Tecnica e sacchi' },
-  { foto: intensityou, tag: 'IntensitYOU', nota: 'Circuito funzionale' },
+  { foto: boxing, tag: 'Boxing Hero', nota: 'Tecnica e lavoro ai sacchi' },
+  { foto: intensityou, tag: 'IntensitYOU', nota: 'Il circuito funzionale di Lume' },
 ];
 
 const NOTE_CENTRO: Record<string, string> = {
-  macerata: 'Qui c’è il Box CrossFit.',
+  macerata: 'Sala pesi e corsi.',
   montecassiano: 'Qui c’è la piscina.',
   urban: 'Nel centro storico di Macerata.',
-  piediripa: 'Qui ci sono Hyrox e Running Club.',
+  piediripa: 'Qui ci sono il Box CrossFit, Hyrox e Running Club.',
 };
 
 const incluso = [
@@ -116,74 +116,74 @@ const incluso = [
     foto: gymFloor,
     titolo: 'Sala pesi e cardio',
     testo:
-      'Gym floor Technogym. Il primo ingresso lo fai con un tecnico che ti imposta la scheda: non ti lasciamo davanti a una macchina a indovinare.',
+      'A Macerata trovi il gym floor Technogym. Al primo ingresso un tecnico ti segue e prepara la scheda con te: sai da dove cominciare e come usare le attrezzature.',
   },
   {
     foto: bodypump,
     titolo: `${discipline.length} discipline, corsi inclusi`,
-    testo: `Tutti i corsi di gruppo in licenza Les Mills, prenotabili da app. ${oreCorsi} ore di lezione a settimana fra i centri: il problema è scegliere.`,
+    testo: `Corsi Les Mills e altre lezioni di gruppo, da prenotare con la stessa app. Fra i quattro centri ci sono ${oreCorsi} ore di lezione a settimana.`,
   },
   {
     foto: crossfit,
     titolo: 'CrossFit e Reformer',
     testo:
-      'Anche le discipline su prenotazione. Non sono un extra da pagare a parte: nei sette giorni sono dentro come tutto il resto.',
+      'Anche CrossFit, Reformer e le altre attività su prenotazione sono compresi nei sette giorni. Non devi aggiungere extra al prezzo del pass.',
   },
   {
     foto: acquabike,
-    titolo: 'Acqua',
+    titolo: 'Piscina e corsi in acqua',
     testo:
-      'Nuoto libero assistito, acquagym, acquabike, AcquaWalk. La piscina è a Montecassiano, e il pass vale anche lì.',
+      'A Montecassiano puoi fare nuoto libero, acquagym, acquabike e AcquaWalking. Anche questi accessi sono compresi nel pass.',
   },
 ];
 
 const passi = [
   {
     n: '1',
-    titolo: 'Compili il form',
-    testo: 'Trenta secondi: dove vuoi allenarti, come ti chiami, dove ti richiamiamo.',
+    titolo: 'Richiedi il pass',
+    testo: 'Ci vogliono trenta secondi: scegli il centro e lasci nome, email e cellulare. Il codice compare subito.',
   },
   {
     n: '2',
-    titolo: 'Ti richiamiamo e attivi',
+    titolo: 'Ti richiamiamo',
     testo:
-      `Ti chiamiamo per fissare il primo ingresso. Il pass si attiva in reception con un documento e ${PASS.pieno} €, entro 30 giorni dalla richiesta.`,
+      `Fissiamo insieme il primo ingresso. Attivi il pass in reception con un documento e ${PASS.pieno} €, entro 30 giorni dalla richiesta.`,
   },
   {
     n: '3',
-    titolo: 'Sette giorni pieni',
+    titolo: 'Hai sette giorni',
     testo:
-      'Dal primo ingresso, sette giorni consecutivi di accesso completo. Nessun rinnovo automatico: quando finiscono, finiscono.',
+      'Il pass parte dal primo ingresso e dura sette giorni consecutivi. Alla scadenza si ferma: nessun rinnovo automatico.',
   },
 ];
 
 const domande = [
   {
-    d: 'Cosa costa esattamente, e cosa no?',
-    r: 'Quindici euro, una volta sola, per sette giorni consecutivi. Nessuna quota di attivazione, nessun rinnovo automatico, nessuna carta da lasciare. La quota di attivazione da 50 € riguarda gli abbonamenti, non il pass.',
+    d: 'Quanto costa il pass?',
+    r: 'Quindici euro, una volta sola, per sette giorni consecutivi. Non ci sono quota di attivazione o rinnovo automatico, e non devi lasciare una carta. La quota di attivazione da 50 € riguarda gli abbonamenti.',
   },
   {
     d: 'Chi può richiederlo?',
-    r: 'Chi non ha mai avuto un abbonamento o un pass Lume. È una prova, non una tariffa: per questo è uno per persona. Se sei già stato nostro socio, in reception ti dicono le condizioni per rientrare.',
+    r: 'Può richiederlo chi non ha mai avuto un abbonamento o un pass Lume. Ne hai diritto una sola volta. Se sei già stato nostro socio, in reception ti spieghiamo le condizioni per rientrare.',
   },
   {
     d: 'Devo sapere già cosa fare in palestra?',
-    r: 'No, ed è il punto. Al primo ingresso un tecnico ti accompagna, guarda come ti muovi e ti imposta una scheda. Nei sette giorni provi i corsi che vuoi: nessuno si aspetta che tu sappia già usare tutto.',
+    r: 'No. Al primo ingresso un tecnico ti accompagna, guarda come ti muovi e prepara la scheda. Nei sette giorni puoi prenotare i corsi che vuoi e chiedere aiuto in sala quando serve.',
   },
   {
     d: 'Posso allenarmi in tutti i centri?',
-    r: 'Sì. Il pass vale su Macerata, Montecassiano, Urban e Val di Chienti, con gli orari di ciascuno. La piscina è a Montecassiano, il Box CrossFit a Macerata, Urban è nel centro storico di Macerata, Val di Chienti è a Piediripa.',
+    r: 'Sì. Il pass vale a Macerata, Montecassiano, Urban e Val di Chienti, negli orari di ciascun centro. La piscina è a Montecassiano, il Box CrossFit a Val di Chienti, a Piediripa. Urban è nel centro storico di Macerata.',
   },
   {
     d: 'E se dopo volessi abbonarmi?',
-    r: 'Se decidi di restare, gli abbonamenti partono da 52 € al mese in dodici rate. Ma non è una cosa da decidere adesso: i sette giorni servono a capirlo, e nessuno ti chiederà di firmare niente prima.',
+    r: 'Gli abbonamenti partono da 52 € al mese in dodici rate. Puoi deciderlo dopo la prova: quando richiedi il pass non devi scegliere né firmare un abbonamento.',
   },
 ];
 ---
 
 <Layout
-  title={`7 giorni a Lume per ${PASS.pieno} € — tutto aperto, poi decidi`}
-  description={`Sette giorni di accesso completo ai centri Lume a ${PASS.pieno} €: sala pesi Technogym, ${discipline.length} discipline, corsi Les Mills, piscina, CrossFit e Reformer. Una volta sola, nessun rinnovo automatico.`}
+  title={`7 giorni a Lume per ${PASS.pieno} €: tutto incluso, poi decidi`}
+  description={`Sette giorni nei quattro centri Lume a ${PASS.pieno} €: sala pesi, ${discipline.length} discipline, corsi Les Mills, piscina, CrossFit e Reformer. Paghi una volta sola, senza rinnovo automatico.`}
   image={bodycombat}
 >
   <main class="lp" id="contenuto">
@@ -225,8 +225,8 @@ const domande = [
         <div class="lp-hero-copy">
           <span class="lp-eyebrow">Pass prova · 7 giorni · {PASS.pieno} €</span>
           <h1 class="d">
+            Prova Lume.<br />
             Sette giorni.<br />
-            Tutto Lume.<br />
             {/*
               Scritto a parole, non da `PASS.pieno`: in un titolo su tre righe
               «Quindici euro» batte «15 €» di distacco. Va da sé che se il
@@ -236,8 +236,8 @@ const domande = [
             <em>Quindici euro.</em>
           </h1>
           <p class="lp-lead">
-            Sala pesi, {discipline.length} discipline, corsi Les Mills, piscina, CrossFit,
-            Reformer. Tutto aperto, per sette giorni consecutivi. Poi decidi tu.
+            Sala pesi, {discipline.length} discipline, corsi Les Mills, piscina, CrossFit e
+            Reformer. Hai sette giorni consecutivi nei quattro centri. Al primo ingresso ti segue un tecnico.
           </p>
 
           <div class="lp-prezzo">
@@ -261,18 +261,18 @@ const domande = [
             Con questo invito la settimana ti costa {PASS.referral} € invece di {PASS.pieno} €.
             {/* Non «qui accanto» né «qui sotto»: il form sta a destra su
                 schermo grande e sotto sul telefono. */}
-            Compila il form: in reception ti aspettano già scontato.
+            Compila il form: in reception applichiamo il prezzo dell'invito.
           </p>
 
           <ul class="lp-punte">
             <li>Nessun rinnovo automatico</li>
-            <li>Accesso completo, non ridotto</li>
+            <li>Tutte le attività incluse</li>
             <li>Primo ingresso con un tecnico</li>
           </ul>
 
           <div class="lp-numeri">
             <div><b>{oreCorsi}</b><span>ore di corsi<br />a settimana</span></div>
-            <div><b>{discipline.length}</b><span>discipline<br />in licenza</span></div>
+            <div><b>{discipline.length}</b><span>discipline<br />da provare</span></div>
             <div><b>4.97</b><span>media<br />recensioni</span></div>
           </div>
         </div>
@@ -290,11 +290,11 @@ const domande = [
     {/* ─── Il mosaico: si vede prima di leggere ──────────────────────────── */}
     <section class="lp-sez" id="dove-entri">
       <div class="lp-wrap">
-        <span class="lp-eyebrow">Guarda dove entri</span>
-        <h2 class="d">Questo è quello che apri</h2>
+        <span class="lp-eyebrow">Le sale dei centri Lume</span>
+        <h2 class="d">Questi spazi sono a tua disposizione</h2>
         <p class="lp-sub">
-          Sei sale, un pass. Nei sette giorni non ci sono aree riservate a chi ha
-          l'abbonamento: si apre tutto.
+          Il pass vale nei quattro centri. Per sette giorni puoi usare le stesse aree e
+          seguire gli stessi corsi di chi ha un abbonamento.
         </p>
 
         <figure class="lp-striscia">
@@ -346,10 +346,10 @@ const domande = [
         />
       </div>
       <div class="lp-wrap lp-banda-in">
-        <h2 class="d">Non devi scegliere cosa provare</h2>
+        <h2 class="d">Sette giorni per capire cosa ti piace</h2>
         <div class="lp-banda-numeri">
           <div><b>{oreCorsi}</b><span>ore di corsi<br />a settimana</span></div>
-          <div><b>{discipline.length}</b><span>discipline<br />in licenza</span></div>
+          <div><b>{discipline.length}</b><span>discipline<br />da provare</span></div>
           <div><b>4</b><span>centri<br />un solo pass</span></div>
           <div><b>7</b><span>giorni<br />consecutivi</span></div>
         </div>
@@ -358,8 +358,8 @@ const domande = [
 
     <section class="lp-sez lp-sez-scura" id="incluso">
       <div class="lp-wrap">
-        <span class="lp-eyebrow">Cosa entra nei sette giorni</span>
-        <h2 class="d">Tutto aperto. Niente escluso.</h2>
+        <span class="lp-eyebrow">Cosa puoi fare nei sette giorni</span>
+        <h2 class="d">Tutto compreso nel pass</h2>
 
         <div class="lp-griglia">
           {incluso.map((i) => (
@@ -399,21 +399,20 @@ const domande = [
       <div class="lp-wrap lp-due">
         <div>
           <span class="lp-eyebrow">Chi siamo</span>
-          <h2 class="d">Benessere a 360°, detto senza retorica</h2>
+          <h2 class="d">Che cos'è Lume</h2>
           <p>
-            Lume non è una sala pesi con qualche corso attorno. Sono quattro centri aperti nelle
-            Marche — Macerata, Montecassiano, Urban e Val di Chienti — con {oreCorsi} ore di lezione a settimana,
-            attrezzature Technogym e Panatta, licenze Les Mills, una piscina, un Box CrossFit,
-            una sala Reformer e una sala olistica.
+            Lume ha quattro centri nelle Marche: Macerata, Montecassiano, Urban e Val di Chienti.
+            Fra le nostre sale ci sono attrezzature Technogym e Panatta, corsi Les Mills, la piscina
+            di Montecassiano, il Box CrossFit di Val di Chienti e le sale Reformer. Sono {oreCorsi} ore di
+            lezione a settimana, da prenotare con la stessa app.
           </p>
           <p>
-            La differenza però non la fanno i metri quadri: la fa chi c'è dentro. Il primo
-            ingresso lo fai con un tecnico che ti guarda muovere e ti imposta una scheda, e
-            nelle sale trovi qualcuno che corregge, non solo qualcuno che apre il tornello.
-            È la ragione per cui la media delle recensioni sta a 4.97.
+            Al primo ingresso un tecnico ti segue, guarda come ti muovi e prepara la scheda.
+            Anche dopo trovi qualcuno in sala a cui chiedere se un esercizio non ti è chiaro.
+            Intanto puoi provare con calma: il pass finisce dopo sette giorni e non si rinnova da solo.
           </p>
           <p class="lp-nota">
-            Il pass prova vale su tutti e quattro i centri, Val di Chienti compreso.
+            Con lo stesso pass puoi entrare in tutti e quattro i centri, Val di Chienti compreso.
           </p>
         </div>
         <div class="lp-foto-coppia">
@@ -441,7 +440,7 @@ const domande = [
     <section class="lp-sez" id="come">
       <div class="lp-wrap">
         <span class="lp-eyebrow">Come funziona</span>
-        <h2 class="d">Tre passaggi, nessuna sorpresa</h2>
+        <h2 class="d">Dal modulo al primo ingresso</h2>
         <ol class="lp-passi">
           {passi.map((p) => (
             <li>
@@ -460,7 +459,7 @@ const domande = [
     <section class="lp-sez lp-sez-scura" id="dove">
       <div class="lp-wrap">
         <span class="lp-eyebrow">Dove</span>
-        <h2 class="d">Quattro centri, un pass</h2>
+        <h2 class="d">Quattro centri, un solo pass</h2>
         <div class="lp-sedi">
           {centri.map((c) => (
             <article class="lp-sede">
@@ -495,18 +494,18 @@ const domande = [
 
     <section class="lp-sez lp-sez-regole" id="regole">
       <div class="lp-wrap lp-stretto">
-        <span class="lp-eyebrow">Le regole, senza asterischi</span>
-        <h2 class="d">Quello che c'è da sapere prima</h2>
+        <span class="lp-eyebrow">Le condizioni del pass</span>
+        <h2 class="d">Da leggere prima di richiederlo</h2>
         <p class="lp-sub">
-          Preferiamo dirlo qui che in reception: se una di queste condizioni non torna, il
-          pass non è la strada giusta, e te lo diciamo subito.
+          Controlla che queste condizioni corrispondano alla tua situazione. Se hai un dubbio,
+          chiamaci prima di compilare il form.
         </p>
         <ul class="lp-regole">
           <li>Riservato a chi non ha mai avuto un abbonamento o un pass Lume.</li>
           <li>Un solo pass per persona.</li>
           <li>Il codice va attivato entro 30 giorni dalla richiesta.</li>
           <li>Il primo ingresso si fa in reception con un documento.</li>
-          <li>Sette giorni consecutivi dal primo ingresso, non sette ingressi sparsi.</li>
+          <li>Sette giorni consecutivi dal primo ingresso: non sono sette ingressi da usare separatamente.</li>
         </ul>
       </div>
     </section>
@@ -514,7 +513,7 @@ const domande = [
     <section class="lp-sez" id="domande">
       <div class="lp-wrap lp-stretto">
         <span class="lp-eyebrow">Domande</span>
-        <h2 class="d">Prima che tu lo chieda</h2>
+        <h2 class="d">Prima di richiedere il pass</h2>
         <div class="lp-faq">
           {domande.map((q) => (
             <details>
@@ -538,16 +537,16 @@ const domande = [
         />
       </div>
       <div class="lp-wrap lp-stretto lp-chiusura-in">
-        <h2 class="d">Decidi dopo sette giorni. Non adesso.</h2>
+        <h2 class="d">Alla fine dei sette giorni decidi tu</h2>
         <p>
-          Una visita non dice niente, un mese è un impegno. Sette giorni sono la misura
-          giusta: entri, provi i corsi, sbagli qualche esercizio, ti fai correggere. Poi
-          decidi — e se decidi che non è il posto giusto, hai speso quindici euro.
+          Una sola visita non basta per capire se un centro fa per te. Con il pass puoi entrare
+          più volte, provare i corsi e chiedere ai tecnici di correggerti. Se alla fine preferisci
+          non abbonarti, il pass si chiude lì: hai speso quindici euro.
         </p>
         <a class="btn btn-red lp-cta-grande" href="#richiedi" data-prova-codice>Ottieni il codice · {PASS.pieno} €</a>
         <p class="lp-chiusura-tel">
-          Preferisci parlare con qualcuno? <a href="tel:+390733232905">0733 232905</a>,
-          Macerata, Montecassiano, Urban e Val di Chienti.
+          Preferisci una telefonata? Chiamaci allo <a href="tel:+390733232905">0733 232905</a>
+          e scegliamo insieme il centro.
         </p>
       </div>
     </section>
