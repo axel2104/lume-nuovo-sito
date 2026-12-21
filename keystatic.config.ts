@@ -697,12 +697,6 @@ export default config({
             'Alimenta il pulsante “Prenota sul portale” del planning. Il numero in “Classes/N/List” è l’id del club: 1 è Macerata, 2 Montecassiano. Attenzione a non copiarlo da un centro all’altro — il link funziona comunque, ma mostra i corsi della sede sbagliata.',
           validation: { isRequired: false },
         }),
-        calendlyUrl: fields.text({
-          label: 'Pagina Calendly della segreteria',
-          description:
-            'Usata solo se gli event type Cal.com qui sotto sono vuoti: al posto di “ti contattiamo noi”, chi ha appena compilato il form si sceglie l’orario da sé. Quando Cal.com è configurato questo campo viene ignorato.',
-          validation: { isRequired: false },
-        }),
         videoPoster: fields.image({
           label: 'Fermo immagine del video',
           description: 'La foto mostrata nel lettore finché il video non parte. Vuota = la foto del centro.',

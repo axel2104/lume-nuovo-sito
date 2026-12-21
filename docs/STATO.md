@@ -50,13 +50,10 @@ per ogni dato mancante**, non un difetto da riempire con numeri plausibili.
 ### 4. Cal.com — gli event type
 
 `calcom.visita` e `calcom.richiamata` sono vuoti su tutti e quattro i centri.
-Nel frattempo il campo `calendlyUrl` fa da ponte: chi chiede un appuntamento
-riceve il link all'agenda della segreteria invece di «ti contattiamo noi».
-Quando gli event type ci saranno, l'embed Cal.com prende il posto del ripiego
-da solo, senza toccare il codice.
-
-Le agende Calendly attive: `calendly.com/macerata-lumefitness` e
-`calendly.com/montecassiano-lumefitness`.
+Le prenotazioni passano dal calendario interno del CRM (`/prenota`,
+`/api/prenota`, `/api/slot`) su tutte e quattro le sedi; Calendly non è più
+usato (il campo `calendlyUrl` è stato rimosso). Se il calendario non risponde,
+il form mostra «ti contattiamo noi».
 
 ### 5. Webhook n8n — da costruire
 
