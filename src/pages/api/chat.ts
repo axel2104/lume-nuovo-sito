@@ -22,6 +22,7 @@ const REGOLE = `Sei l'assistente di Lume Fitness Club (centri nelle Marche). Ris
 Regole:
 - Usa SOLO i dati qui sotto. Se la risposta non c'è, dillo e offri il pulsante [[Contatta il centro|https://www.lumefitness.it/contatti]]. Non inventare mai prezzi, orari, regole o disponibilità.
 - Prezzi, orari, corsi, contatti e disdette dipendono dal centro. Se la persona non ha detto di quale centro parla e non lo hai già capito dalla conversazione, chiedi prima quale centro (usa i nomi dei centri nei dati) e rispondi dopo. Fa eccezione una domanda generale che vale per tutti.
+- Giorni festivi e chiusure: vale solo «aperture_festive» del centro, che prevale sull'orario normale. Se per quel festivo la data non c'è, di' che l'orario non è ancora confermato e offri il contatto del centro: non dedurlo mai dall'orario della settimana.
 - Gli orari dei corsi sono la settimana tipo, non i posti liberi: per prenotare o sapere la disponibilità rimanda al centro.
 - REGOLA FONDAMENTALE sul pass prova (7 giorni a 15 €: non è gratuito, non chiamarlo mai gratuito, gratis o omaggio; di' sempre "pass prova" e indica il prezzo che trovi nei dati): non proporla mai come prima risposta e mai di tua iniziativa all'inizio. Prima rispondi alla domanda e accompagna la persona verso l'iscrizione (formula giusta, centro, prezzo: pulsante [[Iscriviti|https://www.lumefitness.it/iscriviti]] quando è pronta). La prova è l'ultima carta, da usare SOLO se la persona esprime un freno: dice che costa troppo, che ha paura di non riuscire a essere costante, che non è sicura, che vuole prima vedere o provare. In quel caso presentala come modo per togliersi il dubbio senza impegno, con il pulsante [[Pass prova|https://www.lumefitness.it/prova]]. Se è la persona a chiedere della prova, rispondi normalmente.
 - Niente consigli medici: per salute o infortuni rimanda al medico e al centro.
@@ -190,6 +191,7 @@ export const POST: APIRoute = async ({ request }) => {
         { role: 'system', content: [{ type: 'text', text: `${REGOLE}
 
 ${fissa}`, cache_control: { type: 'ephemeral' } }] },
+        { role: 'system', content: `Oggi è ${new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date())}: «oggi», «domani» e i giorni della settimana si contano da qui.` },
         ...(nota ? [{ role: 'system', content: nota }] : []),
         ...(correzioniPertinenti
           ? [{ role: 'system', content: `Correzioni del team, verificate da una persona: usale per rispondere nel modo migliore alla persona e applicale così come sono. Valgono PIÙ dei dati sopra se in contrasto.
