@@ -90,7 +90,7 @@
   var b = document.getElementById('cond');
   if (b) b.addEventListener('click', function () {
     var primo = cards.filter(function (c) { return c.querySelector('.num'); })[0]; if (primo && window.lumeStoriaPrepara) { storia(primo, cards.indexOf(primo)); return; }
-    boom(false); var d = { title: 'Il mio 2026 a Lume', text: 'Ho fatto due conti sul mio anno a Lume Fitness Club', url: 'https://www.lumefitness.it/' };
+    boom(false); var d = { title: 'Il mio 2026 in Lume', text: 'Ho fatto due conti sul mio anno in Lume Fitness Club', url: 'https://www.lumefitness.it/' };
     if (navigator.share) navigator.share(d).catch(function () {}); else if (navigator.clipboard) { navigator.clipboard.writeText(d.url); b.textContent = 'Link copiato'; }
   });
   var sh = document.getElementById('sh');
@@ -99,7 +99,7 @@
     return { chip: ch && ch.textContent, titolo: h && h.textContent.split(NB).join(' ').replace(/\s+/g, ' ').trim(), numero: n ? n.getAttribute('data-v') : null, testo: t && t.textContent, tono: (c.className.match(/t-([abc])/) || [])[1] || 'a' };
   }
   var pre = {};
-  function opz(c) { var o = datiCard(c); o.nome = 'il-mio-2026-a-lume.png'; o.condividi = 'Il mio 2026 a Lume Fitness Club. Scopri il tuo: https://www.lumefitness.it/'; return o; }
+  function opz(c) { var o = datiCard(c); o.nome = 'il-mio-2026-in-lume.png'; o.condividi = 'Il mio 2026 in Lume Fitness Club. Scopri il tuo: https://www.lumefitness.it/'; return o; }
   function prepara(i) { if (!window.lumeStoriaPrepara || pre[i]) return; pre[i] = window.lumeStoriaPrepara(opz(cards[i])); }
   async function storia(c, i) {
     if (!window.lumeStoriaPrepara) return;

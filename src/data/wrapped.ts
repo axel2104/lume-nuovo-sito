@@ -1,4 +1,4 @@
-/** Testi del "Il tuo 2026 a Lume". Modifica solo qui: la pagina si compone da questi campi. */
+/** Testi del "Il tuo 2026 in Lume". Modifica solo qui: la pagina si compone da questi campi. */
 export interface DatiWrapped {
   nome: string; giorni: number; top?: number;
   mese?: number; mese_giorni?: number; striscia?: number;
@@ -35,7 +35,7 @@ const SOTTO_GIORNI = (g: number) =>
 
 export function slide(d: DatiWrapped): Slide[] {
   const s: Slide[] = [];
-  s.push({ chip: 'Il tuo 2026 a Lume', titolo: (d.nome ? 'Ciao ' + d.nome + ', ecco il tuo anno' : 'Ecco il tuo anno'), testo: 'Abbiamo contato i tuoi giorni di allenamento nel 2026.', tono: 'a' });
+  s.push({ chip: 'Il tuo 2026 in Lume', titolo: (d.nome ? 'Ciao ' + d.nome + ', ecco il tuo anno' : 'Ecco il tuo anno'), testo: 'Abbiamo contato i tuoi giorni di allenamento nel 2026.', tono: 'a' });
   s.push({ chip: 'Quante volte', titolo: 'I tuoi giorni di allenamento a Lume', numero: String(d.giorni), testo: 'nel 2026. ' + SOTTO_GIORNI(d.giorni), tono: 'b' });
   if (d.top && d.top <= 50) s.push({ chip: 'Tra i soci', titolo: 'Sei nel top ' + d.top + '%', testo: 'Tra i soci che si sono allenati almeno 10 giorni nel 2026.', tono: 'c', viz: { t: 'bar', v: 100 - d.top } });
   if (d.mese) s.push({ chip: 'Il tuo momento', titolo: 'Il tuo mese migliore è stato ' + MESI[d.mese], numero: String(d.mese_giorni), testo: 'giorni di allenamento in quel mese.', tono: 'a' });

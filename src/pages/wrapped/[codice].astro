@@ -25,9 +25,9 @@ const totale = slides.length + 1;
   <meta name="robots" content="noindex, nofollow" />
   <meta name="referrer" content="no-referrer" />
   <meta name="theme-color" content="#0b0b0d" />
-  <title>Il tuo 2026 a Lume</title>
+  <title>Il tuo 2026 in Lume</title>
   <link rel="preload" href="/vendor/gsap.min.js" as="script" />
-  <link rel="preload" href="/wrapped.js?v=8" as="script" />
+  <link rel="preload" href="/wrapped.js?v=9" as="script" />
   <link rel="preload" href="/logo-lume.png" as="image" />
 </head>
 <body>
@@ -77,7 +77,7 @@ const totale = slides.length + 1;
   <script is:inline>setTimeout(function () { if (!document.querySelector('.card.act')) { var c = document.querySelector('.card'); if (c) c.classList.add('act'); } }, 2500);</script>
   {dati && <script is:inline define:vars={{ codice }}>navigator.sendBeacon('/api/wrapped-visto', codice);</script>}
   <script is:inline src="/vendor/gsap.min.js" defer></script>
-  <script is:inline src="/wrapped.js?v=8" defer></script>
+  <script is:inline src="/wrapped.js?v=9" defer></script>
 </body>
 </html>
 <style is:global>
