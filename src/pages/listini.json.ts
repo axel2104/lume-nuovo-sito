@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import homeJson from '../content/pagine/home.json';
+import { APERTURE_SPECIALI } from '../data/aperture-speciali';
 
 /**
  * I dati commerciali del sito, serviti come JSON per gli assistenti.
@@ -49,6 +50,9 @@ export const GET: APIRoute = async () => {
         indirizzo: d.indirizzo,
         telefono: d.telefono ?? null,
         email: d.email ?? null,
+        // «festivi» resta fuori: è generico e un assistente lo userebbe per Natale. Le date precise si aggiungono a parte.
+        orari: d.orari ? { ...d.orari, festivi: undefined } : null,
+        aperture_festive: Object.fromEntries(Object.entries(APERTURE_SPECIALI).map(([data, per]) => [data, per[c.id] ?? null])),
         servizi: d.servizi,
         url: `${SITO}/centri/${c.id}`,
         planning: `${SITO}/planning/${c.id}`,
