@@ -376,7 +376,7 @@ listino:
     - nome: Over 30
       per: Dai 30 anni in su
       annuale: 540
-      rate: 576
+      rate: 600
       mensile: 65
       evidenza: false
       pgm:

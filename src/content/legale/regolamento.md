@@ -299,7 +299,7 @@ Lume Urban:
 | Profilo | Cosa comprende | Soluzione unica | 12 rate |
 | --- | --- | --- | --- |
 | All Lume Urban Under 30 (fino a 30 anni) | Sala cardio e pesi e corsi fitness della sede Urban, Technogym App | 420 euro | 38 euro/mese |
-| All Lume Urban Over 30 (dai 30 anni in su) | Sala cardio e pesi e corsi fitness della sede Urban, Technogym App | 540 euro | 48 euro/mese |
+| All Lume Urban Over 30 (dai 30 anni in su) | Sala cardio e pesi e corsi fitness della sede Urban, Technogym App | 540 euro | 50 euro/mese |
 
 Disponibile anche in formula Mensile (Flex): 55 euro al mese Under 30, 65 euro al mese Over 30.
 
