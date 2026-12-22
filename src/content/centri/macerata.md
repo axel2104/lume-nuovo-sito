@@ -11,11 +11,12 @@ telefono: "0733 232905"
 email: macerata@lumefitness.it
 orari:
   feriali: "06:00 – 23:00"
-  sabato: "08:00 – 19:00"
-  domenica: "08:00 – 19:00"
+  sabato: "07:00 – 19:00"
+  domenica: "07:00 – 19:00"
+  festivi: "07:00 – 19:00"
+  segreteria: "08:00 – 18:00, tutti i giorni"
 servizi:
   - "Gym floor Technogym"
-  - "Box CrossFit"
   - "Sala Reformer e Wellback System"
   - "Sale Les Mills"
   - "Sala olistica"
@@ -35,16 +36,13 @@ sale:
   - nome: Sala Reformer
     mq: 120
     dotazione: "6 Reformer Peak Pilates e 5 panche Wellback System."
-  - nome: Sala IntensitYOU e Boxing Hero
+  - nome: Sala IntensitYOU
     mq: 130
-    dotazione: "Attrezzatura Technogym per il circuito funzionale e la boxe."
+    dotazione: "Attrezzatura Technogym per il circuito funzionale."
     foto: ../../assets/centri/macerata-interni.jpg
   - nome: Sala Spinning e Walking
     mq: 100
     dotazione: "15 bike e 15 tappeti."
-  - nome: Box CrossFit
-    mq: 450
-    dotazione: "Vogatori, air bike, bikeerg, skierg, bilancieri e bumper."
 listino:
   nota: Con un abbonamento Macerata entri in tutti i centri Lume.
   attivazione: 50
@@ -79,7 +77,7 @@ listino:
         rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=172
         mensile: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=24
     - nome: Gold
-      per: Sala + corsi + acqua + box
+      per: Sala + corsi + acqua + box a Val di Chienti
       attivita:
         - Accesso senza limiti orari
         - Sala pesi e cardio
@@ -87,7 +85,7 @@ listino:
         - Corsi fitness
         - Acqua fitness
         - Nuoto libero
-        - Box CrossFit senza limiti
+        - Box CrossFit a Val di Chienti senza limiti
       annuale: 900
       rate: 1020
       mensile: 105
@@ -102,62 +100,6 @@ listino:
     annuale: 660
     rate: 720
     mensile: 90
-  box:
-    titolo: Box CrossFit
-    fino: "2026-10-31"
-    nota: >-
-      Le attività di Hyrox, Hybrid e CrossFit si allenano a Macerata fino al
-      31 ottobre 2026. Dal 1° novembre si spostano a Lume Val di Chienti, e
-      l'abbonamento vale lì.
-    attivazione: 50
-    piani:
-      - nome: 2 volte a settimana
-        per: Due classi a settimana nel Box
-        attivita:
-          - Due classi CrossFit a settimana
-          - Coach in sala a ogni classe
-        annuale: 600
-        rate: 660
-        mensile: 80
-        pgm:
-          annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=52
-          rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=53
-      - nome: 3 volte a settimana
-        per: Tre classi a settimana nel Box
-        attivita:
-          - Tre classi CrossFit a settimana
-          - Coach in sala a ogni classe
-        annuale: 700
-        rate: 780
-        mensile: 90
-        evidenza: true
-        pgm:
-          annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=55
-          rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=56
-      - nome: Open
-        per: Box senza limiti e sala pesi
-        attivita:
-          - Classi CrossFit senza limiti
-          - Coach in sala a ogni classe
-          - Sala pesi e cardio
-        annuale: 850
-        rate: 960
-        mensile: 105
-        pgm:
-          annuale: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=58
-          rate: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=59
-          mensile: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=60
-    pacchetti:
-      nota: A consumo, senza vincolo di durata. Attivazione 25 € invece di 50 €.
-      voci:
-        - nome: Special 2
-          per: 2 accessi al mese
-          mensile: 30
-          pgm: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=129
-        - nome: Special 4
-          per: 4 accessi al mese
-          mensile: 60
-          pgm: https://lumefitness.perfectgym.com/ClientPortal2/Registration/Start?clubID=1&PaymentPlanId=130
 immagine: ../../assets/centri/macerata-sala-pesi.jpg
 video: https://pub-90d4a80741cd4aadb6d995599fefc986.r2.dev/site/macerata-drone.mp4
 videoPoster: ../../assets/centri/macerata-sala-pesi.jpg
@@ -169,24 +111,10 @@ calcom:
 planningNota: "Orario della stagione 26/27: qualche dettaglio può ancora cambiare."
 planning:
   - giorno: '1'
-    inizio: '07:00'
-    fine: '08:00'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '1'
     inizio: '08:30'
     fine: '09:30'
     corso: 'Pilates Base'
     disciplina: pilates
-  - giorno: '1'
-    inizio: '09:00'
-    fine: '10:00'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '1'
     inizio: '09:15'
     fine: '10:15'
@@ -203,13 +131,6 @@ planning:
     corso: 'LesMills Shapes'
     disciplina: lesmills-shapes
   - giorno: '1'
-    inizio: '12:30'
-    fine: '13:30'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '1'
     inizio: '13:30'
     fine: '14:30'
     corso: 'LesMills RPM'
@@ -225,13 +146,6 @@ planning:
     corso: 'Spartan System'
     disciplina: spartan-system
   - giorno: '1'
-    inizio: '13:45'
-    fine: '14:45'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '1'
     inizio: '14:30'
     fine: '15:30'
     corso: 'LesMills BodyPump'
@@ -241,13 +155,6 @@ planning:
     fine: '15:30'
     corso: 'Reformer Intermedio'
     disciplina: reformer
-  - giorno: '1'
-    inizio: '17:15'
-    fine: '18:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '1'
     inizio: '17:30'
     fine: '18:30'
@@ -263,13 +170,6 @@ planning:
     fine: '19:00'
     corso: 'Yoga'
     disciplina: yoga
-  - giorno: '1'
-    inizio: '18:15'
-    fine: '19:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '1'
     inizio: '18:15'
     fine: '19:15'
@@ -293,13 +193,6 @@ planning:
   - giorno: '1'
     inizio: '19:15'
     fine: '20:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '1'
-    inizio: '19:15'
-    fine: '20:15'
     corso: 'LesMills BodyCombat'
     disciplina: lesmills-bodycombat
   - giorno: '1'
@@ -307,13 +200,6 @@ planning:
     fine: '20:30'
     corso: 'Calisthenics'
     disciplina: calisthenics
-  - giorno: '1'
-    inizio: '20:15'
-    fine: '21:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '1'
     inizio: '20:30'
     fine: '21:30'
@@ -415,13 +301,6 @@ planning:
     corso: 'Walking'
     disciplina: walking
   - giorno: '3'
-    inizio: '07:00'
-    fine: '08:00'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '3'
     inizio: '07:30'
     fine: '08:30'
     corso: 'Reformer'
@@ -432,13 +311,6 @@ planning:
     corso: 'Reformer Intermedio'
     disciplina: reformer
   - giorno: '3'
-    inizio: '09:00'
-    fine: '10:00'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '3'
     inizio: '09:15'
     fine: '10:15'
     corso: 'LesMills Core'
@@ -448,13 +320,6 @@ planning:
     fine: '11:15'
     corso: 'Pilates Base'
     disciplina: pilates
-  - giorno: '3'
-    inizio: '12:30'
-    fine: '13:30'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '3'
     inizio: '13:30'
     fine: '14:15'
@@ -471,13 +336,6 @@ planning:
     corso: 'Pilates Barre'
     disciplina: pilates
   - giorno: '3'
-    inizio: '13:45'
-    fine: '14:45'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '3'
     inizio: '14:30'
     fine: '15:30'
     corso: 'LesMills Core'
@@ -488,13 +346,6 @@ planning:
     corso: 'Reformer'
     disciplina: reformer
   - giorno: '3'
-    inizio: '17:15'
-    fine: '18:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '3'
     inizio: '17:30'
     fine: '18:30'
     corso: 'LesMills Shapes'
@@ -504,13 +355,6 @@ planning:
     fine: '19:00'
     corso: 'Spartan System'
     disciplina: spartan-system
-  - giorno: '3'
-    inizio: '18:15'
-    fine: '19:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '3'
     inizio: '18:30'
     fine: '19:30'
@@ -532,13 +376,6 @@ planning:
     corso: 'Yoga Hatha'
     disciplina: yoga
   - giorno: '3'
-    inizio: '19:15'
-    fine: '20:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '3'
     inizio: '19:30'
     fine: '20:30'
     corso: 'Corpo Libero'
@@ -548,13 +385,6 @@ planning:
     fine: '20:30'
     corso: 'LesMills BodyPump'
     disciplina: lesmills-bodypump
-  - giorno: '3'
-    inizio: '20:15'
-    fine: '21:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '3'
     inizio: '20:15'
     fine: '21:15'
@@ -579,9 +409,6 @@ planning:
     inizio: '09:00'
     fine: '10:00'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '10:00'
     fine: '11:00'
@@ -596,9 +423,6 @@ planning:
     inizio: '12:30'
     fine: '13:30'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '13:15'
     fine: '14:15'
@@ -623,9 +447,6 @@ planning:
     inizio: '13:45'
     fine: '14:45'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '17:00'
     fine: '18:00'
@@ -635,9 +456,6 @@ planning:
     inizio: '17:15'
     fine: '18:15'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '18:00'
     fine: '19:00'
@@ -652,9 +470,6 @@ planning:
     inizio: '18:15'
     fine: '19:15'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '18:15'
     fine: '19:15'
@@ -674,9 +489,6 @@ planning:
     inizio: '19:15'
     fine: '20:15'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '19:15'
     fine: '20:15'
@@ -691,9 +503,6 @@ planning:
     inizio: '20:15'
     fine: '21:15'
     corso: 'Hybrid Class'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '4'
     inizio: '20:30'
     fine: '21:20'
@@ -705,13 +514,6 @@ planning:
     corso: 'LesMills RPM'
     disciplina: lesmills-rpm
   - giorno: '5'
-    inizio: '07:00'
-    fine: '08:00'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '5'
     inizio: '07:30'
     fine: '08:30'
     corso: 'Reformer'
@@ -722,13 +524,6 @@ planning:
     corso: 'Reformer'
     disciplina: reformer
   - giorno: '5'
-    inizio: '09:00'
-    fine: '10:00'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '5'
     inizio: '09:15'
     fine: '10:05'
     corso: 'LesMills Shapes'
@@ -738,13 +533,6 @@ planning:
     fine: '11:15'
     corso: 'Pilates Intermedio'
     disciplina: pilates
-  - giorno: '5'
-    inizio: '12:30'
-    fine: '13:30'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '5'
     inizio: '13:30'
     fine: '14:30'
@@ -766,13 +554,6 @@ planning:
     corso: 'Reformer Intermedio'
     disciplina: reformer
   - giorno: '5'
-    inizio: '13:45'
-    fine: '14:45'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '5'
     inizio: '14:30'
     fine: '15:30'
     corso: 'LesMills BodyBalance'
@@ -782,13 +563,6 @@ planning:
     fine: '17:30'
     corso: 'Walking'
     disciplina: walking
-  - giorno: '5'
-    inizio: '17:15'
-    fine: '18:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '5'
     inizio: '17:30'
     fine: '18:30'
@@ -805,13 +579,6 @@ planning:
     corso: 'Pilates Intermedio'
     disciplina: pilates
   - giorno: '5'
-    inizio: '18:15'
-    fine: '19:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '5'
     inizio: '18:30'
     fine: '19:30'
     corso: 'Corpo Libero'
@@ -827,13 +594,6 @@ planning:
     corso: 'Reformer'
     disciplina: reformer
   - giorno: '5'
-    inizio: '19:15'
-    fine: '20:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '5'
     inizio: '19:30'
     fine: '20:30'
     corso: 'Corpo Libero'
@@ -843,13 +603,6 @@ planning:
     fine: '21:00'
     corso: 'Mobility'
     disciplina: mobility
-  - giorno: '5'
-    inizio: '20:15'
-    fine: '21:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
   - giorno: '5'
     inizio: '20:30'
     fine: '21:30'
@@ -863,13 +616,6 @@ planning:
   - giorno: '6'
     inizio: '09:30'
     fine: '10:30'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '6'
-    inizio: '09:30'
-    fine: '10:30'
     corso: 'LesMills BodyPump'
     disciplina: lesmills-bodypump
   - giorno: '6'
@@ -877,22 +623,8 @@ planning:
     fine: '11:30'
     corso: 'LesMills BodyBalance'
     disciplina: lesmills-bodybalance
-  - giorno: '6'
-    inizio: '12:15'
-    fine: '13:15'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
-  - giorno: '7'
-    inizio: '10:30'
-    fine: '11:30'
-    corso: 'CrossFit'
-    disciplina: crossfit
-    sala: Box CrossFit
-    sezione: CrossFit
 ---
 
 Il club ammiraglia di Lume: gym floor con tecnologia Technogym,
-Box CrossFit, sala Reformer Pilates, piscina e sale corsi in licenza
+sala Reformer Pilates, piscina e sale corsi in licenza
 Les Mills. Il posto giusto qualunque sia il tuo obiettivo.

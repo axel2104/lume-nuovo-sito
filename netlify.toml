@@ -38,6 +38,11 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+[[redirects]]
+  from = "/discipline/boxing-hero/*"
+  to = "/discipline/"
+  status = 301
+
 # Statistiche di visita: il browser scrive sullo stesso dominio e Netlify inoltra al database
 # aggiungendo la chiave pubblica. Nessuna funzione parte (costerebbe un'esecuzione a ogni accesso)
 # e il messaggio è same-origin, quindi sopravvive alla chiusura della pagina.

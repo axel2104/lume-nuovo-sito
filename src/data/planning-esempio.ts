@@ -59,7 +59,6 @@ export const PLANNING_ESEMPIO: Record<string, Lezione[]> = {
     ...ripeti([1, 3, 5], { inizio: '19:30', fine: '20:20', corso: 'Les Mills BodyBalance', disciplina: 'lesmills-bodybalance', sala: B, istruttore: 'Chiara' }),
     ...ripeti([2, 4], { inizio: '19:30', fine: '20:30', corso: 'Yoga', disciplina: 'yoga', sala: A, istruttore: 'Chiara' }),
     ...ripeti([1, 2, 3, 4, 5], { inizio: '19:30', fine: '20:20', corso: 'Pilates Reformer', disciplina: 'reformer', sala: R, istruttore: 'Sara' }),
-    ...ripeti([2, 4], { inizio: '20:30', fine: '21:20', corso: 'Boxing', disciplina: 'boxing-hero', sala: X, istruttore: 'Andrea' }),
 
     // Sabato — mattina piena, pomeriggio chiuso ai corsi
     { giorno: 6, inizio: '09:00', fine: '10:00', corso: 'CrossFit', disciplina: 'crossfit', sala: X, istruttore: 'Luca' },

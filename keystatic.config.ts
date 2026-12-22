@@ -434,6 +434,8 @@ export default config({
             feriali: fields.text({ label: 'Lunedì – Venerdì' }),
             sabato: fields.text({ label: 'Sabato' }),
             domenica: fields.text({ label: 'Domenica' }),
+            festivi: fields.text({ label: 'Festivi' }),
+            segreteria: fields.text({ label: 'Segreteria' }),
           },
           { label: 'Orari' },
         ),

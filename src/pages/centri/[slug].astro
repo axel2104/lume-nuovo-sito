@@ -418,6 +418,8 @@ const pianiBox = box ? alCentro(box.piani, (p) => p.evidenza) : [];
             <p>Lun–Ven &nbsp; {c.orari.feriali}</p>
             <p>Sabato &nbsp; {c.orari.sabato}</p>
             <p>Domenica &nbsp; {c.orari.domenica}</p>
+            {c.orari.festivi && <p>Festivi &nbsp; {c.orari.festivi}</p>}
+            {c.orari.segreteria && <p>Segreteria &nbsp; {c.orari.segreteria}</p>}
           </div>
         )}
         {c.servizi.length > 0 && (

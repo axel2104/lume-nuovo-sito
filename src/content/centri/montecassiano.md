@@ -13,6 +13,7 @@ orari:
   feriali: "07:00 – 22:00"
   sabato: "08:00 – 18:00"
   domenica: "Chiuso"
+  festivi: "Chiuso"
 aperture:
   - titolo: Nuoto libero
     giorni: "Lun, Mer e Ven"

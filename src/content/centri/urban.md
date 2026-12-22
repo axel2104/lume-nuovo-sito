@@ -10,7 +10,7 @@ coordinate:
 telefono: "0733 232905"
 email: urban@lumefitness.it
 orari:
-  feriali: "07:00 – 23:00"
+  feriali: "07:00 – 22:00"
   sabato: "08:00 – 18:00"
   domenica: "Chiuso"
 servizi:

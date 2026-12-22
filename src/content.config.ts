@@ -77,7 +77,13 @@ const centri = defineCollection({
     email: z.string().nullish(),
     coordinate: z.object({ lat: z.number(), lng: z.number() }).nullish(),
     orari: z
-      .object({ feriali: z.string(), sabato: z.string(), domenica: z.string() })
+      .object({
+        feriali: z.string(),
+        sabato: z.string(),
+        domenica: z.string(),
+        festivi: z.string().nullish(),
+        segreteria: z.string().nullish(),
+      })
       .nullish(),
     /**
      * Fasce di accesso libero senza lezione (nuoto libero, open box…): non
