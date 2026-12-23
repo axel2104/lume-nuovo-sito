@@ -330,7 +330,7 @@ const mensilePiuEconomico = pianoPiuEconomicoCon(piani, 'mensile');
                               {f.id !== 'annuale' && <>{formula.pagamento}.</>}
                             </p>
                             <ul class="plan-cond">
-                              <li>Attivazione {euro(p.data.attivazione)} € una volta sola</li>
+                              <li>{f.id === 'mensile' ? `Quota di attivazione ${euro(p.data.attivazione)} €` : `Attivazione ${euro(p.data.attivazione)} € una volta sola`}</li>
                               <li>Durata minima: {formula.durataMinima}</li>
                               <li>Preavviso di disdetta: {p.data.preavviso}</li>
                               {formula.condizioni.map((c) => (
