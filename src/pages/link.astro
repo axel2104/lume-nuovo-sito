@@ -1,4 +1,5 @@
 ---
+import OrariOggi from '../components/OrariOggi.astro';
 import Layout from '../layouts/Layout.astro';
 import { LINK_BOTTONI, SFONDI } from '../config/linktree';
 ---
@@ -25,6 +26,8 @@ import { LINK_BOTTONI, SFONDI } from '../config/linktree';
         <span data-share-testo>Condividi</span>
       </button>
     </header>
+
+    <OrariOggi />
 
     <nav class="lk-list" aria-label="Link">
       {

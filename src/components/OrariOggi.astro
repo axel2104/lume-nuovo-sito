@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+
+const centri = (await getCollection('centri'))
+  .filter((c) => c.data.stato === 'aperto' && c.data.orari)
+  .sort((a, b) => a.data.ordine - b.data.ordine)
+  .map((c) => ({ id: c.id, nome: c.data.nome.replace('Lume ', ''), orari: c.data.orari! }));
+---
+
+{/* Nascosto finché lo script non ha la data di oggi: la pagina è statica, un orario scritto al build invecchierebbe. */}
+<section class="oo" data-oggi={JSON.stringify(centri)} aria-labelledby="oo-titolo" hidden>
+  <h2 id="oo-titolo">Orari di oggi <span data-data></span></h2>
+  <ul>
+    {centri.map((c) => (
+      <li>
+        <a href={`/centri/${c.id}`}>{c.nome}</a>
+        <span class="oo-ora" data-centro={c.id}></span>
+      </li>
+    ))}
+  </ul>
+  <a class="oo-tutti" href="/lume-life/news/orari-feste" data-feste hidden>Tutti gli orari delle feste</a>
+</section>
+
+<script>
+  import { orarioDelGiorno } from '../lib/orariOggi.js';
+  import { APERTURE_SPECIALI } from '../data/aperture-speciali';
+
+  const box = document.querySelector<HTMLElement>('[data-oggi]');
+  if (box) {
+    const centri = JSON.parse(box.dataset.oggi!);
+    const scrivi = () => {
+      const oggi = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' });
+      box.querySelector('[data-data]')!.textContent = new Date().toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Rome' });
+      for (const c of centri) {
+        const [ora, nota] = orarioDelGiorno(oggi, c.id, c.orari, APERTURE_SPECIALI).split(' · ');
+        const el = box.querySelector<HTMLElement>(`[data-centro="${c.id}"]`)!;
+        el.textContent = ora;
+        el.classList.toggle('chiuso', ora === 'Chiuso');
+        if (nota) el.append(Object.assign(document.createElement('small'), { textContent: nota }));
+      }
+      // il rimando alle feste sparisce da solo dopo l'ultima data
+      box.querySelector<HTMLElement>('[data-feste]')!.hidden = oggi > Object.keys(APERTURE_SPECIALI).sort().at(-1)!;
+    };
+    scrivi();
+    box.hidden = false;
+    // la scheda lasciata aperta nel telefono si aggiorna quando ci si torna
+    document.addEventListener('visibilitychange', () => document.hidden || scrivi());
+  }
+</script>
+
+<style>
+  .oo { margin: 0 0 16px; padding: 18px 18px 6px; border: 1px solid var(--red); border-top-width: 3px; border-radius: 4px; background: rgba(16, 16, 16, 0.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .oo[hidden] { display: none; }
+  h2 { font: 400 1.5rem/1.05 Anton, sans-serif; text-transform: uppercase; margin: 0 0 8px; }
+  h2 span { display: block; margin-top: 4px; font: 600 0.88rem/1.2 system-ui, sans-serif; text-transform: none; color: var(--red-txt); }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 48px; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+  li a { color: #e6e6e6; text-decoration: none; padding: 12px 0; }
+  .oo-ora { text-align: right; font-weight: 700; font-size: 1.05rem; color: #fff; font-variant-numeric: tabular-nums; }
+  .oo-ora.chiuso { background: var(--red); border-radius: 4px; padding: 3px 10px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .oo-ora :global(small) { display: block; font-weight: 500; font-size: 0.8rem; color: var(--red-txt); }
+  .oo-tutti { display: block; text-align: center; padding: 12px; color: #fff; font-weight: 600; border-top: 1px solid rgba(255, 255, 255, 0.12); }
+</style>
