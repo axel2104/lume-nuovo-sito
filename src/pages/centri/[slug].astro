@@ -12,6 +12,7 @@ import { getCollection, render } from 'astro:content';
 import { SEDI } from '../../config/forms';
 import { alCentro, alMese } from '../../data/abbonamenti';
 import { siteConfig } from '../../config/site';
+import { APERTURE_SPECIALI } from '../../data/aperture-speciali';
 
 export async function getStaticPaths() {
   const centri = await getCollection('centri');
@@ -22,6 +23,15 @@ const { entry } = Astro.props;
 const c = entry.data;
 const { Content } = await render(entry);
 const aperto = c.stato === 'aperto';
+
+// shortcut: le date passate spariscono solo al build successivo.
+const oggi = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Rome' });
+const feste = Object.entries(APERTURE_SPECIALI)
+  .filter(([data, per]) => data >= oggi && per[entry.id])
+  .map(([data, per]) => ({
+    giorno: new Date(data + 'T12:00:00Z').toLocaleDateString('it-IT', { weekday: 'short', day: 'numeric', month: 'long', timeZone: 'UTC' }),
+    orario: per[entry.id],
+  }));
 
 /**
  * I form raccolgono lead solo per i centri che il campo SEDE di Airtable
@@ -420,6 +430,12 @@ const pianiBox = box ? alCentro(box.piani, (p) => p.evidenza) : [];
             <p>Domenica &nbsp; {c.orari.domenica}</p>
             {c.orari.festivi && <p>Festivi &nbsp; {c.orari.festivi}</p>}
             {c.orari.segreteria && <p>Segreteria &nbsp; {c.orari.segreteria}</p>}
+          </div>
+        )}
+        {feste.length > 0 && (
+          <div class="info-card">
+            <h4>Orari delle feste</h4>
+            {feste.map((f) => <p>{f.giorno} &nbsp; {f.orario}</p>)}
           </div>
         )}
         {c.servizi.length > 0 && (

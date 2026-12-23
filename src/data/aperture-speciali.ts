@@ -1,11 +1,22 @@
 // Aperture nei giorni festivi, date precise compilate dalla direzione (22/12/2026). Le date che mancano non sono decise:
 // non vanno dedotte dall'orario normale. Chiavi = id dei centri in src/content/centri.
-const tutti = (v: string) => ({ macerata: v, montecassiano: v, urban: v, piediripa: v });
-const soloMacerata = { macerata: '07:00 – 18:00', montecassiano: 'Chiuso', urban: 'Chiuso', piediripa: 'Chiuso' };
+const prefestivo = {
+  macerata: '07:00 – 18:00',
+  montecassiano: '07:00 – 18:00 · piscina fino alle 15:00',
+  urban: '07:00 – 18:00',
+  piediripa: '07:00 – 18:00',
+};
+const MACERATA_FESTIVO = '08:00 – 19:00';
+const festaDicembre = { macerata: MACERATA_FESTIVO, montecassiano: 'Chiuso', urban: 'Chiuso', piediripa: 'Chiuso' };
 
-export const APERTURE_SPECIALI: Record<string, Record<string, string>> = {
-  '2026-12-24': tutti('07:00 – 18:00'),
-  '2026-12-25': soloMacerata,
-  '2026-12-26': soloMacerata,
-  '2026-12-31': tutti('07:00 – 18:00'),
+// 1, 2 e 6 gennaio: Urban e Val di Chienti non hanno ancora comunicato gli orari.
+export const APERTURE_SPECIALI: Record<string, Partial<Record<string, string>>> = {
+  '2026-12-24': prefestivo,
+  '2026-12-25': festaDicembre,
+  '2026-12-26': festaDicembre,
+  '2026-12-27': { macerata: MACERATA_FESTIVO, urban: 'Chiuso' },
+  '2026-12-31': prefestivo,
+  '2027-01-01': { macerata: MACERATA_FESTIVO, montecassiano: 'Chiuso' },
+  '2027-01-02': { montecassiano: '08:00 – 18:00 · piscina chiusa' },
+  '2027-01-06': { macerata: MACERATA_FESTIVO, montecassiano: 'Chiuso' },
 };
