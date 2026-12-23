@@ -1,7 +1,7 @@
 // Aperture nei giorni festivi, date precise compilate dalla direzione (22/12/2026). Le date che mancano non sono decise:
 // non vanno dedotte dall'orario normale. Chiavi = id dei centri in src/content/centri.
 const prefestivo = {
-  macerata: '07:00 – 18:00',
+  macerata: '06:00 – 19:00',
   montecassiano: '07:00 – 18:00 · piscina fino alle 15:00',
   urban: '07:00 – 18:00',
   piediripa: '07:00 – 18:00',
