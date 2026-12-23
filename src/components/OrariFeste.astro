@@ -1,0 +1,66 @@
+---
+import { APERTURE_SPECIALI } from '../data/aperture-speciali';
+
+const CLUB = [
+  { id: 'macerata', nome: 'Macerata' },
+  { id: 'montecassiano', nome: 'Montecassiano' },
+  { id: 'urban', nome: 'Urban' },
+  { id: 'piediripa', nome: 'Val di Chienti' },
+];
+/** Festivi da mostrare anche quando l'orario non è ancora deciso. */
+const ATTESI = ['2027-01-01', '2027-01-06'];
+
+const giorno = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('it-IT', { day: 'numeric', month: 'short', timeZone: 'UTC' }).replace('.', '');
+
+const schede = CLUB.map((c) => {
+  const righe: { date: string[]; orario: string; nota?: string }[] = [];
+  for (const [data, per] of Object.entries(APERTURE_SPECIALI)) {
+    const v = per[c.id] ?? (ATTESI.includes(data) ? 'In arrivo' : null);
+    if (!v) continue;
+    const [orario, nota] = v.split(' · ');
+    // date di fila con lo stesso orario stanno su una riga sola
+    const ultima = righe.at(-1);
+    if (ultima && ultima.orario === orario && ultima.nota === nota) ultima.date.push(data);
+    else righe.push({ date: [data], orario, nota });
+  }
+  return { ...c, righe };
+});
+---
+
+<div class="of">
+  {schede.map((s) => (
+    <section class="of-club">
+      <h2>{s.nome}</h2>
+      <table>
+        <caption class="of-sr">Orari delle feste, Lume {s.nome}</caption>
+        <tbody>
+          {s.righe.map((r) => (
+            <tr>
+              <th scope="row">{r.date.map(giorno).join(' · ')}</th>
+              <td>
+                <span class:list={['of-ora', { chiuso: r.orario === 'Chiuso', attesa: r.orario === 'In arrivo' }]}>{r.orario}</span>
+                {r.nota && <small>{r.nota}</small>}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  ))}
+</div>
+
+<style>
+  .of { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; margin: 30px 0 26px; }
+  .of-club { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 6px; padding: 22px 22px 10px; }
+  .of-club h2 { font-size: 1.35rem; margin: 0 0 10px; color: var(--txt); text-transform: uppercase; letter-spacing: 0.04em; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  tr + tr { border-top: 1px solid var(--line); }
+  th, td { padding: 13px 0; vertical-align: middle; }
+  th { text-align: left; font-weight: 500; color: var(--mut); padding-right: 12px; }
+  td { text-align: right; }
+  .of-ora { display: inline-block; font-weight: 700; font-size: 1.05rem; color: var(--txt); white-space: nowrap; }
+  .of-ora.chiuso { color: #fff; background: var(--red); border-radius: 4px; padding: 3px 10px; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; }
+  .of-ora.attesa { color: var(--mut); font-weight: 500; font-style: italic; }
+  small { display: block; color: var(--red-txt); font-size: 0.82rem; margin-top: 2px; }
+  .of-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>

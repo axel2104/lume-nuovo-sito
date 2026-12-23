@@ -4,6 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
+import OrariFeste from '../../../components/OrariFeste.astro';
 import Newsletter from '../../../components/forms/Newsletter.astro';
 import { categorieNews, etichetta } from '../../../data/tassonomie';
 import { dataEstesa } from '../../../lib/richtext';
@@ -42,6 +43,8 @@ const correlate = (await getCollection('news', ({ data }) => data.pubblicato))
           <p class="art-sub">{d.sintesi}</p>
         </header>
 
+        {/* Negli orari delle feste la foto spingerebbe i dati sotto lo schermo. */}
+        {entry.id === 'orari-feste' ? <OrariFeste /> : (
         <Picture
           class="art-img"
           src={d.immagine}
@@ -51,6 +54,7 @@ const correlate = (await getCollection('news', ({ data }) => data.pubblicato))
           loading="eager"
           formats={['avif', 'webp']}
         />
+        )}
 
         <div class="art-body">
           <Content />
