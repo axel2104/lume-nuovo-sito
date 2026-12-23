@@ -6,7 +6,7 @@ const prefestivo = {
   urban: '07:00 – 18:00',
   piediripa: '07:00 – 18:00',
 };
-const MACERATA_FESTIVO = '08:00 – 19:00';
+const MACERATA_FESTIVO = '07:00 – 19:00';
 const festaDicembre = { macerata: MACERATA_FESTIVO, montecassiano: 'Chiuso', urban: 'Chiuso', piediripa: 'Chiuso' };
 
 // 1, 2 e 6 gennaio: 2 gennaio solo Montecassiano; per l'1 e il 6 Val di Chienti non ha ancora comunicato gli orari.
