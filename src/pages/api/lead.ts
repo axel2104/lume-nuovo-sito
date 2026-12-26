@@ -10,7 +10,7 @@ import { leggiJson, rpc } from '../../lib/supabaseRpc';
 export const prerender = false;
 
 /** Codice che attiva il guest pass sul portale PerfectGym. */
-const CODICE_PROVA = process.env.CODICE_PROVA || 'LUMEGOLD';
+const CODICE_PROVA = process.env.CODICE_PROVA || 'GOLD7';
 
 export const POST: APIRoute = async ({ request }) => {
   const d = await leggiJson(request);

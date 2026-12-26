@@ -19,7 +19,7 @@ export const POST: APIRoute = async ({ request }) => {
       : await rpc<string>('site_verifica_email', { p_email: String(d.email || '') });
   } catch {}
   // `codice: 'evento'` = pass a 5 € della serata universitaria (promo PerfectGym a parte).
-  const prova = process.env.CODICE_PROVA || 'LUMEGOLD';
+  const prova = process.env.CODICE_PROVA || 'GOLD7';
   // con un invito valido (ex soci inclusi, vedi site_verifica_email) il codice è quello del pass a 5 €
   const valore = d.codice === 'evento' ? process.env.CODICE_EVENTO || prova : d.ref ? process.env.CODICE_REF || 'LUMEREF' : prova;
   const codice = d.codice && stato === 'nuovo' ? valore : undefined;
